@@ -1,0 +1,29 @@
+{
+  "name": "ultrakrew",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "typecheck": "astro check",
+    "check": "astro check && node scripts/check-content.mjs && node scripts/check-cms.mjs",
+    "test": "playwright test",
+    "migrate": "node scripts/migration/content.mjs",
+    "migrate:media": "node scripts/migration/media.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "photoswipe": "^5.4.4",
+    "sass": "^1.109.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "typescript": "^6.0.3"
+  }
+}

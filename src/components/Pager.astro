@@ -1,0 +1,38 @@
+---
+import { pageCount, pageHref } from '../utils/pager';
+
+interface Props {
+  page: number;
+  total: number;
+  basePath: string;
+}
+
+const { page, total, basePath } = Astro.props;
+const pages = pageCount(total);
+const previous = page > 1 ? pageHref(basePath, page - 1) : undefined;
+const next = page < pages ? pageHref(basePath, page + 1) : undefined;
+---
+
+{
+  pages > 1 && (
+    <nav class="pager" aria-label="Paginacja">
+      {previous ? <a href={previous}>Nowsze</a> : <span>Nowsze</span>}
+      <ol>
+        {Array.from({ length: pages }, (_, index) => {
+          const number = index + 1;
+          const href = pageHref(basePath, number);
+          return (
+            <li>
+              {number === page ? (
+                <span aria-current="page">{number}</span>
+              ) : (
+                <a href={href}>{number}</a>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+      {next ? <a href={next}>Starsze</a> : <span>Starsze</span>}
+    </nav>
+  )
+}

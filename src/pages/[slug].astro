@@ -1,0 +1,50 @@
+---
+import { getEntry, render } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+import PostLayout from '../layouts/PostLayout.astro';
+import { publishedPages, publishedPosts } from '../utils/content';
+
+export async function getStaticPaths() {
+  const pages = await publishedPages();
+  const posts = await publishedPosts();
+  const reserved = new Set(['homepage', 'blog']);
+  const used = new Set<string>();
+  const paths: { params: { slug: string }; props: { kind: 'page' | 'post'; id: string } }[] = [];
+
+  for (const page of pages) {
+    if (reserved.has(page.id)) continue;
+    used.add(page.id);
+    paths.push({ params: { slug: page.id }, props: { kind: 'page', id: page.id } });
+  }
+  for (const post of posts) {
+    if (reserved.has(post.id) || used.has(post.id)) continue;
+    paths.push({ params: { slug: post.id }, props: { kind: 'post', id: post.id } });
+  }
+  return paths;
+}
+
+const { kind, id } = Astro.props;
+const page = kind === 'page' ? await getEntry('pages', id) : undefined;
+const post = kind === 'post' ? await getEntry('posts', id) : undefined;
+const entry = page ?? post;
+if (!entry) throw new Error(`Missing content entry ${id}`);
+const { Content } = await render(entry);
+const posts = kind === 'post' ? await publishedPosts() : [];
+const index = posts.findIndex((item) => item.id === id);
+const newer = index > 0 ? posts[index - 1] : undefined;
+const older = index >= 0 && index < posts.length - 1 ? posts[index + 1] : undefined;
+---
+
+{
+  page ? (
+    <PageLayout page={page}>
+      <Content />
+    </PageLayout>
+  ) : (
+    post && (
+      <PostLayout post={post} newer={newer} older={older}>
+        <Content />
+      </PostLayout>
+    )
+  )
+}

@@ -1,0 +1,46 @@
+---
+interface Props {
+  bloodLitres: number;
+  people: number;
+  kilometres: number;
+}
+
+const { bloodLitres, people, kilometres } = Astro.props;
+const format = new Intl.NumberFormat('pl-PL');
+const items = [
+  { value: bloodLitres, label: 'litrów zebranej krwi' },
+  { value: people, label: 'potencjalnie uratowanych ludzi' },
+  { value: kilometres, label: 'przebiegniętych kilometrów' },
+];
+---
+
+<ul class="counters">
+  {
+    items.map((item) => (
+      <li>
+        <p class="counter-value" data-count={item.value}>
+          {format.format(item.value)}
+        </p>
+        <p class="counter-label">{item.label}</p>
+      </li>
+    ))
+  }
+</ul>
+
+<script>
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const format = new Intl.NumberFormat('pl-PL');
+
+  for (const node of document.querySelectorAll<HTMLElement>('[data-count]')) {
+    const end = Number(node.dataset.count);
+    if (!Number.isFinite(end) || reduce) continue;
+    const started = performance.now();
+    const duration = 900;
+    const tick = (now: number) => {
+      const progress = Math.min(1, (now - started) / duration);
+      node.textContent = format.format(Math.round(end * progress));
+      if (progress < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+</script>

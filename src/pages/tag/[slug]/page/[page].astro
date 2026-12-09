@@ -1,0 +1,29 @@
+---
+import BlogLayout from '../../../../layouts/BlogLayout.astro';
+import { postsWithTag, publishedPosts, tagTerms } from '../../../../utils/content';
+import { pageCount } from '../../../../utils/pager';
+
+export async function getStaticPaths() {
+  const terms = await tagTerms();
+  const posts = await publishedPosts();
+  return terms.flatMap((term) => {
+    const count = postsWithTag(posts, term.slug).length;
+    return Array.from({ length: Math.max(0, pageCount(count) - 1) }, (_, index) => ({
+      params: { slug: term.slug, page: String(index + 2) },
+      props: { label: term.label },
+    }));
+  });
+}
+
+const { slug } = Astro.params;
+const { label } = Astro.props;
+const posts = postsWithTag(await publishedPosts(), slug ?? '');
+---
+
+<BlogLayout
+  posts={posts}
+  page={Number(Astro.params.page)}
+  title={label}
+  description={`Wpisy z tagiem ${label}.`}
+  basePath={`/tag/${slug}/`}
+/>

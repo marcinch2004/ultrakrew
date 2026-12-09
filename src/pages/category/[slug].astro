@@ -1,0 +1,25 @@
+---
+import BlogLayout from '../../layouts/BlogLayout.astro';
+import { categoryTerms, postsInCategory, publishedPosts } from '../../utils/content';
+
+export async function getStaticPaths() {
+  const terms = await categoryTerms();
+  return terms.map((term) => ({
+    params: { slug: term.slug },
+    props: { label: term.label },
+  }));
+}
+
+const { slug } = Astro.params;
+const { label } = Astro.props;
+const posts = postsInCategory(await publishedPosts(), slug ?? '');
+---
+
+<BlogLayout
+  posts={posts}
+  page={1}
+  title={label}
+  description={`Wpisy w kategorii ${label}.`}
+  basePath={`/category/${slug}/`}
+  activeCategory={slug}
+/>

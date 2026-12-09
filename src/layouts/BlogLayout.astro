@@ -1,0 +1,46 @@
+---
+import type { Post } from '../utils/content';
+import { categories } from '../data/archives';
+import BaseLayout from './BaseLayout.astro';
+import Pager from '../components/Pager.astro';
+import PostList from '../components/PostList.astro';
+import { pageCount, pageHref, pageSlice } from '../utils/pager';
+import { site } from '../data/site';
+
+interface Props {
+  posts: Post[];
+  page: number;
+  title: string;
+  description?: string;
+  basePath: string;
+  activeCategory?: string;
+}
+
+const { posts, page, title, description = site.description, basePath, activeCategory } = Astro.props;
+const visible = pageSlice(posts, page);
+const pages = pageCount(posts.length);
+const previous = page > 1 ? pageHref(basePath, page - 1) : undefined;
+const next = page < pages ? pageHref(basePath, page + 1) : undefined;
+const filters = categories.filter((category) => !category.hiddenInFilter);
+---
+
+<BaseLayout title={title} description={description} prev={previous} next={next}>
+  <section class="container archive">
+    <h1>{title}</h1>
+    <nav class="filters" aria-label="Kategorie">
+      <a class:list={[{ 'is-active': !activeCategory && basePath === '/blog/' }]} href="/blog/">wszystkie</a>
+      {
+        filters.map((category) => (
+          <a
+            class:list={[{ 'is-active': activeCategory === category.slug }]}
+            href={`/category/${category.slug}/`}
+          >
+            {category.label}
+          </a>
+        ))
+      }
+    </nav>
+    <PostList posts={visible} />
+    <Pager page={page} total={posts.length} basePath={basePath} />
+  </section>
+</BaseLayout>

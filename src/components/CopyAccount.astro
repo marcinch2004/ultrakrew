@@ -1,0 +1,34 @@
+---
+interface Props {
+  account: string;
+}
+
+const { account } = Astro.props;
+---
+
+<div class="account-box">
+  <p>Stowarzyszenie Ultrakrew KRS: 0000700359</p>
+  <p>
+    mBank: <span class="account-number">{account}</span>
+  </p>
+  <button type="button" data-copy-account={account}>Kopiuj</button>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-copy-account]');
+  for (const button of buttons) {
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copyAccount ?? '';
+      const original = button.textContent;
+      try {
+        await navigator.clipboard.writeText(value);
+        button.textContent = 'Skopiowane';
+      } catch {
+        button.textContent = 'Nie udało się skopiować';
+      }
+      window.setTimeout(() => {
+        button.textContent = original;
+      }, 2000);
+    });
+  }
+</script>

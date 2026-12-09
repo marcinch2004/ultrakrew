@@ -1,0 +1,32 @@
+---
+import BlogLayout from '../../../../layouts/BlogLayout.astro';
+import { categoryTerms, postsInCategory, publishedPosts } from '../../../../utils/content';
+import { pageCount } from '../../../../utils/pager';
+
+export async function getStaticPaths() {
+  const terms = await categoryTerms();
+  const posts = await publishedPosts();
+  return terms.flatMap((term) => {
+    const count = postsInCategory(posts, term.slug).length;
+    const pages = pageCount(count);
+    return Array.from({ length: Math.max(0, pages - 1) }, (_, index) => ({
+      params: { slug: term.slug, page: String(index + 2) },
+      props: { label: term.label },
+    }));
+  });
+}
+
+const { slug } = Astro.params;
+const { label } = Astro.props;
+const page = Number(Astro.params.page);
+const posts = postsInCategory(await publishedPosts(), slug ?? '');
+---
+
+<BlogLayout
+  posts={posts}
+  page={page}
+  title={label}
+  description={`Wpisy w kategorii ${label}.`}
+  basePath={`/category/${slug}/`}
+  activeCategory={slug}
+/>

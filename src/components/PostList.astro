@@ -1,0 +1,42 @@
+---
+import type { Post } from '../utils/content';
+import { formatDate, isoDate } from '../utils/dates';
+import { mediaUrl } from '../utils/media';
+
+interface Props {
+  posts: Post[];
+}
+
+const { posts } = Astro.props;
+---
+
+{
+  posts.length === 0 ? (
+    <p>Nie ma jeszcze opublikowanych wpisów.</p>
+  ) : (
+    <ul class="post-list">
+      {posts.map((post) => {
+        const image = mediaUrl(post.data.featuredImage);
+        return (
+          <li class="post-teaser">
+            {image && (
+              <a href={`/${post.id}/`}>
+                <img src={image} alt={post.data.featuredImageAlt} loading="lazy" />
+              </a>
+            )}
+            <p class="post-meta">
+              <time datetime={isoDate(post.data.date)}>{formatDate(post.data.date)}</time>
+            </p>
+            <h2>
+              <a href={`/${post.id}/`}>{post.data.title}</a>
+            </h2>
+            {post.data.excerpt && <p>{post.data.excerpt}</p>}
+            <a class="text-button" href={`/${post.id}/`}>
+              Czytaj więcej
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  )
+}

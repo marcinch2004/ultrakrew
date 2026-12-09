@@ -1,0 +1,65 @@
+---
+import Logo from './Logo.astro';
+import { isMenuGroup, menu } from '../data/site';
+
+const current = Astro.url.pathname;
+const linkIsCurrent = (href: string) => current === href;
+---
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="brand" href="/">
+      <Logo />
+      <span>ultrakrew</span>
+    </a>
+    <button
+      class="menu-button"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-menu"
+      data-menu-button
+    >
+      <span class="sr-only">Menu</span>
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+    <nav id="site-menu" class="site-nav" data-menu aria-label="Główne">
+      <ul>
+        {
+          menu.map((item) =>
+            isMenuGroup(item) ? (
+              <li>
+                <details class="submenu">
+                  <summary>{item.label}</summary>
+                  <ul>
+                    {item.children.map((child) => (
+                      <li>
+                        <a href={child.href} aria-current={linkIsCurrent(child.href) ? 'page' : undefined}>
+                          {child.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </li>
+            ) : (
+              <li>
+                <a href={item.href} aria-current={linkIsCurrent(item.href) ? 'page' : undefined}>
+                  {item.label}
+                </a>
+              </li>
+            ),
+          )
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-menu-button]');
+  const menu = document.querySelector<HTMLElement>('[data-menu]');
+  button?.addEventListener('click', () => {
+    const open = menu?.classList.toggle('is-open') ?? false;
+    button.setAttribute('aria-expanded', String(open));
+  });
+</script>

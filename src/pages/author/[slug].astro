@@ -1,0 +1,24 @@
+---
+import BlogLayout from '../../layouts/BlogLayout.astro';
+import { authorTerms, postsByAuthor, publishedPosts } from '../../utils/content';
+
+export async function getStaticPaths() {
+  const terms = await authorTerms();
+  return terms.map((term) => ({
+    params: { slug: term.slug },
+    props: { label: term.label },
+  }));
+}
+
+const { slug } = Astro.params;
+const { label } = Astro.props;
+const posts = postsByAuthor(await publishedPosts(), slug ?? '');
+---
+
+<BlogLayout
+  posts={posts}
+  page={1}
+  title={label}
+  description={`Wpisy autora ${label}.`}
+  basePath={`/author/${slug}/`}
+/>

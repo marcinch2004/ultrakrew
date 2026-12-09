@@ -1,0 +1,14 @@
+---
+import { getEntry, render } from 'astro:content';
+import HomeLayout from '../layouts/HomeLayout.astro';
+
+const page = await getEntry('pages', 'homepage');
+if (!page || page.data.draft || page.data.layout !== 'home') {
+  throw new Error('A published homepage entry with layout "home" is required.');
+}
+const { Content } = await render(page);
+---
+
+<HomeLayout page={page}>
+  <Content />
+</HomeLayout>

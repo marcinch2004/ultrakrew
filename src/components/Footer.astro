@@ -1,0 +1,30 @@
+---
+import Logo from './Logo.astro';
+import { site } from '../data/site';
+---
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-logo">
+      <Logo />
+    </div>
+    <div>
+      <p class="footer-heading">Nasza misja</p>
+      <p>{site.mission}</p>
+    </div>
+    <div>
+      <p class="footer-heading">Stowarzyszenie Ultrakrew</p>
+      {site.address.map((line) => <p>{line}</p>)}
+      <p>E-mail: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>Telefon: <a href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a></p>
+    </div>
+    <div>
+      <p>Forma prawna: {site.registration.form}</p>
+      <p>KRS: {site.registration.krs}</p>
+      <p>REGON: {site.registration.regon}</p>
+      <p>NIP: {site.registration.nip}</p>
+      <p>mBank: {site.bankAccount}</p>
+    </div>
+  </div>
+  <p class="footer-meta">&copy; Ultrakrew, 2016–2026</p>
+</footer>

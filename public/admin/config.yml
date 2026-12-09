@@ -1,0 +1,304 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+# Editorial CMS for Ultrakrew. Field names match src/content.config.ts.
+# The UI language follows the browser; Polish is bundled. Field labels are Polish.
+
+backend:
+  name: github
+  # Dummy name for IndexedDB. Local editing never contacts GitHub.
+  # When a real repository exists, replace this and sign in with a token.
+  repo: ultrakrew/ultrakrew
+  branch: main
+  # Current sign-in: Chromium → /admin/index.html → Work with Local Repository.
+  # Later, with a GitHub repo: Sign In Using Access Token (fine-grained PAT, Contents read/write).
+  # Phase 4: set base_url to the Cloudflare auth worker and add oauth.
+  # base_url: https://cms-auth.example.workers.dev
+  # Keep token only until then, so GitHub OAuth does not go to Netlify.
+  auth_methods: [token]
+  commit_messages:
+    create: 'Treść: utwórz {{collection}} „{{slug}}”'
+    update: 'Treść: zaktualizuj {{collection}} „{{slug}}”'
+    delete: 'Treść: usuń {{collection}} „{{slug}}”'
+    uploadMedia: 'Treść: dodaj plik {{path}}'
+    deleteMedia: 'Treść: usuń plik {{path}}'
+
+display_url: https://ultrakrew.pl
+app_title: CMS — Ultrakrew
+
+# Local files in ./media, served at /media in dev. Production media is R2 (Phase 4).
+media_folder: /media
+public_folder: /media
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+  lowercase: true
+
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: posts
+    label: Wpisy
+    label_singular: Wpis
+    icon: article
+    folder: /src/content/posts
+    extension: md
+    create: true
+    delete: true
+    identifier_field: slug
+    slug:
+      template: '{{fields.slug}}'
+      editable: false
+    preview_path: '/{{fields.slug}}/'
+    summary: '{{title}}'
+    sortable_fields: [title, date]
+    thumbnail: featuredImage
+    fields:
+      - name: title
+        label: Tytuł
+        widget: string
+      - name: date
+        label: Data publikacji
+        widget: datetime
+        type: date
+        default: '{{now}}'
+      - name: slug
+        label: Adres (slug)
+        widget: string
+        unique: true
+        hint: Część publicznego adresu, np. startuje-10-zimowa-edycja-ultrakrwi. Musi być zgodna z nazwą pliku.
+        pattern:
+          - '^[a-z0-9]+(?:-[a-z0-9]+)*$'
+          - Tylko małe litery, cyfry i myślniki.
+      - name: excerpt
+        label: Zajawka
+        widget: text
+        required: false
+      - name: draft
+        label: Szkic
+        widget: boolean
+        required: false
+        default: false
+        hint: Włączone szkice nie pojawiają się na stronie.
+      - name: featuredImage
+        label: Zdjęcie główne
+        widget: image
+        required: false
+        choose_url: true
+      - name: featuredImageAlt
+        label: Tekst alternatywny zdjęcia głównego
+        widget: string
+        required: false
+      - name: gallery
+        label: Galeria
+        widget: list
+        required: false
+        summary: '{{caption}}'
+        fields:
+          - name: image
+            label: Zdjęcie
+            widget: image
+            choose_url: true
+          - name: alt
+            label: Tekst alternatywny
+            widget: string
+            required: false
+          - name: caption
+            label: Podpis
+            widget: string
+            required: false
+      - name: categories
+        label: Kategorie
+        widget: select
+        required: false
+        multiple: true
+        options:
+          - bieg
+          - konkurs
+          - trening
+          - uncategorized
+      - name: tags
+        label: Tagi
+        widget: list
+        required: false
+        field:
+          name: tag
+          label: Tag
+          widget: string
+      - name: author
+        label: Autor
+        widget: select
+        required: false
+        options:
+          - jacek
+          - marcin
+      - name: seoTitle
+        label: Tytuł SEO
+        widget: string
+        required: false
+        hint: Zostaw puste, aby użyć tytułu wpisu.
+      - name: seoDescription
+        label: Opis SEO
+        widget: text
+        required: false
+        hint: Zostaw puste, aby użyć zajawki.
+      - name: body
+        label: Treść
+        widget: markdown
+
+  - name: pages
+    label: Strony
+    label_singular: Strona
+    icon: description
+    folder: /src/content/pages
+    extension: md
+    create: true
+    delete: true
+    identifier_field: slug
+    slug:
+      template: '{{fields.slug}}'
+      editable: false
+    preview_path: '/{{fields.slug}}/'
+    summary: '{{title}}'
+    sortable_fields: [title, date]
+    thumbnail: featuredImage
+    fields:
+      - name: title
+        label: Tytuł
+        widget: string
+      - name: date
+        label: Data publikacji
+        widget: datetime
+        type: date
+        default: '{{now}}'
+      - name: slug
+        label: Adres (slug)
+        widget: string
+        unique: true
+        hint: Część publicznego adresu, np. nasz-team. Strona główna ma slug homepage i jest pod /.
+        pattern:
+          - '^[a-z0-9]+(?:-[a-z0-9]+)*$'
+          - Tylko małe litery, cyfry i myślniki.
+      - name: excerpt
+        label: Zajawka
+        widget: text
+        required: false
+      - name: draft
+        label: Szkic
+        widget: boolean
+        required: false
+        default: false
+        hint: Włączone szkice nie pojawiają się na stronie.
+      - name: layout
+        label: Układ
+        widget: select
+        default: default
+        hint: Strona główna — home. Zespół — team. Wsparcie — support. Statut, regulamin i aplikacja — legal.
+        options:
+          - { label: Domyślny, value: default }
+          - { label: Strona główna, value: home }
+          - { label: Zespół, value: team }
+          - { label: Wsparcie, value: support }
+          - { label: Dokument, value: legal }
+      - name: edition
+        label: Edycja
+        widget: string
+        required: false
+        hint: Tylko strona główna. Tekst pod tytułem, np. daty zbiórki.
+      - name: counters
+        label: Liczniki
+        widget: object
+        required: false
+        collapsed: true
+        hint: Tylko strona główna.
+        fields:
+          - name: bloodLitres
+            label: Litry krwi
+            widget: number
+            value_type: int
+            min: 0
+            after_input: l
+          - name: people
+            label: Osoby
+            widget: number
+            value_type: int
+            min: 0
+          - name: kilometres
+            label: Kilometry
+            widget: number
+            value_type: int
+            min: 0
+            after_input: km
+      - name: bankAccount
+        label: Numer konta
+        widget: string
+        required: false
+        hint: Tylko strona główna. Publiczny numer mBank z odstępami.
+      - name: featuredImage
+        label: Zdjęcie główne
+        widget: image
+        required: false
+        choose_url: true
+      - name: featuredImageAlt
+        label: Tekst alternatywny zdjęcia głównego
+        widget: string
+        required: false
+      - name: gallery
+        label: Galeria
+        widget: list
+        required: false
+        summary: '{{caption}}'
+        fields:
+          - name: image
+            label: Zdjęcie
+            widget: image
+            choose_url: true
+          - name: alt
+            label: Tekst alternatywny
+            widget: string
+            required: false
+          - name: caption
+            label: Podpis
+            widget: string
+            required: false
+      - name: categories
+        label: Kategorie
+        widget: select
+        required: false
+        multiple: true
+        options:
+          - bieg
+          - konkurs
+          - trening
+          - uncategorized
+      - name: tags
+        label: Tagi
+        widget: list
+        required: false
+        field:
+          name: tag
+          label: Tag
+          widget: string
+      - name: author
+        label: Autor
+        widget: select
+        required: false
+        options:
+          - jacek
+          - marcin
+      - name: seoTitle
+        label: Tytuł SEO
+        widget: string
+        required: false
+        hint: Zostaw puste, aby użyć tytułu strony.
+      - name: seoDescription
+        label: Opis SEO
+        widget: text
+        required: false
+        hint: Zostaw puste, aby użyć zajawki.
+      - name: body
+        label: Treść
+        widget: markdown
+        hint: Statut, regulamin i strona aplikacji — włącz tryb źródła, żeby zachować HTML nagłówków i list.

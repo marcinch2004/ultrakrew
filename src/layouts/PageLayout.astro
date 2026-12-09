@@ -1,0 +1,26 @@
+---
+import type { Page } from '../utils/content';
+import BaseLayout from './BaseLayout.astro';
+import CopyAccount from '../components/CopyAccount.astro';
+import Gallery from '../components/Gallery.astro';
+import { site } from '../data/site';
+
+interface Props {
+  page: Page;
+}
+
+const { page } = Astro.props;
+const description = page.data.seoDescription || page.data.excerpt || site.description;
+const title = page.data.seoTitle || page.data.title;
+---
+
+<BaseLayout title={title} description={description}>
+  <article class:list={['container', 'page', page.data.layout]}>
+    <h1>{page.data.title}</h1>
+    {page.data.layout === 'support' && page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+    <Gallery items={page.data.gallery} />
+    <div class="prose">
+      <slot />
+    </div>
+  </article>
+</BaseLayout>

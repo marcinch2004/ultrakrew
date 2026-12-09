@@ -1,0 +1,18 @@
+---
+import BlogLayout from '../../../layouts/BlogLayout.astro';
+import { publishedPosts } from '../../../utils/content';
+import { pageCount } from '../../../utils/pager';
+
+export async function getStaticPaths() {
+  const posts = await publishedPosts();
+  const pages = pageCount(posts.length);
+  return Array.from({ length: Math.max(0, pages - 1) }, (_, index) => ({
+    params: { page: String(index + 2) },
+  }));
+}
+
+const page = Number(Astro.params.page);
+const posts = await publishedPosts();
+---
+
+<BlogLayout posts={posts} page={page} title="Blog" basePath="/blog/" />

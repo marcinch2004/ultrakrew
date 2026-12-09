@@ -1,0 +1,29 @@
+---
+import BlogLayout from '../../../../layouts/BlogLayout.astro';
+import { authorTerms, postsByAuthor, publishedPosts } from '../../../../utils/content';
+import { pageCount } from '../../../../utils/pager';
+
+export async function getStaticPaths() {
+  const terms = await authorTerms();
+  const posts = await publishedPosts();
+  return terms.flatMap((term) => {
+    const count = postsByAuthor(posts, term.slug).length;
+    return Array.from({ length: Math.max(0, pageCount(count) - 1) }, (_, index) => ({
+      params: { slug: term.slug, page: String(index + 2) },
+      props: { label: term.label },
+    }));
+  });
+}
+
+const { slug } = Astro.params;
+const { label } = Astro.props;
+const posts = postsByAuthor(await publishedPosts(), slug ?? '');
+---
+
+<BlogLayout
+  posts={posts}
+  page={Number(Astro.params.page)}
+  title={label}
+  description={`Wpisy autora ${label}.`}
+  basePath={`/author/${slug}/`}
+/>

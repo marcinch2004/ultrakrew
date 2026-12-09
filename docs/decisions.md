@@ -1,0 +1,61 @@
+# Decisions
+
+Items marked **recorded** are facts about the sources. D004–D011 were accepted by the project owner on 9 December 2026.
+
+## Recorded
+
+### D001 — 9 December WXR is the content source
+
+The file `ultrakrew.WordPress.2026-12-09.xml` matches the live post and page sitemaps. It supersedes the 3 December export, which lacks seven attachments and an older homepage.
+
+### D002 — The CSV is staging evidence
+
+`marcin2_ultrakrew-ok.csv` describes `https://test.ultrakrew.pl`, which does not resolve. Its permalink structure, front-page settings, empty plugin list, and nearly empty taxonomy contradict production. The NextGEN gallery rows match files on disk and can be used for that legacy gallery only. The file contains a personal admin email and a malformed user section with a password hash. It stays gitignored, and those secrets are not copied into the docs.
+
+### D003 — Migration sources stay local
+
+`migration-source/` is read-only and gitignored. It is not served from `public/` and not deployed.
+
+### D012 — CMS is local until GitHub and Cloudflare exist
+
+Sveltia is configured against GitHub with the placeholder repository `ultrakrew/ultrakrew`. Sign-in is Chromium’s “Work with Local Repository” until a real GitHub remote exists, then a personal access token. The UI language follows the browser; field labels are Polish. Editors do not see collection or backend settings. Without a real GitHub repository, Cloudflare Pages, and R2, an editor cannot publish from `/admin/` to the live site. Replace the placeholder repo when the remote exists. Set `backend.base_url` only if a Worker is added later.
+
+## Approved
+
+### D004 — Keep live URLs, and add the missing pager
+
+Keep `/{slug}/` for posts and pages, `/` for the homepage, and 301 `/homepage/` to `/`. Keep category, tag, author, and `/blog/page/{n}/` URLs because they are public. Render a pager; the current theme has none, so pages 2–4 are reachable only by URL.
+
+Do not invent redirects for `/{year}/{month}/{day}/{slug}/`. Production returns 404 for the sampled URL.
+
+### D005 — Leave unpublished entries out
+
+Do not publish private post 1 (`hello-world`, titled "Pierwszy wspólny trening"), draft post 1312, or empty draft page 1020.
+
+### D006 — One gallery model
+
+Represent galleries as ordered images on the entry. PhotoSwipe replaces Envira. The homepage shows the native galleries updated on 3 December 2026, checked against the live page, rather than also emitting the older Envira logo galleries. NextGEN `kiedy-start` is a legacy copy of photos already in uploads. Keep those files in the local archive and omit them from R2 unless a published entry still points at them.
+
+### D007 — Unique titles, Polish language
+
+Each page gets its own title and description. The document language becomes `pl`. This changes the current HTML, where every page is titled `ultrakrew`, described by one sentence, and marked `en-GB`.
+
+### D008 — Support and analytics stay owner-controlled
+
+The bank account and copy button stay. A Buy Me a Coffee button needs a URL from the owner; the current site does not have one. GA4 `G-983C021M3S` stays unloaded until the owner confirms that it should remain and how consent should work. The theme currently loads it with no banner.
+
+### D009 — External products stay external
+
+GoKrew remains an external app. `/aplikacja/` remains its terms and privacy page. `razemwgore.ultrakrew.pl` is out of scope.
+
+### D010 — Stale copy is preserved
+
+`/o-nas/` still describes seven winter editions and totals as of 1 December 2022, while the homepage describes the eleventh winter edition and different counters. The migration copies both. Editors update them later.
+
+### D011 — Local work continues without Cloudflare
+
+R2, the media domain `media.ultrakrew.pl`, the auth worker, and GitHub deploy are specified with placeholders. Remote tests are pending until credentials exist. The full media upload waits for a successful small R2 publishing test.
+
+## Still open
+
+No Buy Me a Coffee URL was provided, so that button is not part of the site. GA4 stays unloaded. No text beyond the truncated build instruction was provided, so the written plan is the scope.

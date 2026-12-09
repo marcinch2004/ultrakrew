@@ -1,0 +1,60 @@
+---
+import { mediaUrl } from '../utils/media';
+
+interface ImageItem {
+  image: string;
+  alt?: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+}
+
+interface Props {
+  items: ImageItem[];
+}
+
+const { items } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <ul class="photo-gallery">
+      {items.map((item) => {
+        const src = mediaUrl(item.image);
+        return (
+          <li>
+            <a
+              href={src}
+              data-pswp-width={item.width}
+              data-pswp-height={item.height}
+            >
+              <img
+                src={src}
+                alt={item.alt ?? ''}
+                width={item.width}
+                height={item.height}
+                loading="lazy"
+              />
+            </a>
+            {item.caption && <p class="caption">{item.caption}</p>}
+          </li>
+        );
+      })}
+    </ul>
+  )
+}
+
+<script>
+  import PhotoSwipeLightbox from 'photoswipe/lightbox';
+  import 'photoswipe/style.css';
+
+  const galleries = document.querySelectorAll('.photo-gallery');
+  if (galleries.length > 0) {
+    const lightbox = new PhotoSwipeLightbox({
+      gallery: '.photo-gallery',
+      children: 'a',
+      pswpModule: () => import('photoswipe'),
+    });
+    lightbox.init();
+  }
+</script>
