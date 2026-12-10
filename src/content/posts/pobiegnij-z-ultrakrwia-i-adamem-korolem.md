@@ -12,7 +12,7 @@ sourceId: 554
 sourceHash: d7918635be586208abdb28803546843234c78af1594ccb879589c9e091d0daaf
 ---
 
-##### Nasz Ambasador, Mistrz Olimpijski Adam Korol poprowadzi fragment trasy Ultrakrwi: Gdynia Orłowo - Gdańsk Brzeźno
+<p class="dek">Nasz Ambasador, Mistrz Olimpijski Adam Korol poprowadzi fragment trasy Ultrakrwi: Gdynia Orłowo - Gdańsk Brzeźno</p>
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/pobiegnij-z-ultrakrwia-i-adamem-korolem/trening-z-korolem.png)
 
@@ -24,4 +24,4 @@ Nasz Ambasador, Mistrz Olimpijski Adam Korol poprowadzi fragment trasy Ultrakrwi
 
 Wśród wszystkich, którzy dobiegną do mety rozlosujemy 6 pakietów startowych na PKO Grand Prix Gdyni - Bieg Urodzinowy, który odbędzie się 17 lutego w Gdyni. Dziękujemy Gdyńskie Centrum Sportu i Gdynia
 
-###### Kto z Was się melduje?
+<h2 class="section-label quiet">Kto z Was się melduje?</h2>

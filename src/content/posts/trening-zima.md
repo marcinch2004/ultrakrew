@@ -11,7 +11,7 @@ sourceId: 296
 sourceHash: 511147bb1c14b2dd913fe83a2030578e3ca986bed4a97a102af97dae7fb6c588
 ---
 
-##### Dziesięć porad Marcina Świerca
+<p class="dek">Dziesięć porad Marcina Świerca</p>
 
 1. Trening zimą jest konieczny, daje dużo frajdy i satysfakcji. To w tym okresie budujemy niezbędną bazę przed czekającym nas sezonem startowym, jednak wszystko z umiarem. Jeśli termometr za oknem pokazuje -25 stopni Celcjusza i więcej, lepiej odpuść trening w terenie i zróbić coś alternatywnego w domu lub na siłowni (np. spinning, bieżnia mechaniczna, basen itp.)
 2. ŚRODKI TRENINGOWE W ZIMIE. Zimą skup się głównie na budowaniu bazy tlenowej poprzez długie wybiegania. Zadbaj również o sprawność ogólnorozwojową: stabilizację, siłownię, ćwiczenia z wolnymi ciężarami oraz ćwiczenia z przyborami typu: gumy, BOSU, dysk stabilizujący, TRX.

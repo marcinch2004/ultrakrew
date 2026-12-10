@@ -10,7 +10,7 @@ sourceId: 217
 sourceHash: ec3932f4f3569108d464edf37afb715bb637459d94f80399bbf3b27005681931
 ---
 
-##### Mistrz Olimpijski Leszek Blanik wraz ze swoją cudowną żoną Magdą wspierają naszą akcję. Oboje wiedzą jak bardzo ludziom potrzebni są inni ludzie. Przeczytajcie, co Magda i Leszek mówią:
+<p class="dek">Mistrz Olimpijski Leszek Blanik wraz ze swoją cudowną żoną Magdą wspierają naszą akcję. Oboje wiedzą jak bardzo ludziom potrzebni są inni ludzie. Przeczytajcie, co Magda i Leszek mówią:</p>
 
 ![blog-blanik-z-rodzina-800x450](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/leszek-blanik-z-zona-ania-przylaczaja-sie-do-akcji/blog-blanik-z-rodzina.jpg)
 

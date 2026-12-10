@@ -7,8 +7,6 @@ sourceId: 1531
 sourceHash: 8290ef1d37d176cb0dfddb6a05b62d7495203482dd78da2b7cd35b223a72f240
 ---
 
-# Konkurs kalendarzowy 2027
-
 ![Kalendarz Ultrakrew na rok 2027](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-kalendarzowy-2027/kalendarz.png)
 
 Organizujemy kolejną edycję konkursu fotograficznego. Zapraszamy do udziału. Czekamy na wasze zdjęcia z donacji lub aktywności terenowej w koszulce, czapce, skarpetkach lub chuście technicznej Ultrakrwi do 15 października 2026 r.
@@ -19,7 +17,7 @@ Wysyłając zdjęcie prosimy o umieszczenie informacji o treści: „Oświadczam
 
 Szczegóły zgody oraz klauzula RODO znajdują się poniżej:
 
-### **Zgoda na wykorzystanie wizerunku oraz fotografii**
+<h2 class="section-heading">Zgoda na wykorzystanie wizerunku oraz fotografii</h2>
 
 W związku z przekazaniem fotografii na rzecz **Stowarzyszenia Ultrakrew** z siedzibą w Gdańsku (ul. Gen. Kazimierza Sosnkowskiego 1C / 8, 80-041 Gdańsk), wpisanego do Rejestru Stowarzyszeń Krajowego Rejestru Sądowego pod numerem KRS: 0000700359 (zwanego dalej: „Organizatorem”):
 

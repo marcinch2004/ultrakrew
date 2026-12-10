@@ -18,7 +18,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 <div class="wp-block-group hiddendiv">
-<h5 class="wp-block-heading">Regulamin</h5>
+<p class="toc-label">Regulamin</p>
 
 
 
@@ -62,7 +62,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h5 class="wp-block-heading">Polityka prywatności</h5>
+<p class="toc-label">Polityka prywatności</p>
 
 
 
@@ -122,16 +122,16 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 <div class="wp-block-column" style="flex-basis:66.66%">
-<h3 class="wp-block-heading" id="Do-gory">Regulamin i polityka prywatności aplikacji „GoKrew”</h3>
+<h2 class="wp-block-heading section-heading" id="Do-gory">Regulamin i polityka prywatności aplikacji „GoKrew”</h2>
 
 
 
 <div class="wp-block-group">
-<h3 class="wp-block-heading">REGULAMIN APLIKACJI GOKREW</h3>
+<h2 class="wp-block-heading section-heading">REGULAMIN APLIKACJI GOKREW</h2>
 
 
 
-<h4 class="wp-block-heading" id="Postanowienia-ogolne">§ 1. Postanowienia ogólne</h4>
+<h3 class="wp-block-heading section-label quiet" id="Postanowienia-ogolne">§ 1. Postanowienia ogólne</h3>
 
 
 
@@ -142,67 +142,67 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Ultrakrew</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - Stowarzyszenie Ultrakrew, KRS 0000700359, ulica Gen. Kazimierza Sosnkowskiego 1C / 8, 80-041 Gdańsk, będące jednocześnie właścicielem Aplikacji i jej administratorem oraz usługodawcą w rozumieniu definicji z Ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (t.j. Dz. U. z 2024 r. poz. 1513 z późn. zm.).</span></li>
+<li><strong>Ultrakrew</strong> - Stowarzyszenie Ultrakrew, KRS 0000700359, ulica Gen. Kazimierza Sosnkowskiego 1C / 8, 80-041 Gdańsk, będące jednocześnie właścicielem Aplikacji i jej administratorem oraz usługodawcą w rozumieniu definicji z Ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (t.j. Dz. U. z 2024 r. poz. 1513 z późn. zm.).</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Polityka Prywatności</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - dokument uzupełniający Regulamin o informacje na temat zbierania, przetwarzania i przechowywania danych Użytkownika, dostępny pod adresem </span><a style="font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;" href="https://gokrew.pl/polityka-prywatnosci/">gokrew.pl/polityka-prywatnosci/</a><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">.</span></li>
+<li><strong>Polityka Prywatności</strong> - dokument uzupełniający Regulamin o informacje na temat zbierania, przetwarzania i przechowywania danych Użytkownika, dostępny pod adresem <a href="https://gokrew.pl/polityka-prywatnosci/">gokrew.pl/polityka-prywatnosci/</a>.</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Urządzenie</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - telefon lub tablet spełniający minimalne wymagania techniczne wynikające z Regulaminu, działający na podstawie systemu operacyjnego iOS lub systemu operacyjnego Android, zdolny do połączenia się z Internetem oraz posiadający wszystkie oryginalne aktualizacje oprogramowania oferowane przez producenta lub dostawcę oprogramowania.</span></li>
+<li><strong>Urządzenie</strong> - telefon lub tablet spełniający minimalne wymagania techniczne wynikające z Regulaminu, działający na podstawie systemu operacyjnego iOS lub systemu operacyjnego Android, zdolny do połączenia się z Internetem oraz posiadający wszystkie oryginalne aktualizacje oprogramowania oferowane przez producenta lub dostawcę oprogramowania.</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Aplikacja</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - bezpłatne, należące do Ultrakrwi, utworzone, zarządzane i administrowane przez nią oprogramowanie teleinformatyczne pod nazwą „GoKrew”, dostępne na Urządzenia w postaci aplikacji, którą można uzyskać odpowiednio w: Google Play zarządzanym przez Google LLC na Urządzeniach z systemem Android oraz w AppStore zarządzanym przez Apple Inc. na Urządzeniach z systemem iOS.</span></li>
+<li><strong>Aplikacja</strong> - bezpłatne, należące do Ultrakrwi, utworzone, zarządzane i administrowane przez nią oprogramowanie teleinformatyczne pod nazwą „GoKrew”, dostępne na Urządzenia w postaci aplikacji, którą można uzyskać odpowiednio w: Google Play zarządzanym przez Google LLC na Urządzeniach z systemem Android oraz w AppStore zarządzanym przez Apple Inc. na Urządzeniach z systemem iOS.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">(skreślony).</span></li>
+<li>(skreślony).</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Konto</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - zbiór Usług świadczonych przez Ultrakrew za pośrednictwem Aplikacji, dostępnych poprzez rejestrację w Aplikacji po podaniu niezbędnych danych opisanych w Regulaminie i akceptacji Regulaminu i Polityki Prywatności, należące do Użytkownika i niezbędne do korzystania z Usług.</span></li>
+<li><strong>Konto</strong> - zbiór Usług świadczonych przez Ultrakrew za pośrednictwem Aplikacji, dostępnych poprzez rejestrację w Aplikacji po podaniu niezbędnych danych opisanych w Regulaminie i akceptacji Regulaminu i Polityki Prywatności, należące do Użytkownika i niezbędne do korzystania z Usług.</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Użytkownik</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - osoba fizyczna, która utworzyła Konto w Aplikacji i mająca do niego pełne prawa określone w Regulaminie, rozumiana jako usługobiorca w myśl definicji z Ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (t.j. Dz. U. z 2024 r. poz. 1513 z późn. zm.).</span></li>
+<li><strong>Użytkownik</strong> - osoba fizyczna, która utworzyła Konto w Aplikacji i mająca do niego pełne prawa określone w Regulaminie, rozumiana jako usługobiorca w myśl definicji z Ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (t.j. Dz. U. z 2024 r. poz. 1513 z późn. zm.).</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">(skreślony)</span></li>
+<li>(skreślony)</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">(skreślony)</span></li>
+<li>(skreślony)</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Usługi</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - wszystkie funkcjonalności Aplikacji udostępniane przez Ultrakrew w Aplikacji, do których dostęp możliwy jest po utworzeniu Konta. Korzystanie z Usług, jak również prawa i obowiązki Użytkowników z nich wynikające reguluje Regulamin.</span></li>
+<li><strong>Usługi</strong> - wszystkie funkcjonalności Aplikacji udostępniane przez Ultrakrew w Aplikacji, do których dostęp możliwy jest po utworzeniu Konta. Korzystanie z Usług, jak również prawa i obowiązki Użytkowników z nich wynikające reguluje Regulamin.</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Baza Danych</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - zarządzana i administrowana przez Ultrakrew baza danych, czyli miejsce przechowywania wszystkich danych osobowych i innych danych zbieranych przez Aplikację, których szczegółowe przetwarzanie oraz zasady ich przechowywania zostały określone w Polityce Prywatności. Zasady zarządzania danymi w Bazie Danych przez Użytkownika, Ultrakrew opisuje Regulamin.</span></li>
+<li><strong>Baza Danych</strong> - zarządzana i administrowana przez Ultrakrew baza danych, czyli miejsce przechowywania wszystkich danych osobowych i innych danych zbieranych przez Aplikację, których szczegółowe przetwarzanie oraz zasady ich przechowywania zostały określone w Polityce Prywatności. Zasady zarządzania danymi w Bazie Danych przez Użytkownika, Ultrakrew opisuje Regulamin.</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Baza Danych Firebase</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - zarządzana i administrowana przez Google LLC usługa Firebase Realtime Database, do której poprzez narzędzie internetowe dostęp ma Ultrakrew, wykorzystywane do przechowywania danych osobowych i innych danych pochodzących z Usług dla Użytkowników, którzy utworzyli Konto przed aktualizacją aplikacji do wersji 2.0.0. Dane z Bazy Danych Firebase są automatycznie przenoszone do Bazy Danych w momencie aktualizacji Aplikacji i pierwszego logowania.</span></li>
+<li><strong>Baza Danych Firebase</strong> - zarządzana i administrowana przez Google LLC usługa Firebase Realtime Database, do której poprzez narzędzie internetowe dostęp ma Ultrakrew, wykorzystywane do przechowywania danych osobowych i innych danych pochodzących z Usług dla Użytkowników, którzy utworzyli Konto przed aktualizacją aplikacji do wersji 2.0.0. Dane z Bazy Danych Firebase są automatycznie przenoszone do Bazy Danych w momencie aktualizacji Aplikacji i pierwszego logowania.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">(skreślony)</span></li>
+<li>(skreślony)</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Powiadomienie PUSH</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - bezpłatny, automatyczny komunikat wysyłany na Urządzenie Użytkownika poprzez Aplikację po uprzednim zezwoleniu na powiadomienia w systemie Android lub iOS, lub po utworzeniu Konta (w przypadku systemu Android w wersji 12 lub starszej).</span></li>
+<li><strong>Powiadomienie PUSH</strong> - bezpłatny, automatyczny komunikat wysyłany na Urządzenie Użytkownika poprzez Aplikację po uprzednim zezwoleniu na powiadomienia w systemie Android lub iOS, lub po utworzeniu Konta (w przypadku systemu Android w wersji 12 lub starszej).</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Trening</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - zbiór danych zebranych przez Aplikację podczas uruchomionej Usługi zbierania Treningu, opisanej w Regulaminie. Szczegółowe dane zbierane podczas Treningu określa Regulamin i Polityka Prywatności.</span></li>
+<li><strong>Trening</strong> - zbiór danych zebranych przez Aplikację podczas uruchomionej Usługi zbierania Treningu, opisanej w Regulaminie. Szczegółowe dane zbierane podczas Treningu określa Regulamin i Polityka Prywatności.</li>
 
 
 
-<li><strong style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Donacja</strong><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;"> - zapisane przez Aplikację, a podane przez Użytkownika, dane dotyczące jednorazowej donacji krwi lub jej składników. Informacje te nie są powiązane z żadnym rejestrem. Donacja służy do poprawnego działania jednej z Usług Aplikacji, ale nie jest ona konieczna do poprawnego działania reszty Usług. Zbiór Donacji jest wykorzystywany przez Ultrakrew do wykonywania obliczeń i statystyk. W myśl Regulaminu Donacje nie są uznawane za Dane Zdrowotne. Szczegółowe dane wchodzące w skład Donacji określa Regulamin i Polityka Prywatności.</span></li>
+<li><strong>Donacja</strong> - zapisane przez Aplikację, a podane przez Użytkownika, dane dotyczące jednorazowej donacji krwi lub jej składników. Informacje te nie są powiązane z żadnym rejestrem. Donacja służy do poprawnego działania jednej z Usług Aplikacji, ale nie jest ona konieczna do poprawnego działania reszty Usług. Zbiór Donacji jest wykorzystywany przez Ultrakrew do wykonywania obliczeń i statystyk. W myśl Regulaminu Donacje nie są uznawane za Dane Zdrowotne. Szczegółowe dane wchodzące w skład Donacji określa Regulamin i Polityka Prywatności.</li>
 
 
 
@@ -225,34 +225,34 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Informacje-ogolne-o-Aplikacji"><strong>§ 2. Rodzaj i zakres świadczonych Usług</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Informacje-ogolne-o-Aplikacji"><strong>§ 2. Rodzaj i zakres świadczonych Usług</strong></h3>
 
 
 
 <ol class="wp-block-list">
 <li>W ramach Usług oferowanych przez Aplikację, Użytkownik ma dostęp do następujących funkcjonalności:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Zbierania Treningu poprzez włączenie na Urządzeniu usługi GPS w celu zebrania niezbędnych danych potrzebnych do obliczenia pokonanego dystansu oraz podania innych informacji zawierających się w Treningu jak również wysłania tych informacji do Bazy Danych w postaci anonimowej liczby pokonanych kilometrów widocznej dla wszystkich Użytkowników jako ogólna suma, jak również zapisaniu w Bazie Danych Treningu (z pominięciem dokładnych danych lokalizacyjnych, o których mówi Polityka Prywatności) w sposób, w który dostępny jest on jedynie dla Użytkownika (autora Treningu) oraz Ultrakrwi.</span></li>
+<li>Zbierania Treningu poprzez włączenie na Urządzeniu usługi GPS w celu zebrania niezbędnych danych potrzebnych do obliczenia pokonanego dystansu oraz podania innych informacji zawierających się w Treningu jak również wysłania tych informacji do Bazy Danych w postaci anonimowej liczby pokonanych kilometrów widocznej dla wszystkich Użytkowników jako ogólna suma, jak również zapisaniu w Bazie Danych Treningu (z pominięciem dokładnych danych lokalizacyjnych, o których mówi Polityka Prywatności) w sposób, w który dostępny jest on jedynie dla Użytkownika (autora Treningu) oraz Ultrakrwi.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Tworzenia historii krwiodawstwa w postaci dziennika oddanych Donacji poprzez podanie przez Użytkownika w Aplikacji potrzebnych danych określonych w Regulaminie i Polityce Prywatności, będącej zapisem donacji krwi przez Użytkownika celem wyliczenia przez Aplikację terminów kolejnej możliwej donacji krwi na zasadach określonych w Regulaminie i innych dokumentach oraz całkowitej sumy oddanej krwi (jako przelicznik w litrach pełnej krwi). Ultrakrew zobowiązuje się do aktualizowania algorytmów zastosowanych w Aplikacji do obliczania daty następnej możliwej donacji krwi w sposób, który odzwierciedla panujące w Rzeczpospolitej Polskiej prawo, w szczególności treść Ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (t.j. Dz. U. z 2024 r. poz. 1782), Rozporządzenia Ministra Zdrowia z dnia 11 września 2017 r. w sprawie warunków pobierania krwi od kandydatów na dawców krwi i dawców krwi (t.j. Dz. U. z 2022 r. poz. 1279 z późn. zm.) oraz Rozporządzenia Ministra Zdrowia z dnia 22 listopada 2024 r. w sprawie ilości oddanych składników krwi odpowiadającej litrowi oddanej krwi (Dz. U. poz. 1738), ogłaszając przy tym podstawę prawną oraz ogólną implementację algorytmów na stronie internetowej lub bezpośrednio w Aplikacji, wyznaczając tym samym datę aktualności zastosowanych algorytmów. Ultrakrew jednocześnie zastrzega, że informacje wyświetlane w Aplikacji dotyczące daty następnej możliwej donacji krwi oraz całkowitej sumy oddanej krwi mają charakter poglądowy i informacyjny, nie stanowią informacji medycznej oraz oddają stan prawny z dnia wejścia w życie Regulaminu lub dnia aktualizacji implementacji algorytmów. Ultrakrew dokłada wszelkich starań, aby utrzymać aktualność oraz zgodność z obowiązującym prawem danych wyświetlanych w Aplikacji. Proces zmian i aktualizacji określa Regulamin.</span></li>
+<li>Tworzenia historii krwiodawstwa w postaci dziennika oddanych Donacji poprzez podanie przez Użytkownika w Aplikacji potrzebnych danych określonych w Regulaminie i Polityce Prywatności, będącej zapisem donacji krwi przez Użytkownika celem wyliczenia przez Aplikację terminów kolejnej możliwej donacji krwi na zasadach określonych w Regulaminie i innych dokumentach oraz całkowitej sumy oddanej krwi (jako przelicznik w litrach pełnej krwi). Ultrakrew zobowiązuje się do aktualizowania algorytmów zastosowanych w Aplikacji do obliczania daty następnej możliwej donacji krwi w sposób, który odzwierciedla panujące w Rzeczpospolitej Polskiej prawo, w szczególności treść Ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (t.j. Dz. U. z 2024 r. poz. 1782), Rozporządzenia Ministra Zdrowia z dnia 11 września 2017 r. w sprawie warunków pobierania krwi od kandydatów na dawców krwi i dawców krwi (t.j. Dz. U. z 2022 r. poz. 1279 z późn. zm.) oraz Rozporządzenia Ministra Zdrowia z dnia 22 listopada 2024 r. w sprawie ilości oddanych składników krwi odpowiadającej litrowi oddanej krwi (Dz. U. poz. 1738), ogłaszając przy tym podstawę prawną oraz ogólną implementację algorytmów na stronie internetowej lub bezpośrednio w Aplikacji, wyznaczając tym samym datę aktualności zastosowanych algorytmów. Ultrakrew jednocześnie zastrzega, że informacje wyświetlane w Aplikacji dotyczące daty następnej możliwej donacji krwi oraz całkowitej sumy oddanej krwi mają charakter poglądowy i informacyjny, nie stanowią informacji medycznej oraz oddają stan prawny z dnia wejścia w życie Regulaminu lub dnia aktualizacji implementacji algorytmów. Ultrakrew dokłada wszelkich starań, aby utrzymać aktualność oraz zgodność z obowiązującym prawem danych wyświetlanych w Aplikacji. Proces zmian i aktualizacji określa Regulamin.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Zapisywania, zarządzania i przeglądania wprowadzonych przez Użytkownika Danych Zdrowotnych celem wyliczenia norm i wskaźników zdrowia na zasadach opisanych w Regulaminie i Polityce Prywatności. O ile nie zaznaczono inaczej, do wyliczania norm zdrowotnych stosuje się polskie wyznaczniki miar i standardów.</span></li>
+<li>Zapisywania, zarządzania i przeglądania wprowadzonych przez Użytkownika Danych Zdrowotnych celem wyliczenia norm i wskaźników zdrowia na zasadach opisanych w Regulaminie i Polityce Prywatności. O ile nie zaznaczono inaczej, do wyliczania norm zdrowotnych stosuje się polskie wyznaczniki miar i standardów.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Przeglądania informacji na temat Centrów Krwiodawstwa dostępnych w Aplikacji, w szczególności poprzez przeglądanie danych kontaktowych do nich. Ultrakrew dokłada wszelkich starań do zachowania aktualności tych danych, jednocześnie podając w Aplikacji informacji o tym, którego dnia wprowadzono ostatnią modyfikację tych danych. Dane zbierane są z publicznie dostępnych źródeł, w szczególności ze stron internetowych poszczególnych Centrów Krwiodawstwa.</span></li>
+<li>Przeglądania informacji na temat Centrów Krwiodawstwa dostępnych w Aplikacji, w szczególności poprzez przeglądanie danych kontaktowych do nich. Ultrakrew dokłada wszelkich starań do zachowania aktualności tych danych, jednocześnie podając w Aplikacji informacji o tym, którego dnia wprowadzono ostatnią modyfikację tych danych. Dane zbierane są z publicznie dostępnych źródeł, w szczególności ze stron internetowych poszczególnych Centrów Krwiodawstwa.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Zarządzania Kontem, w tym jego edycji lub usunięcia poprzez Aplikację.</span></li>
+<li>Zarządzania Kontem, w tym jego edycji lub usunięcia poprzez Aplikację.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Modyfikacji działania Aplikacji w wybranych obszarach poprzez ustawienia wewnątrz Aplikacji celem zmienienia częstotliwości i ilości Powiadomień PUSH bądź dostosowaniu działania Aplikacji.</span></li>
+<li>Modyfikacji działania Aplikacji w wybranych obszarach poprzez ustawienia wewnątrz Aplikacji celem zmienienia częstotliwości i ilości Powiadomień PUSH bądź dostosowaniu działania Aplikacji.</li>
 </ol>
 </li>
 
@@ -264,15 +264,15 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 <li>Z Usług mogą korzystać Użytkownicy, których Urządzenie spełnia minimalne wymagania techniczne, jakimi są:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Oryginalny system operacyjny Android w wersji 7.1 lub nowszej lub system iOS w wersji 13.0 lub nowszej z wszystkimi oficjalnie dostępnymi aktualizacjami oprogramowania oferowanymi przez producenta.</span></li>
+<li>Oryginalny system operacyjny Android w wersji 7.1 lub nowszej lub system iOS w wersji 13.0 lub nowszej z wszystkimi oficjalnie dostępnymi aktualizacjami oprogramowania oferowanymi przez producenta.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Możliwość komunikacji internetowej, dostęp do Internetu poprzez sieć komórkową lub Wi-Fi, który jest niezbędny do funkcjonowania niektórych Usług i jest potrzebny w momencie rejestracji Konta, lecz nie jest potrzebny stale podczas korzystania z Aplikacji.</span></li>
+<li>Możliwość komunikacji internetowej, dostęp do Internetu poprzez sieć komórkową lub Wi-Fi, który jest niezbędny do funkcjonowania niektórych Usług i jest potrzebny w momencie rejestracji Konta, lecz nie jest potrzebny stale podczas korzystania z Aplikacji.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Możliwość komunikacji z satelitarnym systemem GPS poprzez odbieranie sygnałów i włączony mechanizm lokalizacji w ustawieniach systemowych w przypadku korzystania z Usług, w których niezbędna jest lokalizacja.</span></li>
+<li>Możliwość komunikacji z satelitarnym systemem GPS poprzez odbieranie sygnałów i włączony mechanizm lokalizacji w ustawieniach systemowych w przypadku korzystania z Usług, w których niezbędna jest lokalizacja.</li>
 
 
 
@@ -283,38 +283,38 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Prawa-i-obowiązki-Użytkownika"><strong>§ 3. Prawa i obowiązki Użytkownika</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Prawa-i-obowiązki-Użytkownika"><strong>§ 3. Prawa i obowiązki Użytkownika</strong></h3>
 
 
 
 <ol class="wp-block-list">
 <li>Użytkownik ma prawo do:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Korzystania z Aplikacji w sposób dowolny zgodny z Regulaminem w tym do korzystania lub niekorzystania z wszystkich lub niektórych Usług.</span></li>
+<li>Korzystania z Aplikacji w sposób dowolny zgodny z Regulaminem w tym do korzystania lub niekorzystania z wszystkich lub niektórych Usług.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Modyfikacji, częściowego lub całkowitego usunięcia danych zapisanych zarówno w Bazie Danych jak i w Bazie Danych Firebase i na Urządzeniu Użytkownika, jak również zmianie danych osobowych podanych przy rejestracji Konta (definicja danych osobowych oraz ich przetwarzanie opisane w Polityce Prywatności).</span></li>
+<li>Modyfikacji, częściowego lub całkowitego usunięcia danych zapisanych zarówno w Bazie Danych jak i w Bazie Danych Firebase i na Urządzeniu Użytkownika, jak również zmianie danych osobowych podanych przy rejestracji Konta (definicja danych osobowych oraz ich przetwarzanie opisane w Polityce Prywatności).</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Wiedzy na temat zapisywanych i przetwarzanych danych w Bazie Danych, Bazie Danych Firebase i danych zapisanych na Urządzeniu Użytkownika jak również wglądu do nich na życzenie (poza hasłem do Konta) poprzez Aplikację lub poprzez zapytanie skierowane do Ultrakrwi na zasadach opisanych w Regulaminie i Polityce Prywatności.</span></li>
+<li>Wiedzy na temat zapisywanych i przetwarzanych danych w Bazie Danych, Bazie Danych Firebase i danych zapisanych na Urządzeniu Użytkownika jak również wglądu do nich na życzenie (poza hasłem do Konta) poprzez Aplikację lub poprzez zapytanie skierowane do Ultrakrwi na zasadach opisanych w Regulaminie i Polityce Prywatności.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Cofnięcia akceptacji Regulaminu z powodów dowolnych, co jest równoznacznym z utraceniem prawa do korzystania z Aplikacji i wnioskiem o usunięcie zebranych danych (z wyłączeniem wyjątków, o których mowa w Regulaminie i Polityce Prywatności).</span></li>
+<li>Cofnięcia akceptacji Regulaminu z powodów dowolnych, co jest równoznacznym z utraceniem prawa do korzystania z Aplikacji i wnioskiem o usunięcie zebranych danych (z wyłączeniem wyjątków, o których mowa w Regulaminie i Polityce Prywatności).</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Informacji na temat powodów uaktualnień i wprowadzonych w nich zmian.</span></li>
+<li>Informacji na temat powodów uaktualnień i wprowadzonych w nich zmian.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Udostępniania materiałów wygenerowanych w Aplikacji poza Aplikacją, a oznaczonych do udostępniania poprzez zielony przycisk z napisem „Udostępnij” w odpowiednim miejscu w Aplikacji na zasadach określonych w Regulaminie.</span></li>
+<li>Udostępniania materiałów wygenerowanych w Aplikacji poza Aplikacją, a oznaczonych do udostępniania poprzez zielony przycisk z napisem „Udostępnij” w odpowiednim miejscu w Aplikacji na zasadach określonych w Regulaminie.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Zażądania kopii swoich danych przechowywanych w Bazie Danych i/lub Bazie Danych Firebase poprzez zapytanie do Ultrakrwi na zasadach opisanych w Regulaminie i Polityce Prywatności bądź poprzez wyeksportowanie tych danych z Aplikacji.</span></li>
+<li>Zażądania kopii swoich danych przechowywanych w Bazie Danych i/lub Bazie Danych Firebase poprzez zapytanie do Ultrakrwi na zasadach opisanych w Regulaminie i Polityce Prywatności bądź poprzez wyeksportowanie tych danych z Aplikacji.</li>
 
 
 
@@ -326,31 +326,31 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 <li>Użytkownikowi zabrania się:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Pobierania Aplikacji z nieautoryzowanych źródeł t.j. z innych storn internetowych niż AppStore lub Google Play lub poprzez wgranie pliku instalacyjnego na Urządzenie. Wyjątki od tej reguły określa Ultrakrew jedynie dla wybranej grupy Użytkowników w celach wewnętrznych takich jak testowanie wewnętrzne nowych wersji Aplikacji.</span></li>
+<li>Pobierania Aplikacji z nieautoryzowanych źródeł t.j. z innych storn internetowych niż AppStore lub Google Play lub poprzez wgranie pliku instalacyjnego na Urządzenie. Wyjątki od tej reguły określa Ultrakrew jedynie dla wybranej grupy Użytkowników w celach wewnętrznych takich jak testowanie wewnętrzne nowych wersji Aplikacji.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Tworzenia więcej niż jednego Konta w Aplikacji.</span></li>
+<li>Tworzenia więcej niż jednego Konta w Aplikacji.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Podawania nienależącego do Użytkownika adresu email lub innego adresu email, do którego Użytkownik nie ma lub w najbliższym czasie nie będzie miał dostępu.</span></li>
+<li>Podawania nienależącego do Użytkownika adresu email lub innego adresu email, do którego Użytkownik nie ma lub w najbliższym czasie nie będzie miał dostępu.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Dzielenia się Kontem z innymi osobami postronnymi jak również udostępniania danych logowania do Konta publicznie lub prywatnie.</span></li>
+<li>Dzielenia się Kontem z innymi osobami postronnymi jak również udostępniania danych logowania do Konta publicznie lub prywatnie.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Wprowadzania jakichkolwiek zmian w działaniu Aplikacji poprzez modyfikację kodu, dekodowaniu jej, łamaniu dostępu do jakichkolwiek zasobów wykorzystywanych przez Aplikację, wprowadzania oprogramowania mającego na celu zakłócenie działania Aplikacji i każdych innych działań mogących wyrządzić szkodę Aplikacji, Ultrakrwi, innemu Użytkownikowi lub powodować zakłócenie działania którejś z Usług lub wszystkich łącznie.</span></li>
+<li>Wprowadzania jakichkolwiek zmian w działaniu Aplikacji poprzez modyfikację kodu, dekodowaniu jej, łamaniu dostępu do jakichkolwiek zasobów wykorzystywanych przez Aplikację, wprowadzania oprogramowania mającego na celu zakłócenie działania Aplikacji i każdych innych działań mogących wyrządzić szkodę Aplikacji, Ultrakrwi, innemu Użytkownikowi lub powodować zakłócenie działania którejś z Usług lub wszystkich łącznie.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Udostępniania materiałów z Aplikacji nie oznaczonych zielonym przyciskiem z napisem „Udostępnij” bez podpisania, że materiał pochodzi z Aplikacji poprzez dodanie nazwy „GoKrew” w udostępnianym tekście, jak również każdej manipulacji graficznej materiałem poprzez dodawanie napisów, zakrywanie, przycinanie lub usuwanie elementów identyfikujących Aplikację, które na celu mają wywarcie wrażenia, że materiał nie pochodzi z Aplikacji.</span></li>
+<li>Udostępniania materiałów z Aplikacji nie oznaczonych zielonym przyciskiem z napisem „Udostępnij” bez podpisania, że materiał pochodzi z Aplikacji poprzez dodanie nazwy „GoKrew” w udostępnianym tekście, jak również każdej manipulacji graficznej materiałem poprzez dodawanie napisów, zakrywanie, przycinanie lub usuwanie elementów identyfikujących Aplikację, które na celu mają wywarcie wrażenia, że materiał nie pochodzi z Aplikacji.</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Korzystania z Usług niezgodnie z Regulaminem.</span></li>
+<li>Korzystania z Usług niezgodnie z Regulaminem.</li>
 
 
 
@@ -365,7 +365,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Konto"><strong>§ 4. Konto</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Konto"><strong>§ 4. Konto</strong></h3>
 
 
 
@@ -376,7 +376,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 <li>Ultrakrew zbiera następujące dane Użytkownika po założeniu Konta w Aplikacji:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Hasło do Konta - jedyne zabezpieczenie Konta. Znajomość hasła jest równoznaczna z dostępem do Konta i Usług. Można zmienić hasło poprzez formularz wysyłany na adres email Użytkownika po wybraniu odpowiedniej opcji w Aplikacji lub poprzez formularz bezpośrednio w Aplikacji, przy czym w przypadku drugiej opcji niezbędna jest znajomość poprzednio ustawionego hasła. Ultrakrew może wprowadzić wymogi dotyczące długości lub zawartości hasła.</span></li>
+<li>Hasło do Konta - jedyne zabezpieczenie Konta. Znajomość hasła jest równoznaczna z dostępem do Konta i Usług. Można zmienić hasło poprzez formularz wysyłany na adres email Użytkownika po wybraniu odpowiedniej opcji w Aplikacji lub poprzez formularz bezpośrednio w Aplikacji, przy czym w przypadku drugiej opcji niezbędna jest znajomość poprzednio ustawionego hasła. Ultrakrew może wprowadzić wymogi dotyczące długości lub zawartości hasła.</li>
 
 
 
@@ -491,7 +491,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Cele-Aplikacji"><strong>§ 5. Cele Aplikacji</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Cele-Aplikacji"><strong>§ 5. Cele Aplikacji</strong></h3>
 
 
 
@@ -513,7 +513,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Usuwanie-Konta"><strong>§ 6. <strong>Wyłączenie lub zawieszenie działania Aplikacji</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Usuwanie-Konta"><strong>§ 6. <strong>Wyłączenie lub zawieszenie działania Aplikacji</strong></strong></h3>
 
 
 
@@ -539,7 +539,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Korzysci"><strong>§ 7. <strong>Korzyści wynikające z korzystania z Aplikacji oraz konkursy</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Korzysci"><strong>§ 7. <strong>Korzyści wynikające z korzystania z Aplikacji oraz konkursy</strong></strong></h3>
 
 
 
@@ -550,11 +550,11 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 <li>Ultrakrew może przyznawać nagrody za spełnienie warunków konkursu lub losować Użytkowników, którym wręczy nagrody, jeśli ilość Użytkowników spełniających warunki konkursu jest większa niż ilość nagród przewidzianych, przygotowanych lub możliwych do wręczenia. W tym celu przetwarzane będą dane Użytkowników, w szczególności dane Treningów. Ultrakrew przestrzega zasad określonych w Polityce Prywatności. W celu wręczenia Użytkownikowi nagrody Ultrakrew będzie się kontaktować z Użytkownikiem poprzez adres email podany przez Użytkownika w trakcie rejestracji Konta. W takiej wiadomości email zawarte powinny być:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Informacja o przyznanej nagrodzie oraz informacja o tym, że nagrodę przyznano w wyniku losowania, jeśli losowanie się odbyło,</span></li>
+<li>Informacja o przyznanej nagrodzie oraz informacja o tym, że nagrodę przyznano w wyniku losowania, jeśli losowanie się odbyło,</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Zwięzły opis konkursu, za który została przyznana nagroda, w tym wymagania, które należało spełnić,Dodatkowe dane, wykraczające poza zakres danych zbieranych przez Aplikację, które wymagane są z powodów formalnych lub technicznych do przyznania nagrody,Termin przesłania tych danych, nie krótszy niż 7 dni oraz sposób zbierania tych danych.</span></li>
+<li>Zwięzły opis konkursu, za który została przyznana nagroda, w tym wymagania, które należało spełnić,Dodatkowe dane, wykraczające poza zakres danych zbieranych przez Aplikację, które wymagane są z powodów formalnych lub technicznych do przyznania nagrody,Termin przesłania tych danych, nie krótszy niż 7 dni oraz sposób zbierania tych danych.</li>
 
 
 
@@ -573,11 +573,11 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Prawa-i-obowiazki-administratora-firmy"><strong>§ 8. </strong>(skreślony)</h4>
+<h3 class="wp-block-heading section-label quiet" id="Prawa-i-obowiazki-administratora-firmy"><strong>§ 8. </strong>(skreślony)</h3>
 
 
 
-<h4 class="wp-block-heading" id="Kontakt-z-ultrakrwia"><strong>§ 9. <strong>Postępowanie reklamacyjne</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Kontakt-z-ultrakrwia"><strong>§ 9. <strong>Postępowanie reklamacyjne</strong></strong></h3>
 
 
 
@@ -600,15 +600,15 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 <li>Reklamacja powinna zawierać:
 <ol class="wp-block-list">
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Imię i nazwisko Użytkownika,</span></li>
+<li>Imię i nazwisko Użytkownika,</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Adres email Użytkownika powiązany z Kontem, którego dotyczy reklamacja – o ile reklamacja nie jest składana drogą elektroniczną w formie wiadomości email wysłanej z adresu email powiązanego z Kontem Użytkownika,</span></li>
+<li>Adres email Użytkownika powiązany z Kontem, którego dotyczy reklamacja – o ile reklamacja nie jest składana drogą elektroniczną w formie wiadomości email wysłanej z adresu email powiązanego z Kontem Użytkownika,</li>
 
 
 
-<li><span style="color: initial; font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen-Sans, Ubuntu, Cantarell, &quot;Helvetica Neue&quot;, sans-serif;">Określenie przedmiotu reklamacji oraz reklamowanego okresu,</span></li>
+<li>Określenie przedmiotu reklamacji oraz reklamowanego okresu,</li>
 
 
 
@@ -663,7 +663,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Postanowienia-koncowe"><strong>§ 10. Postanowienia końcowe</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Postanowienia-koncowe"><strong>§ 10. Postanowienia końcowe</strong></h3>
 
 
 
@@ -705,7 +705,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h3 class="wp-block-heading">Polityka Prywatności aplikacji mobilnej „GoKrew”</h3>
+<h2 class="wp-block-heading section-heading">Polityka Prywatności aplikacji mobilnej „GoKrew”</h2>
 
 
 
@@ -713,7 +713,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Postanowienia-ogolne-polityka-prywatnosic"><strong><strong>§ 1. Postanowienia ogólne</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Postanowienia-ogolne-polityka-prywatnosic"><strong><strong>§ 1. Postanowienia ogólne</strong></strong></h3>
 
 
 
@@ -747,7 +747,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Dane-zbierane-automatycznie"><strong><strong>§ 2. Dane zbierane automatycznie</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Dane-zbierane-automatycznie"><strong><strong>§ 2. Dane zbierane automatycznie</strong></strong></h3>
 
 
 
@@ -785,7 +785,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Dane-osobowe"><strong>§</strong> 3. Dane osobowe</h4>
+<h3 class="wp-block-heading section-label quiet" id="Dane-osobowe"><strong>§</strong> 3. Dane osobowe</h3>
 
 
 
@@ -815,7 +815,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="Dane-zdrowotne"><strong><strong>§ 4. Dane zdrowotne</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="Dane-zdrowotne"><strong><strong>§ 4. Dane zdrowotne</strong></strong></h3>
 
 
 
@@ -845,7 +845,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="dane-lokalizacyjne"><strong>§ 5. Dane lokalizacyjne</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="dane-lokalizacyjne"><strong>§ 5. Dane lokalizacyjne</strong></h3>
 
 
 
@@ -875,7 +875,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="dane-zbierane-podczas-treningu"><strong>§ 6. Dane zebrane podczas treningu</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="dane-zbierane-podczas-treningu"><strong>§ 6. Dane zebrane podczas treningu</strong></h3>
 
 
 
@@ -905,7 +905,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="dane-zebrane-w-tle"><strong><strong>§ 7. Dane zebrane w tle</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="dane-zebrane-w-tle"><strong><strong>§ 7. Dane zebrane w tle</strong></strong></h3>
 
 
 
@@ -923,7 +923,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="dane-zebrane-podczas-dodawania-donacji"><strong><strong>§ 8. Dane zebrane podczas dodawania donacji</strong></strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="dane-zebrane-podczas-dodawania-donacji"><strong><strong>§ 8. Dane zebrane podczas dodawania donacji</strong></strong></h3>
 
 
 
@@ -949,7 +949,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="przetwarzanie-danych-poza-eog"><strong>§ 9. Przetwarzanie danych poza Europejskim Obszarem Gospodarczym</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="przetwarzanie-danych-poza-eog"><strong>§ 9. Przetwarzanie danych poza Europejskim Obszarem Gospodarczym</strong></h3>
 
 
 
@@ -971,7 +971,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="prawa-i-obowiazki-uzytkownika-polityka-prywatnosci"><strong>§ 10. Prawa i obowiązki Użytkownika</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="prawa-i-obowiazki-uzytkownika-polityka-prywatnosci"><strong>§ 10. Prawa i obowiązki Użytkownika</strong></h3>
 
 
 
@@ -1005,7 +1005,7 @@ sourceHash: 5af8008f94055048fda5bcffbec3fa23015687e611e74b82f9b1e66dda65e7d5
 
 
 
-<h4 class="wp-block-heading" id="prawa-i-obowiazki-ultrakrwi-polityka-prywatnosci"><strong>§ 11. Prawa i obowiązki Ultrakrwi</strong></h4>
+<h3 class="wp-block-heading section-label quiet" id="prawa-i-obowiazki-ultrakrwi-polityka-prywatnosci"><strong>§ 11. Prawa i obowiązki Ultrakrwi</strong></h3>
 
 
 

@@ -18,7 +18,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 <div class="wp-block-group hiddendiv">
-<h5 class="wp-block-heading">Spis treści:</h5>
+<p class="toc-label">Spis treści:</p>
 
 
 
@@ -69,16 +69,15 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<div class="wp-block-column" style="flex-basis:66.66%">
-<h2 class="wp-block-heading" id="to-the-top">STATUT STOWARZYSZENIA ULTRAKREW</h2>
+<div class="wp-block-column" id="to-the-top" style="flex-basis:66.66%">
 
 
 
-<h3 class="wp-block-heading" id="postanowienia-ogolne" style="text-transform:none"><strong>Postanowienia ogólne</strong></h3>
+<h2 class="wp-block-heading section-heading" id="postanowienia-ogolne"><strong>Postanowienia ogólne</strong></h2>
 
 
 
-<h5 class="wp-block-heading">§ 1</h5>
+<h3 class="wp-block-heading section-label quiet">§ 1</h3>
 
 
 
@@ -86,7 +85,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 2</h5>
+<h3 class="wp-block-heading section-label quiet">§ 2</h3>
 
 
 
@@ -104,7 +103,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 3</h5>
+<h3 class="wp-block-heading section-label quiet">§ 3</h3>
 
 
 
@@ -112,7 +111,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 4</h5>
+<h3 class="wp-block-heading section-label quiet">§ 4</h3>
 
 
 
@@ -120,7 +119,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 5</h5>
+<h3 class="wp-block-heading section-label quiet">§ 5</h3>
 
 
 
@@ -128,7 +127,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 6</h5>
+<h3 class="wp-block-heading section-label quiet">§ 6</h3>
 
 
 
@@ -136,11 +135,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="Cele-i-srodki-działania">Cele i środki działania</h3>
+<h2 class="wp-block-heading section-heading" id="Cele-i-srodki-działania">Cele i środki działania</h2>
 
 
 
-<h5 class="wp-block-heading">§ 7</h5>
+<h3 class="wp-block-heading section-label quiet">§ 7</h3>
 
 
 
@@ -406,11 +405,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="członkowie" style="text-transform:none">Członkowie, ich prawa i obowiązki</h3>
+<h2 class="wp-block-heading section-heading" id="członkowie">Członkowie, ich prawa i obowiązki</h2>
 
 
 
-<h5 class="wp-block-heading">§ 8</h5>
+<h3 class="wp-block-heading section-label quiet">§ 8</h3>
 
 
 
@@ -424,7 +423,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 9</h5>
+<h3 class="wp-block-heading section-label quiet">§ 9</h3>
 
 
 
@@ -446,7 +445,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 10</h5>
+<h3 class="wp-block-heading section-label quiet">§ 10</h3>
 
 
 
@@ -464,7 +463,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 11</h5>
+<h3 class="wp-block-heading section-label quiet">§ 11</h3>
 
 
 
@@ -478,7 +477,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 12</h5>
+<h3 class="wp-block-heading section-label quiet">§ 12</h3>
 
 
 
@@ -492,7 +491,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§13</h5>
+<h3 class="wp-block-heading section-label quiet">§13</h3>
 
 
 
@@ -506,7 +505,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">&amp; 14</h5>
+<h3 class="wp-block-heading section-label quiet">§ 14</h3>
 
 
 
@@ -556,7 +555,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 15</h5>
+<h3 class="wp-block-heading section-label quiet">§ 15</h3>
 
 
 
@@ -574,7 +573,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 16</h5>
+<h3 class="wp-block-heading section-label quiet">§ 16</h3>
 
 
 
@@ -582,7 +581,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 17</h5>
+<h3 class="wp-block-heading section-label quiet">§ 17</h3>
 
 
 
@@ -616,7 +615,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 18</h5>
+<h3 class="wp-block-heading section-label quiet">§ 18</h3>
 
 
 
@@ -624,7 +623,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 19</h5>
+<h3 class="wp-block-heading section-label quiet">§ 19</h3>
 
 
 
@@ -632,11 +631,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="wladze">Władze stowarzyszenia</h3>
+<h2 class="wp-block-heading section-heading" id="wladze">Władze stowarzyszenia</h2>
 
 
 
-<h5 class="wp-block-heading"><strong> § 20</strong></h5>
+<h3 class="wp-block-heading section-label quiet"><strong> § 20</strong></h3>
 
 
 
@@ -658,7 +657,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 21</h5>
+<h3 class="wp-block-heading section-label quiet">§ 21</h3>
 
 
 
@@ -684,7 +683,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 22</h5>
+<h3 class="wp-block-heading section-label quiet">§ 22</h3>
 
 
 
@@ -698,7 +697,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 23</h5>
+<h3 class="wp-block-heading section-label quiet">§ 23</h3>
 
 
 
@@ -706,11 +705,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="walne-zebranie">Walne Zebranie Członków</h3>
+<h2 class="wp-block-heading section-heading" id="walne-zebranie">Walne Zebranie Członków</h2>
 
 
 
-<h5 class="wp-block-heading">§ 24</h5>
+<h3 class="wp-block-heading section-label quiet">§ 24</h3>
 
 
 
@@ -748,7 +747,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 25</h5>
+<h3 class="wp-block-heading section-label quiet">§ 25</h3>
 
 
 
@@ -802,11 +801,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="zarzad">Zarząd</h3>
+<h2 class="wp-block-heading section-heading" id="zarzad">Zarząd</h2>
 
 
 
-<h5 class="wp-block-heading">§ 26</h5>
+<h3 class="wp-block-heading section-label quiet">§ 26</h3>
 
 
 
@@ -840,7 +839,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 27</h5>
+<h3 class="wp-block-heading section-label quiet">§ 27</h3>
 
 
 
@@ -882,11 +881,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="komisja-rewizyjna">Komisja Rewizyjna</h3>
+<h2 class="wp-block-heading section-heading" id="komisja-rewizyjna">Komisja Rewizyjna</h2>
 
 
 
-<h5 class="wp-block-heading"><strong> § </strong>28</h5>
+<h3 class="wp-block-heading section-label quiet"><strong> § </strong>28</h3>
 
 
 
@@ -924,7 +923,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 29</h5>
+<h3 class="wp-block-heading section-label quiet">§ 29</h3>
 
 
 
@@ -958,7 +957,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 30</h5>
+<h3 class="wp-block-heading section-label quiet">§ 30</h3>
 
 
 
@@ -996,11 +995,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="majatek">Majątek i gospodarka finansowa</h3>
+<h2 class="wp-block-heading section-heading" id="majatek">Majątek i gospodarka finansowa</h2>
 
 
 
-<h5 class="wp-block-heading">§ 31</h5>
+<h3 class="wp-block-heading section-label quiet">§ 31</h3>
 
 
 
@@ -1058,7 +1057,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 32</h5>
+<h3 class="wp-block-heading section-label quiet">§ 32</h3>
 
 
 
@@ -1092,11 +1091,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="sposob-reprezentacji">Sposób reprezentacji</h3>
+<h2 class="wp-block-heading section-heading" id="sposob-reprezentacji">Sposób reprezentacji</h2>
 
 
 
-<h5 class="wp-block-heading">§ 33</h5>
+<h3 class="wp-block-heading section-label quiet">§ 33</h3>
 
 
 
@@ -1110,11 +1109,11 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h3 class="wp-block-heading" id="postanowienia-koncowe">Postanowienia końcowe</h3>
+<h2 class="wp-block-heading section-heading" id="postanowienia-koncowe">Postanowienia końcowe</h2>
 
 
 
-<h5 class="wp-block-heading">§ 34</h5>
+<h3 class="wp-block-heading section-label quiet">§ 34</h3>
 
 
 
@@ -1122,7 +1121,7 @@ sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 
 
 
-<h5 class="wp-block-heading">§ 35</h5>
+<h3 class="wp-block-heading section-label quiet">§ 35</h3>
 
 
 

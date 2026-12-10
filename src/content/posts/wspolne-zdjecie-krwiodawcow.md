@@ -11,7 +11,7 @@ sourceId: 560
 sourceHash: c4285833faa35297cf7ba3464ab7d894a6b5ed770ea730b3178c4e9329a7c45d
 ---
 
-##### Zapraszamy krwiodawców w dniu 19 stycznia na wspólne zdjęcie – symbol siły, jaką ludzie potrafią bezinteresownie ofiarować innym ludziom
+<p class="dek">Zapraszamy krwiodawców w dniu 19 stycznia na wspólne zdjęcie – symbol siły, jaką ludzie potrafią bezinteresownie ofiarować innym ludziom</p>
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne-zdjecie-krwiodawcow/krwiodawcy.jpg)
 

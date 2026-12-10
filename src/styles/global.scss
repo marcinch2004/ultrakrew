@@ -403,6 +403,11 @@ main { padding-bottom: 2rem; }
   margin: 1.2rem 0 0.3rem;
 }
 
+.section-heading {
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+  margin: 1.3rem 0 0.3rem;
+}
+
 .section-label {
   font-size: 1.15rem;
   margin: 1.2rem 0 0.3rem;
@@ -412,6 +417,16 @@ main { padding-bottom: 2rem; }
   font-size: 1.05rem;
   margin: 1rem 0 0.2rem;
   text-transform: none;
+  color: var(--black);
+}
+
+.toc-label,
+.dek {
+  font-family: Rubik, sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.15;
+  margin: 1rem 0 0.2rem;
   color: var(--black);
 }
 
@@ -538,9 +553,23 @@ ol.alphabetical { list-style-type: lower-alpha; }
   top: 4.5rem;
 }
 
+.page.legal .coast-map,
+.page.legal .page-sheet {
+  width: min(100%, calc(16rem + 2rem + 65ch + 2.5rem + 5rem));
+}
+
 .page.legal .wp-block-column:last-child {
   flex: 1 1 auto;
   min-width: 0;
+  max-width: calc(65ch + 2.5rem);
+}
+
+.page.legal .wp-block-column:last-child :where(h2, h3, p) {
+  max-width: 65ch;
+}
+
+.page.legal .wp-block-column:last-child :where(ul, ol) {
+  max-width: calc(65ch + 2.5rem);
 }
 
 .page.legal .table-of-content { font-family: Rubik, sans-serif; font-size: 0.85rem; line-height: 1.35; }

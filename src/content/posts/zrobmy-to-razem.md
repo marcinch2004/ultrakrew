@@ -12,7 +12,7 @@ sourceId: 482
 sourceHash: 72becac2364e6a2b0ae8b065dcab0010b794702e6e75794cdae5cddec360fac3
 ---
 
-##### Do startu trzeciej edycji [Ultrakrew "Każdy ma swój Krwiobieg"](https://www.facebook.com/Ultrakrew/) zostało mniej niż 99 dni. KTO BĘDZIE Z NAMI?
+<p class="dek">Do startu trzeciej edycji <a href="https://www.facebook.com/Ultrakrew/">Ultrakrew "Każdy ma swój Krwiobieg"</a> zostało mniej niż 99 dni. KTO BĘDZIE Z NAMI?</p>
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/zrobmy-to-razem/plakat-ultrakrew.jpg)
 
