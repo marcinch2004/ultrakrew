@@ -28,6 +28,11 @@ typography:
     lineHeight: 1.15
   title:
     fontFamily: "Rubik, sans-serif"
+    fontSize: "clamp(1.45rem, 1.1rem + 1.5vw, 1.7rem)"
+    fontWeight: 700
+    lineHeight: 1.15
+  section:
+    fontFamily: "Rubik, sans-serif"
     fontSize: "clamp(1.25rem, 2.5vw, 1.7rem)"
     fontWeight: 700
     lineHeight: 1.15
@@ -145,7 +150,8 @@ The palette is the heart, the map, and the paper around them.
 
 - **Display** (700, clamp(2rem, 5vw, 3rem), 1.15): The page `h1`. Coral, uppercase. It lives in the layout, not in the article.
 - **Headline** (700, clamp(1.7rem, 4vw, 2.6rem), 1.15): A campaign `h2` in the homepage story, and the team title. Uppercase. Not the size of a chapter inside a document.
-- **Title** (700, clamp(1.25rem, 2.5vw, 1.7rem), 1.15): A prose `h2` (`##` in the editor). A chapter of a statute, a regulation, or an ordinary page. Uppercase.
+- **Title** (700, clamp(1.45rem, 1.1rem + 1.5vw, 1.7rem), 1.15): A prose `h2` (`##` in the editor). A chapter of a statute, a regulation, or an ordinary page. Uppercase. The floor stays a step above the body on a phone.
+- **Section** (700, clamp(1.25rem, 2.5vw, 1.7rem), 1.15): An `h3` outside the article, such as a homepage story section. Uppercase. Inside an article the same level is the 1.15rem label.
 - **Body** (400, 1.125rem, 1.5): Paragraphs and lists. Maximum about 65ch.
 - **Label** (700, 1.05rem, 1.15): A prose `h4` (`####`), a statute `h3` (`###` on a legal page), a contents group label, and a post lead. Sentence case, black. An ordinary `h3` (`###` outside a legal page) is the 1.15rem uppercase label, one step larger.
 
@@ -153,7 +159,7 @@ The palette is the heart, the map, and the paper around them.
 
 **The Editor Role Rule.** An editor uses headings, lists, links, and emphasis. The page CSS assigns the sizes above. The article does not carry presentation classes.
 
-**The Lead Rule.** The opening sentence of an older post is the `lead` field. It is Rubik, 1.05rem, bold. It is not a heading, so the outline does not skip.
+**The Lead Rule.** The opening sentence of an older post is the `lead` field. It is Rubik, 1.05rem, bold, with line-height 1.45. Its width is the article column, 36.5rem, because 65ch of Rubik is wider than 65ch of the body face. It is not a heading, so the outline does not skip.
 
 ## Layout
 
