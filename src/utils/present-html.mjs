@@ -1,4 +1,34 @@
+import { imageSizes, responsiveImage } from './images.mjs';
+
 /** Turn imported Markdown HTML into the sections the public layouts expect. */
+
+const LOGO_NAMES = {
+  saltus: 'Saltus',
+  interrisk: 'InterRisk',
+  muszynianka: 'Muszynianka',
+  'grupa-kety': 'Grupa Kęty',
+  hrset: 'HRSET',
+  stroer: 'Ströer',
+  hegelmann: 'Hegelmann',
+  'helios-media': 'Helios Media',
+  'trzy-wyspy-transparentne-tlo': 'Trzy Wyspy',
+  milenium: 'Milenium',
+  jantar: 'Jantar',
+  'lidologo-glowne-gold-rgb': 'Lidl',
+  bookingcamper: 'Booking Camper',
+  trackcourse: 'Trackcourse',
+  tpg: 'TPG',
+  iglotex: 'Iglotex',
+  'patronat-struk': 'Mieczysław Struk, Marszałek Województwa Pomorskiego',
+  'patronat-podkarpackie': 'Województwo Podkarpackie',
+  'wielkopolska-marszalek': 'Marszałek Województwa Wielkopolskiego',
+  'malopolska-marszalek': 'Marszałek Województwa Małopolskiego',
+  'gdansk-prezydent-new': 'Prezydent Gdańska',
+  'gdynia-kosiorek': 'Prezydent Gdyni',
+  rumia: 'Miasto Rumia',
+  'kolobrzeg-prezydent': 'Prezydent Kołobrzegu',
+  leba: 'Miasto Łeba',
+};
 
 const BLOCK = /<(h[2-5]|p|ul|ol|blockquote|figure|div)\b[^>]*>[\s\S]*?<\/\1>/gi;
 
@@ -15,7 +45,9 @@ export function presentHome(html) {
   const map = isImage(parts[index]) ? parts[index++] : null;
   const banner = isImage(parts[index]) ? parts[index++] : null;
   const rest = parts.slice(index);
-  const partnerAt = rest.findIndex((part) => part.type === 'h4' && /partnerzy|patronat/i.test(textOf(part.html)));
+  const partnerAt = rest.findIndex(
+    (part) => (part.type === 'h2' || part.type === 'h4') && /partnerzy|patronat/i.test(textOf(part.html)),
+  );
   const storyParts = partnerAt === -1 ? rest : rest.slice(0, partnerAt);
   const partnerParts = partnerAt === -1 ? [] : rest.slice(partnerAt);
 
@@ -54,7 +86,7 @@ export function presentTeam(html) {
 export function presentSupport(html) {
   const parts = parseBlocks(html);
   const headings = parts
-    .map((part, index) => (part.type === 'h4' ? index : -1))
+    .map((part, index) => (part.type === 'h3' || part.type === 'h4' ? index : -1))
     .filter((index) => index >= 0);
   if (headings.length === 0) return null;
 
@@ -70,10 +102,10 @@ export function presentSupport(html) {
 }
 
 /** Group photo runs and make single pictures open in the lightbox. */
-export function presentProse(html) {
+export function presentProse(html, label = '') {
   const parts = parseBlocks(html);
   if (parts.length === 0) return html;
-  return renderFlow(parts, 3);
+  return renderFlow(parts, 3, label);
 }
 
 function parseBlocks(html) {
@@ -136,20 +168,27 @@ function renderPartners(parts) {
   return html;
 }
 
-function renderFlow(parts, minGroup) {
+function renderFlow(parts, minGroup, fallbackLabel = '') {
   let html = '';
   let images = [];
+  let heading = fallbackLabel;
   const flush = () => {
     if (images.length === 0) return;
-    html += images.length >= minGroup ? photoGallery(images) : images.map(contentFigure).join('\n');
+    const alts = altsFor(images, heading);
+    html +=
+      images.length >= minGroup
+        ? photoGallery(images, alts)
+        : images.map((part, index) => contentFigure(part, alts[index])).join('\n');
     images = [];
   };
   for (const part of parts) {
-    if (isImage(part)) images.push(part);
-    else {
-      flush();
-      html += part.html;
+    if (isImage(part)) {
+      images.push(part);
+      continue;
     }
+    flush();
+    if (/^h[2-5]$/.test(part.type)) heading = textOf(part.html);
+    html += part.html;
   }
   flush();
   return html;
@@ -170,27 +209,29 @@ function eventDates(parts) {
 }
 
 function illustration(part) {
-  const image = imageTag(part.html);
+  const image = imageTag(part.html, imageSizes.hero);
   return `<figure class="main-illustration">${image}</figure>`;
 }
 
 function bannerFigure(part) {
-  const image = imageTag(part.html);
+  const image = imageTag(part.html, imageSizes.hero);
   return `<figure class="section-banner">${image}</figure>`;
 }
 
-function contentFigure(part) {
-  const { src, alt } = imageAttrs(part.html);
+function contentFigure(part, alt) {
+  const { src } = imageAttrs(part.html);
   if (!src) return part.html;
-  return `<figure class="content-figure"><a href="${escapeAttr(src)}"><img src="${escapeAttr(src)}" alt="${escapeAttr(alt)}" loading="lazy"></a></figure>`;
+  const image = renderImg({ src, alt, loading: 'lazy', sizes: imageSizes.figure });
+  return `<figure class="content-figure"><a href="${escapeAttr(src)}">${image}</a></figure>`;
 }
 
-function photoGallery(parts) {
+function photoGallery(parts, alts) {
   const items = parts
-    .map((part) => {
-      const { src, alt } = imageAttrs(part.html);
+    .map((part, index) => {
+      const { src } = imageAttrs(part.html);
       if (!src) return '';
-      return `<li><a href="${escapeAttr(src)}"><img src="${escapeAttr(src)}" alt="${escapeAttr(alt)}" loading="lazy"></a></li>`;
+      const image = renderImg({ src, alt: alts[index], loading: 'lazy', sizes: imageSizes.gallery });
+      return `<li><a href="${escapeAttr(src)}">${image}</a></li>`;
     })
     .join('');
   return `<ul class="photo-gallery">${items}</ul>`;
@@ -201,7 +242,9 @@ function logoGrid(parts) {
     .map((part) => {
       const { src, alt } = imageAttrs(part.html);
       if (!src) return '';
-      return `<li><img src="${escapeAttr(src)}" alt="${escapeAttr(alt)}" loading="lazy"></li>`;
+      const name = usableAlt(alt, src) || LOGO_NAMES[fileStem(src)] || '';
+      const image = renderImg({ src, alt: name, loading: 'lazy', sizes: imageSizes.logo });
+      return `<li>${image}</li>`;
     })
     .join('');
   return `<ul class="logo-grid">${items}</ul>`;
@@ -224,13 +267,65 @@ function memberCard(member) {
     .filter(Boolean)
     .map((line) => `<figcaption>${escapeHtml(line)}</figcaption>`)
     .join('');
-  return `<li class="team-member"><figure><img src="${escapeAttr(src ?? '')}" alt="${escapeAttr(alt || name)}" loading="lazy">${caption}</figure><div>${rest.join('\n')}</div></li>`;
+  const image = renderImg({
+    src,
+    alt: usableAlt(alt, src) || name,
+    loading: 'lazy',
+    sizes: imageSizes.team,
+  });
+  return `<li class="team-member"><figure>${image}${caption}</figure><div>${rest.join('\n')}</div></li>`;
 }
 
-function imageTag(html) {
+function imageTag(html, sizes) {
   const { src, alt } = imageAttrs(html);
   if (!src) return html;
-  return `<img src="${escapeAttr(src)}" alt="${escapeAttr(alt)}">`;
+  return renderImg({ src, alt: usableAlt(alt, src), sizes });
+}
+
+function renderImg({ src, alt, loading, sizes }) {
+  const responsive = responsiveImage(src, sizes);
+  const attrs = [
+    `src="${escapeAttr(src)}"`,
+    responsive.srcset ? `srcset="${escapeAttr(responsive.srcset)}"` : '',
+    responsive.srcset && sizes ? `sizes="${escapeAttr(sizes)}"` : '',
+    `alt="${escapeAttr(alt)}"`,
+    responsive.width ? `width="${responsive.width}"` : '',
+    responsive.height ? `height="${responsive.height}"` : '',
+    loading ? `loading="${loading}"` : '',
+  ].filter(Boolean);
+  return `<img ${attrs.join(' ')}>`;
+}
+
+function altsFor(parts, context) {
+  const missing = parts.filter((part) => {
+    const { src, alt } = imageAttrs(part.html);
+    return !usableAlt(alt, src);
+  }).length;
+  let count = 0;
+  return parts.map((part) => {
+    const { src, alt } = imageAttrs(part.html);
+    const usable = usableAlt(alt, src);
+    if (usable) return usable;
+    count += 1;
+    if (context && missing > 1) return `${context}, zdjęcie ${count}`;
+    if (context) return context;
+    if (missing > 1) return `Zdjęcie ${count}`;
+    return 'Zdjęcie';
+  });
+}
+
+function usableAlt(alt, src) {
+  const text = alt.trim();
+  if (!text) return '';
+  const stem = fileStem(src);
+  if (text.toLowerCase() === stem.toLowerCase()) return '';
+  if (/\d+px$/i.test(text) && !text.includes(' ')) return '';
+  return text;
+}
+
+function fileStem(src) {
+  const name = decodeURIComponent(src.split('?')[0].split('/').pop() || '');
+  return name.replace(/\.[a-z0-9]+$/i, '');
 }
 
 function isDate(part) {

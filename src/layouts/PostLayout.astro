@@ -6,6 +6,7 @@ import Gallery from '../components/Gallery.astro';
 import Lightbox from '../components/Lightbox.astro';
 import { site } from '../data/site';
 import { formatDate, isoDate } from '../utils/dates';
+import { imageSizes, responsiveImage } from '../utils/images.mjs';
 import { mediaUrl } from '../utils/media';
 
 interface Props {
@@ -18,7 +19,9 @@ const { post, newer, older } = Astro.props;
 const description = post.data.seoDescription || post.data.excerpt || site.description;
 const title = post.data.seoTitle || post.data.title;
 const image = mediaUrl(post.data.featuredImage);
-const body = post.rendered?.html ? presentProse(post.rendered.html) : '';
+const featured = image ? responsiveImage(image, imageSizes.featured) : {};
+const featuredAlt = post.data.featuredImageAlt || post.data.title;
+const body = post.rendered?.html ? presentProse(post.rendered.html, post.data.title) : '';
 ---
 
 <BaseLayout title={title} description={description}>
@@ -29,7 +32,16 @@ const body = post.rendered?.html ? presentProse(post.rendered.html) : '';
     <h1>{post.data.title}</h1>
     {
       image && (
-        <img class="featured" src={image} alt={post.data.featuredImageAlt} loading="eager" />
+        <img
+          class="featured"
+          src={image}
+          srcset={featured.srcset}
+          sizes={featured.srcset ? imageSizes.featured : undefined}
+          width={featured.width}
+          height={featured.height}
+          alt={featuredAlt}
+          loading="eager"
+        />
       )
     }
     {

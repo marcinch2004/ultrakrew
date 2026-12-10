@@ -47,7 +47,7 @@ Akcja „Każdy ma swój krwiobieg” to charytatywne pokonanie całego polskieg
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-10.jpeg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/uk-koszulka.jpeg)
+![Koszulka Ultrakrew](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/uk-koszulka.jpeg)
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/poznaj-nas-i-dolacz-do-akcji.jpg)
 
@@ -59,7 +59,7 @@ Akcja „Każdy ma swój krwiobieg” to charytatywne pokonanie całego polskieg
 
 <h2 id="section-1">Dlaczego to robimy?</h2>
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/uck.jpeg)
+![Uniwersyteckie Centrum Kliniczne w Gdańsku](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/uck.jpeg)
 
 Szpital UCK / fot: Facebook
 
@@ -85,7 +85,7 @@ Jacek z Jolą (żoną) napisali [artykuł](https://lnkd.in/d3jbYjV), po którym 
 
 W historii Asi największe wrażenie robią liczby: by przeżyć i wyzdrowieć potrzebowała 171 opakowań osocza. A to oznacza, że 171 osób musiało oddać krew. Osocze jest podawane z użyciem specjalistycznego sprzętu, gdzie jednorazowa aplikacja trwa kilka godzin. Takich podań robi się n-liczba. A to oznacza ogromny wysiłek.
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/inphographics.svg)
+![Infografika: 171 krwiodawców, 171 opakowań osocza i jedno uratowane życie](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/inphographics.svg)
 
 Szpital UCK
 
@@ -95,60 +95,60 @@ A zatem idea Jacka i ultra ekipy to: 550 km za 171 opakowań osocza przyjętych 
 
 „Każdy ma swój krwiobieg” – to myśl przewodnia naszej akcji. Jesteśmy zdania, że każdy człowiek jest odpowiedzialny za siebie. Za to co robi dla jakości, zdrowia swojej krwi. Jesteśmy odpowiedzialni za to, by maksymalnie wykorzystać to, na co mamy wpływ dbając o siebie. Odpowiedzialni będziemy również wtedy, kiedy pomyślimy – a co kiedy moja dbałość nie wystarczy? Co kiedy pomimo zdrowego trybu życia będę bezradny wobec tego, co dzieje się w moim ciele? Dlatego takie miejsca jak szpitale uniwersyteckie, specjalistyczny sprzęt dostęp do leków (nierefundowanych w rzadkich chorobach) oraz świetnej kadry to podstawa naszego bezpieczeństwa.
 
-![ludzie-530px](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/ludzie.svg)
+![Każdy ma swój krwiobieg](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/ludzie.svg)
 
-#### Partnerzy:
+## Partnerzy:
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/saltus.webp)
+![Saltus](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/saltus.webp)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/interrisk.jpg)
+![InterRisk](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/interrisk.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/muszynianka.jpg)
+![Muszynianka](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/muszynianka.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/grupa-kety.jpg)
+![Grupa Kęty](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/grupa-kety.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hrset.jpg)
+![HRSET](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hrset.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/stroer.jpg)
+![Ströer](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/stroer.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hegelmann.jpg)
+![Hegelmann](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hegelmann.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/helios-media.jpg)
+![Helios Media](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/helios-media.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trzy-wyspy-transparentne-tlo.png)
+![Trzy Wyspy](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trzy-wyspy-transparentne-tlo.png)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/milenium.jpg)
+![Milenium](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/milenium.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jantar.jpg)
+![Jantar](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jantar.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/lidologo-glowne-gold-rgb.png)
+![Lidl](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/lidologo-glowne-gold-rgb.png)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/bookingcamper.jpg)
+![Booking Camper](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/bookingcamper.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trackcourse.jpg)
+![Trackcourse](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trackcourse.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/tpg.png)
+![TPG](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/tpg.png)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/iglotex.png)
+![Iglotex](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/iglotex.png)
 
-#### Patronat honorowy:
+## Patronat honorowy:
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-struk.jpg)
+![Mieczysław Struk, Marszałek Województwa Pomorskiego](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-struk.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-podkarpackie.jpg)
+![Województwo Podkarpackie](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-podkarpackie.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/wielkopolska-marszalek.jpg)
+![Marszałek Województwa Wielkopolskiego](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/wielkopolska-marszalek.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/malopolska-marszalek.png)
+![Marszałek Województwa Małopolskiego](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/malopolska-marszalek.png)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdansk-prezydent-new.jpg)
+![Prezydent Gdańska](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdansk-prezydent-new.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdynia-kosiorek.jpg)
+![Prezydent Gdyni](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdynia-kosiorek.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/rumia.jpg)
+![Miasto Rumia](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/rumia.jpg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/kolobrzeg-prezydent.png)
+![Prezydent Kołobrzegu](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/kolobrzeg-prezydent.png)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/leba.jpg)
+![Miasto Łeba](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/leba.jpg)
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/pusty-empty.jpg)

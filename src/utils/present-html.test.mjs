@@ -33,6 +33,7 @@ test('homepage splits the route, the story gallery, and the logo rows', () => {
   assert.match(presented.story, /class="story"/);
   assert.match(presented.story, /class="photo-gallery"/);
   assert.match(presented.story, /href="\/media\/a\.jpg"/);
+  assert.match(presented.story, /alt="Poznaj nas, zdjęcie 1"/);
   assert.match(presented.story, /id="section-1"/);
   assert.doesNotMatch(presented.story, /logo-a/);
   assert.match(presented.partners, /Partnerzy:/);
@@ -91,6 +92,7 @@ test('a prose run of photos becomes one gallery and a single photo stays a figur
   assert.match(html, /class="content-figure"/);
   assert.match(html, /alt="Start"/);
   assert.match(html, /class="photo-gallery"/);
+  assert.match(html, /alt="Zdjęcie 1"/);
   assert.match(html, /three\.jpg/);
   assert.equal(html.match(/photo-gallery/g)?.length, 1);
 });

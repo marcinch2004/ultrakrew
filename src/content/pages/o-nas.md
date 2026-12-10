@@ -19,7 +19,7 @@ Do chwili obecnej (stan na 01.12.2022) zebraliśmy łącznie ponad 3800 litrów 
 
 Edycjom ogólnopolskim nie towarzyszą żadne zbiórki finansowe, a udział w wydarzeniu jest bezpłatny.
 
-#### **CELEM STOWARZYSZENIA ZGODNIE Z STATUTEM JEST:**
+<h3 class="section-label">CELEM STOWARZYSZENIA ZGODNIE Z STATUTEM JEST:</h3>
 
 1. Działanie na rzecz kultury fizycznej i sportu, w tym także na rzecz rekreacji oraz profilaktyki zdrowotnej i żywienia,
 2. Krzewienie zamiłowania do systematycznego uprawiania rekreacji ruchowej i sportu oraz mobilizacja społeczeństwa do utrzymania oraz podnoszenia sprawności fizycznej,
@@ -31,19 +31,19 @@ Edycjom ogólnopolskim nie towarzyszą żadne zbiórki finansowe, a udział w wy
 8. Promowanie samorządów i obszarów na terenie których organizowane będą zawody sportowe i imprezy rekreacyjno-sportowe,
 9. Świadczenie pomocy społecznej.
 
-##### KONTAKT
+<h4 class="section-label quiet">KONTAKT</h4>
 
 - **E-mail:**
   [mail@ultrakrew.pl](mailto:mail@ultrakrew.pl)
 - **Telefon:**
   534 106 539
 
-##### ADRES REJESTROWY
+<h4 class="section-label quiet">ADRES REJESTROWY</h4>
 
 - Gen. Kazimierza Sosnkowskiego 1C/8
 - 80-041 Gdańsk
 
-##### STOWARZYSZENIE ULTRAKREW
+<h4 class="section-label quiet">STOWARZYSZENIE ULTRAKREW</h4>
 
 - **Forma prawna:**
   Stowarzyszenie rejestrowe

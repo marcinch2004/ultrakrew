@@ -1,4 +1,5 @@
 ---
+import { imageSizes, responsiveImage } from '../utils/images.mjs';
 import { mediaUrl } from '../utils/media';
 
 interface ImageItem {
@@ -21,18 +22,21 @@ const { items } = Astro.props;
     <ul class="photo-gallery">
       {items.map((item) => {
         const src = mediaUrl(item.image);
+        const picture = src ? responsiveImage(src, imageSizes.gallery) : {};
         return (
           <li>
             <a
               href={src}
-              data-pswp-width={item.width}
-              data-pswp-height={item.height}
+              data-pswp-width={item.width || picture.width}
+              data-pswp-height={item.height || picture.height}
             >
               <img
                 src={src}
-                alt={item.alt ?? ''}
-                width={item.width}
-                height={item.height}
+                srcset={picture.srcset}
+                sizes={picture.srcset ? imageSizes.gallery : undefined}
+                alt={item.alt || item.caption || 'Zdjęcie z galerii'}
+                width={item.width || picture.width}
+                height={item.height || picture.height}
                 loading="lazy"
               />
             </a>

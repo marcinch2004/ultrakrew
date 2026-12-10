@@ -58,18 +58,38 @@ const linkIsCurrent = (href: string) => current === href;
 <script>
   const button = document.querySelector<HTMLButtonElement>('[data-menu-button]');
   const menu = document.querySelector<HTMLElement>('[data-menu]');
+  const main = document.querySelector('main');
+  const footer = document.querySelector('footer');
   const mobile = window.matchMedia('(max-width: 799px)');
+
+  const setInert = (element: Element | null, inert: boolean) => {
+    if (!element) return;
+    if (inert) element.setAttribute('inert', '');
+    else element.removeAttribute('inert');
+  };
 
   const sync = () => {
     const open = menu?.classList.contains('is-open') ?? false;
-    if (mobile.matches && !open) menu?.setAttribute('inert', '');
-    else menu?.removeAttribute('inert');
+    const narrow = mobile.matches;
+    setInert(menu ?? null, narrow && !open);
+    setInert(main, narrow && open);
+    setInert(footer, narrow && open);
+  };
+
+  const close = () => {
+    menu?.classList.remove('is-open');
+    button?.setAttribute('aria-expanded', 'false');
+    sync();
+    if (mobile.matches) button?.focus();
   };
 
   button?.addEventListener('click', () => {
     const open = menu?.classList.toggle('is-open') ?? false;
     button.setAttribute('aria-expanded', String(open));
     sync();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu?.classList.contains('is-open')) close();
   });
   mobile.addEventListener('change', sync);
   sync();

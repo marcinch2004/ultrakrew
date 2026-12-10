@@ -1,6 +1,7 @@
 ---
 import type { Post } from '../utils/content';
 import { formatDate, isoDate } from '../utils/dates';
+import { imageSizes, responsiveImage } from '../utils/images.mjs';
 import { mediaUrl } from '../utils/media';
 
 interface Props {
@@ -17,12 +18,22 @@ const { posts } = Astro.props;
     <ul class="post-list">
       {posts.map((post) => {
         const image = mediaUrl(post.data.featuredImage);
+        const picture = image ? responsiveImage(image, imageSizes.teaser) : {};
+        const imageAlt = post.data.featuredImageAlt || post.data.title;
         const category = post.data.categories.find((item) => item !== 'uncategorized');
         return (
           <li class="post-teaser">
             {image && (
               <a class="teaser-image" href={`/${post.id}/`}>
-                <img src={image} alt={post.data.featuredImageAlt} loading="lazy" />
+                <img
+                  src={image}
+                  srcset={picture.srcset}
+                  sizes={picture.srcset ? imageSizes.teaser : undefined}
+                  width={picture.width}
+                  height={picture.height}
+                  alt={imageAlt}
+                  loading="lazy"
+                />
               </a>
             )}
             <p class="post-meta">

@@ -1,6 +1,6 @@
 ---
 import type { Page } from '../utils/content';
-import { presentSupport, presentTeam } from '../utils/present-html.mjs';
+import { presentProse, presentSupport, presentTeam } from '../utils/present-html.mjs';
 import BaseLayout from './BaseLayout.astro';
 import CoastMap from '../components/CoastMap.astro';
 import CopyAccount from '../components/CopyAccount.astro';
@@ -19,6 +19,7 @@ const layout = page.data.layout;
 const filledMap = layout === 'team' || layout === 'support';
 const teamHtml = layout === 'team' ? presentTeam(page.rendered?.html ?? '') : null;
 const support = layout === 'support' ? presentSupport(page.rendered?.html ?? '') : null;
+const prose = layout === 'default' ? presentProse(page.rendered?.html ?? '', page.data.title) : '';
 ---
 
 <BaseLayout title={title} description={description}>
@@ -42,9 +43,7 @@ const support = layout === 'support' ? presentSupport(page.rendered?.html ?? '')
           <>
             {layout === 'support' && page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
             <Gallery items={page.data.gallery} />
-            <div class="prose">
-              <slot />
-            </div>
+            {prose ? <div class="prose" set:html={prose} /> : <div class="prose"><slot /></div>}
           </>
         )
       }

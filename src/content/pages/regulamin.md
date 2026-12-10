@@ -43,12 +43,8 @@ sourceHash: 29c9cfbc91fe05177d07bc97d9891db3b022c889b84014a3da10ac7e7d380c10
 
 
 
-<div class="wp-block-column" style="flex-basis:66.66%">
-<h2 class="wp-block-heading" id="to-the-top">Regulamin</h2>
-
-
-
-<h5 class="wp-block-heading" id="Cele-i-założenia-biegu" style="text-transform:none">I. Cele i założenia biegu</h5>
+<div class="wp-block-column" id="to-the-top" style="flex-basis:66.66%">
+<h2 class="wp-block-heading section-label quiet" id="Cele-i-założenia-biegu">I. Cele i założenia biegu</h2>
 
 
 
@@ -56,7 +52,7 @@ sourceHash: 29c9cfbc91fe05177d07bc97d9891db3b022c889b84014a3da10ac7e7d380c10
 
 
 
-<h5 class="wp-block-heading" id="Organizatorzy">II. Organizatorzy</h5>
+<h2 class="wp-block-heading section-label quiet" id="Organizatorzy">II. Organizatorzy</h2>
 
 
 
@@ -64,7 +60,7 @@ sourceHash: 29c9cfbc91fe05177d07bc97d9891db3b022c889b84014a3da10ac7e7d380c10
 
 
 
-<h5 class="wp-block-heading" id="Termin-i-miejsce">III. Termin i miejsce</h5>
+<h2 class="wp-block-heading section-label quiet" id="Termin-i-miejsce">III. Termin i miejsce</h2>
 
 
 
@@ -72,7 +68,7 @@ sourceHash: 29c9cfbc91fe05177d07bc97d9891db3b022c889b84014a3da10ac7e7d380c10
 
 
 
-<h5 class="wp-block-heading" id="Zasady-uczestnictwa">IV. Zasady uczestnictwa</h5>
+<h2 class="wp-block-heading section-label quiet" id="Zasady-uczestnictwa">IV. Zasady uczestnictwa</h2>
 
 
 
@@ -80,7 +76,7 @@ sourceHash: 29c9cfbc91fe05177d07bc97d9891db3b022c889b84014a3da10ac7e7d380c10
 
 
 
-<h5 class="wp-block-heading" id="Postanowienia-końcowe">V. Postanowienia końcowe</h5>
+<h2 class="wp-block-heading section-label quiet" id="Postanowienia-końcowe">V. Postanowienia końcowe</h2>
 
 
 
