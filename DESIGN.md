@@ -48,9 +48,16 @@ rounded:
   card: "1rem"
   pill: "2rem"
 spacing:
+  gutter: "1rem"
+  page-start: "1.5rem"
+  sheet-inline: "clamp(1rem, 3vw, 2.5rem)"
+  band-inline: "clamp(1.25rem, 6vw, 6rem)"
+  column: "82.5rem"
+  reading: "52rem"
+  measure: "65ch"
   toc: "16rem"
   column-gap: "2rem"
-  measure: "65ch"
+  card-gap: "1.5rem"
 components:
   button-primary:
     backgroundColor: "{colors.primary-text}"
@@ -150,7 +157,9 @@ The palette is the heart, the map, and the paper around them.
 
 ## Layout
 
-The page column is at most 82.5rem. A legal document is a row: a 16rem contents list, a 2rem gap, then the article at about 65ch. The list sticks under the header. Below 800px the row stacks, the list hides, and a "Spis treści" button opens it.
+The page column is at most 82.5rem. The gutter is 1rem from the viewport until that column is centered; the same edge holds the logo, the footer, the blog title, a post, and the 404. A page title starts 1.5rem under the header. Blog cards share the title's left edge and leave 1.5rem between columns. A page sheet keeps its frame on the column edge and insets the text with clamp(1rem, 3vw, 2.5rem). The campaign band and the partner block inset their contents with clamp(1.25rem, 6vw, 6rem). A post column is 52rem. These sizes are the spacing variables on `:root`.
+
+A legal document is a row: a 16rem contents list, a 2rem gap, then the article at about 65ch. The list sticks under the header. Below 800px the row stacks, the list hides, and a "Spis treści" button opens it.
 
 Depth 2 of that list links each `h2`. Depth 3, used on the GoKrew page, prints each `h2` as a label and links the `h3` paragraphs under it. "Do góry" is the first link and points at the article.
 
@@ -184,7 +193,7 @@ Corners are small and functional. Buttons use 0.4rem. Photographs in the article
 - **Background:** White card on the blue support band. The sheet behind a page is gray.
 - **Shadow Strategy:** None.
 - **Border:** The page sheet is 2px coast blue. The support card has no border.
-- **Internal Padding:** Support card 0.4rem 1.4rem 1.2rem. Page sheet about 1.5rem to 2.5rem on the sides.
+- **Internal Padding:** Support card 0.4rem 1.4rem 1.2rem. Page sheet sides use the sheet inset, 1rem up to 2.5rem. The sheet's top padding is the page start, 1.5rem.
 
 ### Navigation
 
