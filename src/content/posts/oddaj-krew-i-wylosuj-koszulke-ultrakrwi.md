@@ -10,11 +10,11 @@ categories:
 featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/oddaj-krew-i-wylosuj-koszulke-ultrakrwi/akcja-zdjecie.jpg
 sourceId: 1096
 sourceHash: 48468c21ff5868a81b5db03a5f13ab7af1cd5d4c396b5de84b77c518634b2de2
+lead: "Podobnie jak w zeszłym roku, zapraszamy Was do nadsyłania swoich zdjęć z donacji. Do wylosowania mamy 200 koszulek technicznych Ultrakrwi. Po 100 sztuk dla każdej płci"
 ---
 
-<p class="dek">Podobnie jak w zeszłym roku, zapraszamy Was do nadsyłania swoich zdjęć z donacji. Do wylosowania mamy 200 koszulek technicznych Ultrakrwi. Po 100 sztuk dla każdej płci</p>
 
-<h2 class="section-label">Zasady:</h2>
+### Zasady:
 
 1. Zrób sobie zdjęcie podczas oddawania krwi lub jej składników na nasze hasło ULTRAKREW z kartką z napisem [#ultrakrew](https://www.facebook.com/hashtag/ultrakrew) lub naszym plakatem. UWAGA!: W tym roku nie przyjmujemy zdjęć samej książeczki. Wyjątek stanowią osoby, które były na donacji 2 i 3 grudnia.
 

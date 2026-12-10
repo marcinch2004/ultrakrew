@@ -64,6 +64,10 @@ The route start and finish are date fields on the home page. The map badges and 
 
 R2, the media domain `media.ultrakrew.pl`, the auth worker, and GitHub deploy are specified with placeholders. Remote tests are pending until credentials exist. The full media upload waits for a successful small R2 publishing test.
 
+### D015 — Legal text is Markdown, and the template builds the contents
+
+Statute, regulations, and the GoKrew terms are Markdown headings and lists. Sveltia edits those with its own heading and list styles. The public page keeps the current sizes: a prose chapter is the smaller heading, a statute paragraph is the quiet 1.05rem heading, a nested list is lower-alpha. The contents column is not stored in the article. Depth 2 links the chapters. The GoKrew page sets `tocDepth: 3`, so each document title is a label and the paragraphs are the links. A post lead is a plain-text field, not a class in the body.
+
 ## Still open
 
 No Buy Me a Coffee URL was provided, so that button is not part of the site. GA4 stays unloaded. No text beyond the truncated build instruction was provided, so the written plan is the scope.

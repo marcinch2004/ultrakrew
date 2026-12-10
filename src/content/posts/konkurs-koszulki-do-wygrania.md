@@ -10,9 +10,9 @@ categories:
 featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/uk-koszulka.jpeg
 sourceId: 544
 sourceHash: 418a54b5e3f1a52327796f0d1aac4818c018045d677a33020024e7885417c60b
+lead: "KRWIODAWCY TO JEST DLA WAS – mamy 120 koszulek sportowych Ultrakrwi. Dajcie znać innym w sieci, zróbmy znowu pozytywny hałas."
 ---
 
-<p class="dek">KRWIODAWCY TO JEST DLA WAS – mamy 120 koszulek sportowych Ultrakrwi. Dajcie znać innym w sieci, zróbmy znowu pozytywny hałas.</p>
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-koszulki-do-wygrania/krwiodawcy-to-jest-dla-was-mamy-120-koszulek-sportowych-ultrakrwi-dajcie-znac-innym-w-sieci-zrobmy-znowu-pozytywny-halas.png)
 

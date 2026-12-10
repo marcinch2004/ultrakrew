@@ -9,9 +9,9 @@ categories:
 featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/adam-korol-ambasadorem-ultrakrwi/adam-korol.jpg
 sourceId: 315
 sourceHash: f4939431bed4d23de9d9d2bba23493a736059a868415b0bc6f74b546fbefc3f9
+lead: "Do grona naszych Ambasadorów dołączył Adam Korol, złoty medalista olimpijski z Pekinu i 4-krotny Mistrz Świata."
 ---
 
-<p class="dek">Do grona naszych Ambasadorów dołączył Adam Korol, złoty medalista olimpijski z Pekinu i 4-krotny Mistrz Świata.</p>
 
 Adam Korol jest z Ultrakrwią, bo nasza idea jest mu bliska. Przeczytajcie, co pisze o swojej decyzji: „Lubię biegać, a jeszcze bardziej lubię, gdy taki bieg ma konkretny cel. Startując w akcji Ultrakrew pomagamy tym, którzy – jeśli tego nie zrobimy – mają marne szanse na happy end. Z Wami, Z Tobą, ze mną – uda się!” Adamie, dziękujemy.
 

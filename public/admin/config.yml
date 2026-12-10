@@ -153,6 +153,11 @@ collections:
         widget: text
         required: false
         hint: Zostaw puste, aby użyć zajawki.
+      - name: lead
+        label: Lid
+        widget: text
+        required: false
+        hint: Pierwsze zdanie wpisu, rysowane nad treścią. Zostaw puste, jeśli wpis ma się zaczynać od zwykłego akapitu.
       - name: body
         label: Treść
         widget: markdown
@@ -211,6 +216,17 @@ collections:
           - { label: Zespół, value: team }
           - { label: Wsparcie, value: support }
           - { label: Dokument, value: legal }
+      - name: tocDepth
+        label: Głębokość spisu
+        widget: number
+        required: false
+        value_type: int
+        min: 2
+        max: 3
+        condition:
+          field: layout
+          value: legal
+        hint: 2 — rozdziały. 3 — paragrafy pod tytułami. Puste znaczy 2.
       - name: edition
         label: Hasło edycji
         widget: string
@@ -371,4 +387,4 @@ collections:
       - name: body
         label: Treść
         widget: markdown
-        hint: Strona główna zaczyna się od mapy. Daty, liczniki i logotypy są polami powyżej, a śródtytuł edycji zostaje w tekście nad plakatem. Statut, regulamin i strona aplikacji — włącz tryb źródła, żeby zachować HTML nagłówków i list.
+        hint: Strona główna zaczyna się od mapy. Daty, liczniki i logotypy są polami powyżej, a śródtytuł edycji zostaje w tekście nad plakatem. Nagłówki, listy i linki. Spis dokumentów buduje się z nagłówków.

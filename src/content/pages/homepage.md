@@ -108,7 +108,7 @@ Akcja „Każdy ma swój krwiobieg” to charytatywne pokonanie całego polskieg
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jedenasta-edycja-zimowa-2027.jpeg)
 
-<h2 id="section-1">Dlaczego to robimy?</h2>
+## Dlaczego to robimy?
 
 ![Uniwersyteckie Centrum Kliniczne w Gdańsku](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/uck.jpeg)
 
@@ -122,7 +122,7 @@ Kolejny powód, to rozwijanie świadomości i wiedzy na temat rzadkich chorób k
 
 Naszą akcją chcemy uwrażliwić na dwie rzeczy. Po pierwsze, na to, co każdy z nas może zrobić we własnym zakresie na rzecz swojej zdrowej krwi. Z drugiej strony chcemy pokazać, że tam, gdzie osobisty wpływ się kończy lub nie działa – potrzebni są inni ludzie, sprzęt, leki, wiedza i doświadczeni lekarze..
 
-<h2 id="section-2">Skąd wziął się pomysł?</h2>
+## Skąd wziął się pomysł?
 
 Wszystko zaczęło się od dramatycznej historii Asi – osoby zdrowej i dbającej o siebie. Asia zachorowała nagle. Trafiła do szpitala a jej stan w ciągu kilku godzin okazał się krytyczny. Tocząc walkę o życie zapadła w śpiączkę. Lekarze z UCK zdiagnozowali u niej niezwykle rzadką chorobę, w wyniku której płytki krwi ulegają rozpadowi, tworząc skrzepy. Leczenie Asi i próba wyprowadzenia jej ze śpiączki polegały między innymi na podawaniu dużej ilości osocza z krwi. 90% przypadków osób, które zapadają na tę chorobę kończy się śmiertelnie.
 
@@ -132,7 +132,7 @@ Kiedy Asia była w śpiączce, Jacek (na co dzień ultra maratończyk) złożył
 
 Jacek z Jolą (żoną) napisali [artykuł](https://lnkd.in/d3jbYjV), po którym również inni ludzie zaczęli mówić i pisać, że chcą wesprzeć tę ideę. Chcemy inspirować i zachęcać do dzielenia się tym, co dobre. Nigdy nie wiemy, ilu ludzi wokół nas chce zrobić coś sensownego dla innych. Podejrzewamy jednak, że jest ich całkiem sporo. Potrzebują bodźca. Może Ty Czytelniku naszej strony będziesz bodźcem dla innych.
 
-<h2 id="section-3">Dlaczego Ultrakrew?</h2>
+## Dlaczego Ultrakrew?
 
 W historii Asi największe wrażenie robią liczby: by przeżyć i wyzdrowieć potrzebowała 171 opakowań osocza. A to oznacza, że 171 osób musiało oddać krew. Osocze jest podawane z użyciem specjalistycznego sprzętu, gdzie jednorazowa aplikacja trwa kilka godzin. Takich podań robi się n-liczba. A to oznacza ogromny wysiłek.
 
@@ -142,7 +142,7 @@ Szpital UCK
 
 A zatem idea Jacka i ultra ekipy to: 550 km za 171 opakowań osocza przyjętych przez Asię. Biegi ultra to długie dystanse, a ilość krwi potrzeba dla uratowania życia – to ultra dawka.
 
-<h2 id="section-4">Skąd hasło „Każdy ma swój krwiobieg?”</h2>
+## Skąd hasło „Każdy ma swój krwiobieg?”
 
 „Każdy ma swój krwiobieg” – to myśl przewodnia naszej akcji. Jesteśmy zdania, że każdy człowiek jest odpowiedzialny za siebie. Za to co robi dla jakości, zdrowia swojej krwi. Jesteśmy odpowiedzialni za to, by maksymalnie wykorzystać to, na co mamy wpływ dbając o siebie. Odpowiedzialni będziemy również wtedy, kiedy pomyślimy – a co kiedy moja dbałość nie wystarczy? Co kiedy pomimo zdrowego trybu życia będę bezradny wobec tego, co dzieje się w moim ciele? Dlatego takie miejsca jak szpitale uniwersyteckie, specjalistyczny sprzęt dostęp do leków (nierefundowanych w rzadkich chorobach) oraz świetnej kadry to podstawa naszego bezpieczeństwa.
 

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { presentHome, presentProse, presentSupport, presentTeam } from './present-html.mjs';
+import { presentHome, presentLegal, presentProse, presentSupport, presentTeam } from './present-html.mjs';
 
 const home = `
 <p>04.01 Start</p>
@@ -14,7 +14,7 @@ const home = `
 <p><img src="/media/c.jpg" alt=""></p>
 <h3>Jedenasta edycja</h3>
 <p><img src="/media/edition.jpg" alt="Edycja"></p>
-<h2 id="section-1">Dlaczego to robimy?</h2>
+<h2>Dlaczego to robimy?</h2>
 <p>Jest kilka powodów.</p>
 `;
 
@@ -29,7 +29,7 @@ test('homepage splits the route map from the story gallery', () => {
   assert.match(presented.story, /class="photo-gallery"/);
   assert.match(presented.story, /href="\/media\/a\.jpg"/);
   assert.match(presented.story, /alt="Poznaj nas, zdjęcie 1"/);
-  assert.match(presented.story, /id="section-1"/);
+  assert.match(presented.story, /<h2>Dlaczego to robimy\?<\/h2>/);
   assert.match(presented.story, /Jedenasta edycja/);
 });
 
@@ -85,4 +85,43 @@ test('a prose run of photos becomes one gallery and a single photo stays a figur
   assert.match(html, /alt="Zdjęcie 1"/);
   assert.match(html, /three\.jpg/);
   assert.equal(html.match(/photo-gallery/g)?.length, 1);
+});
+
+test('a legal contents list uses chapters, or paragraphs when asked', () => {
+  const html = `
+    <h2>Cele i założenia biegu</h2>
+    <p>Treść.</p>
+    <h2>Organizatorzy</h2>
+    <h3>§ 1. Postanowienia ogólne</h3>
+    <h2>Polityka prywatności</h2>
+    <h3>§ 1. Dane</h3>
+  `;
+  const chapters = presentLegal(html, 2);
+  assert.match(chapters.html, /id="cele-i-zalozenia-biegu"/);
+  assert.match(chapters.toc, /href="#tresc"/);
+  assert.match(chapters.toc, /Cele i założenia biegu/);
+  assert.doesNotMatch(chapters.toc, /Postanowienia ogólne/);
+
+  const paragraphs = presentLegal(html, 3);
+  assert.match(paragraphs.toc, /class="toc-label"/);
+  assert.match(paragraphs.toc, /Organizatorzy/);
+  assert.match(paragraphs.toc, /href="#1-postanowienia-ogolne"/);
+  assert.match(paragraphs.toc, /Polityka prywatności/);
+});
+
+test('a lead that repeats the first paragraph keeps the link inside that paragraph', () => {
+  const lead = 'Do startu Ultrakrew "Każdy ma swój Krwiobieg" zostało mniej niż 99 dni.';
+  const html = presentProse(
+    `<p>Do startu <a href="https://www.facebook.com/Ultrakrew/">Ultrakrew "Każdy ma swój Krwiobieg"</a> zostało mniej niż 99 dni.</p>`,
+    '',
+    lead,
+  );
+  assert.match(html, /<p class="dek">/);
+  assert.match(html, /href="https:\/\/www.facebook.com\/Ultrakrew\/"/);
+  const curly = presentProse(
+    `<p>Do startu <a href="https://www.facebook.com/Ultrakrew/">Ultrakrew “Każdy ma swój Krwiobieg”</a> zostało mniej niż 99 dni.</p>`,
+    '',
+    lead,
+  );
+  assert.match(curly, /<p class="dek">/);
 });

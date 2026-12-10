@@ -9,9 +9,9 @@ categories:
 featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/oddaj-krew-z-ultrakrwia/shutterstock-blood.jpg
 sourceId: 364
 sourceHash: 922dc9cfd6f1b33b40704ccece2c191bb3252d1d55027cb4bc6d66a8c01e34c8
+lead: "Każdy z Was, kto mieszka lub wybiera się na teren województw: pomorskiego, zachodniopomorskiego i warmińsko-mazurskiego i chce w ramach naszej akcji oddać krew - zapraszamy!"
 ---
 
-<p class="dek">Każdy z Was, kto mieszka lub wybiera się na teren województw: pomorskiego, zachodniopomorskiego i warmińsko-mazurskiego i chce w ramach naszej akcji oddać krew - zapraszamy!</p>
 
 fot. Shutterstock
 

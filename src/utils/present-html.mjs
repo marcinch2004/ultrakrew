@@ -64,10 +64,86 @@ export function presentSupport(html) {
 }
 
 /** Group photo runs and make single pictures open in the lightbox. */
-export function presentProse(html, label = '') {
+export function presentProse(html, label = '', lead = '') {
   const parts = parseBlocks(html);
-  if (parts.length === 0) return html;
-  return renderFlow(parts, 3, label);
+  const rendered = parts.length === 0 ? html : renderFlow(parts, 3, label);
+  return markLead(rendered, lead);
+}
+
+const PL = { ą: 'a', ć: 'c', ę: 'e', ł: 'l', ń: 'n', ó: 'o', ś: 's', ź: 'z', ż: 'z' };
+
+/** Legal pages keep their contents in the layout, built from the headings. */
+export function presentLegal(html, depth = 2) {
+  const used = new Set();
+  const headings = [];
+  const body = html.replace(/<h([23])\b([^>]*)>([\s\S]*?)<\/h\1>/gi, (full, level, attrs, inner) => {
+    const text = textOf(inner);
+    if (!text) return full;
+    let id = slugify(text);
+    const base = id;
+    let n = 2;
+    while (used.has(id)) id = `${base}-${n++}`;
+    used.add(id);
+    headings.push({ level: Number(level), id, text });
+    const rest = attrs.replace(/\s(?:id|class)="[^"]*"/gi, '');
+    return `<h${level}${rest} id="${escapeAttr(id)}">${inner}</h${level}>`;
+  });
+  return { html: body, toc: legalToc(headings, depth) };
+}
+
+function legalToc(headings, depth) {
+  const items = ['<p><a href="#tresc">Do góry</a></p>'];
+  if (depth >= 3) {
+    let index = 0;
+    while (index < headings.length) {
+      const heading = headings[index];
+      if (heading.level !== 2) {
+        items.push(tocLink(heading));
+        index += 1;
+        continue;
+      }
+      const children = [];
+      let next = index + 1;
+      while (next < headings.length && headings[next].level === 3) children.push(headings[next++]);
+      if (children.length > 0) {
+        items.push(`<p class="toc-label">${escapeHtml(heading.text)}</p>`);
+        items.push(...children.map(tocLink));
+      } else items.push(tocLink(heading));
+      index = next;
+    }
+  } else {
+    items.push(...headings.filter((heading) => heading.level === 2).map(tocLink));
+  }
+  return items.join('\n');
+}
+
+function tocLink(heading) {
+  return `<p><a href="#${escapeAttr(heading.id)}">${escapeHtml(heading.text)}</a></p>`;
+}
+
+function slugify(text) {
+  const ascii = [...text.toLowerCase()].map((char) => PL[char] ?? char).join('');
+  const slug = ascii
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+  return slug || 'sekcja';
+}
+
+function markLead(html, lead) {
+  const wanted = comparable(lead || '');
+  if (!wanted) return html;
+  return html.replace(/<p>([\s\S]*?)<\/p>/, (full, inner) => {
+    if (comparable(inner) !== wanted) return full;
+    return `<p class="dek">${inner}</p>`;
+  });
+}
+
+function comparable(text) {
+  return textOf(text)
+    .replace(/[“”„«»"]/g, '"')
+    .replace(/[‘’']/g, "'");
 }
 
 function parseBlocks(html) {

@@ -38,6 +38,8 @@ const schemaFields = [
   'people',
   'kilometres',
   'bankAccount',
+  'lead',
+  'tocDepth',
   'body',
 ];
 

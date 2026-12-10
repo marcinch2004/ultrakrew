@@ -17,7 +17,7 @@ Wysyłając zdjęcie prosimy o umieszczenie informacji o treści: „Oświadczam
 
 Szczegóły zgody oraz klauzula RODO znajdują się poniżej:
 
-<h2 class="section-heading">Zgoda na wykorzystanie wizerunku oraz fotografii</h2>
+## Zgoda na wykorzystanie wizerunku oraz fotografii
 
 W związku z przekazaniem fotografii na rzecz **Stowarzyszenia Ultrakrew** z siedzibą w Gdańsku (ul. Gen. Kazimierza Sosnkowskiego 1C / 8, 80-041 Gdańsk), wpisanego do Rejestru Stowarzyszeń Krajowego Rejestru Sądowego pod numerem KRS: 0000700359 (zwanego dalej: „Organizatorem”):
 

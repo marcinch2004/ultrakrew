@@ -1,6 +1,6 @@
 ---
 import type { Page } from '../utils/content';
-import { presentProse, presentSupport, presentTeam } from '../utils/present-html.mjs';
+import { presentLegal, presentProse, presentSupport, presentTeam } from '../utils/present-html.mjs';
 import BaseLayout from './BaseLayout.astro';
 import CoastMap from '../components/CoastMap.astro';
 import CopyAccount from '../components/CopyAccount.astro';
@@ -20,6 +20,7 @@ const filledMap = layout === 'team' || layout === 'support';
 const teamHtml = layout === 'team' ? presentTeam(page.rendered?.html ?? '') : null;
 const support = layout === 'support' ? presentSupport(page.rendered?.html ?? '') : null;
 const prose = layout === 'default' ? presentProse(page.rendered?.html ?? '', page.data.title) : '';
+const legal = layout === 'legal' ? presentLegal(page.rendered?.html ?? '', page.data.tocDepth ?? 2) : null;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -39,6 +40,14 @@ const prose = layout === 'default' ? presentProse(page.rendered?.html ?? '', pag
           </div>
         ) : teamHtml ? (
           <div class="prose" set:html={teamHtml} />
+        ) : legal ? (
+          <div class="legal-columns">
+            <nav class="legal-toc" aria-label="Spis treści">
+              <button type="button" class="legal-toc-toggle" aria-expanded="false">Spis treści</button>
+              <div class="legal-toc-list" set:html={legal.toc} />
+            </nav>
+            <div class="legal-body prose" id="tresc" set:html={legal.html} />
+          </div>
         ) : (
           <>
             {layout === 'support' && page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
@@ -53,20 +62,14 @@ const prose = layout === 'default' ? presentProse(page.rendered?.html ?? '', pag
   {
     layout === 'legal' && (
       <script>
-        for (const toc of document.querySelectorAll<HTMLElement>('.table-of-content')) {
-          const trigger = toc.querySelector<HTMLElement>('.clicker a, .clicker');
+        for (const toc of document.querySelectorAll<HTMLElement>('.legal-toc')) {
+          const trigger = toc.querySelector<HTMLButtonElement>('.legal-toc-toggle');
           if (!trigger) continue;
-          trigger.setAttribute('role', 'button');
-          trigger.setAttribute('aria-expanded', 'false');
-          if (!trigger.textContent?.trim()) trigger.setAttribute('aria-label', 'Spis treści');
           const toggle = () => {
             const open = toc.classList.toggle('is-open');
             trigger.setAttribute('aria-expanded', String(open));
           };
-          trigger.addEventListener('click', (event) => {
-            event.preventDefault();
-            toggle();
-          });
+          trigger.addEventListener('click', toggle);
         }
       </script>
     )

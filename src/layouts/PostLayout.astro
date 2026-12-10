@@ -21,7 +21,8 @@ const title = post.data.seoTitle || post.data.title;
 const image = mediaUrl(post.data.featuredImage);
 const featured = image ? responsiveImage(image, imageSizes.featured) : {};
 const featuredAlt = post.data.featuredImageAlt || post.data.title;
-const body = post.rendered?.html ? presentProse(post.rendered.html, post.data.title) : '';
+const body = post.rendered?.html ? presentProse(post.rendered.html, post.data.title, post.data.lead) : '';
+const showLead = Boolean(post.data.lead) && !body.includes('class="dek"');
 ---
 
 <BaseLayout title={title} description={description}>
@@ -44,6 +45,7 @@ const body = post.rendered?.html ? presentProse(post.rendered.html, post.data.ti
         />
       )
     }
+    {showLead && <p class="dek">{post.data.lead}</p>}
     {
       body ? (
         <div class="prose" set:html={body} />

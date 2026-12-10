@@ -24,6 +24,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 - Phase 4 publishing proof, 10 December 2026. A post created in Sveltia on `ultrakrew.marcinch2004-cfc.workers.dev/admin/` is visible there with its R2 photographs.
 - Phase 6 media migration. 99 referenced files uploaded to `ultrakrew-media` with descriptive keys. Content URLs point at `r2.dev`. Report: `docs/media-migration-report.md`. `uploads/2016/12/rozpiska-800x161.png` is still missing. On 10 December 2026 `origin/main` (`f716a8a`) already contained that rewrite, and `ultrakrew.marcinch2004-cfc.workers.dev` served the homepage and a post from those keys.
 - Homepage route dates and the partner and patron logos are fields. D014. The edition slogan stays a field; the date range under the title is composed from the route dates. Counters are unchanged.
+- Legal pages and the remaining WordPress classes in prose are Markdown. The contents list is built from headings. D015. Twelve older posts keep their opening sentence in a `lead` field.
 
 ## In progress
 

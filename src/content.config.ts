@@ -41,6 +41,7 @@ const baseSchema = z.object({
   seoDescription: z.string().optional(),
   draft: z.boolean().default(false),
   author: z.string().default(''),
+  lead: z.string().optional(),
 });
 
 const posts = defineCollection({
@@ -69,6 +70,7 @@ const pages = defineCollection({
       })
       .optional(),
     bankAccount: z.string().optional(),
+    tocDepth: z.number().int().min(2).max(3).optional(),
   }),
 });
 

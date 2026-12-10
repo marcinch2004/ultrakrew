@@ -35,9 +35,9 @@ Two collections are enough.
 
 **posts.** Title, publication date, slug, excerpt, body, featured image, featured image alt, gallery images with captions, categories, tags, optional SEO title, optional SEO description, and draft status. Slugs stay equal to the current WordPress slugs so `/{slug}/` keeps working.
 
-**pages.** The same editorial fields, plus a `layout` value: `home`, `team`, `support`, `legal`, or `default`. The homepage counters (26 694 litres, 170 000 people, 5 500 km), the edition slogan, the route dates, the partner and patron logos, and the bank account are fields on the home page, so an editor can change them without a code change. The route dates also fill the line under the title. The edition heading in the story stays in the article, above its poster.
+**pages.** The same editorial fields, plus a `layout` value: `home`, `team`, `support`, `legal`, or `default`. The homepage counters (26 694 litres, 170 000 people, 5 500 km), the edition slogan, the route dates, the partner and patron logos, and the bank account are fields on the home page, so an editor can change them without a code change. The route dates also fill the line under the title. The edition heading in the story stays in the article, above its poster. A post may carry a plain-text `lead`, drawn above the body.
 
-Legal pages (`/statut/`, `/regulamin/`, `/aplikacja/`) keep their heading and list structure. Store HTML for any section that Markdown would flatten.
+Legal pages (`/statut/`, `/regulamin/`, `/aplikacja/`) are Markdown. The template builds the contents list from headings. `tocDepth` 2 lists chapters; 3 lists the paragraphs under each document title. Nested lists stay nested in Markdown.
 
 Galleries are ordered lists of image, alt, and caption on the entry that displays them. PhotoSwipe presents them. Envira and NextGEN do not survive as systems.
 
