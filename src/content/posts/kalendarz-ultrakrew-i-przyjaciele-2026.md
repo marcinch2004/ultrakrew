@@ -11,7 +11,7 @@ tags:
   - konkurs
   - ultrakrew
   - zbiorka-krwi
-featuredImage: uploads/2025/12/584060963_1278890340940869_6658269701581191706_n.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/kalendarz-ultrakrew-i-przyjaciele-2026/glowne.jpg
 sourceId: 1479
 sourceHash: 9e0883381f70d883491019a475f9c51abecd55950249d2db0bc1e586adf3dd44
 ---

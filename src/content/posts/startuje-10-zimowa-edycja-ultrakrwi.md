@@ -9,7 +9,7 @@ tags:
   - "10edycja"
   - ultrakrew
   - zbiorka-krwi
-featuredImage: uploads/2025/12/UK-2025-1280x1024-1.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/startuje-10-zimowa-edycja-ultrakrwi/glowne.jpg
 sourceId: 1472
 sourceHash: 431ee512b495f1ea74856ca46eb62b3f2afc14d8ab378e7303e8cf3e6ffc0721
 ---
@@ -22,4 +22,4 @@ Rusza 10 zimowa edycja ogólnopolskiej akcji społecznej Ultrakrew. Każdy z nas
 
 Z Ultrakrwią można być każdy, na wiele sposobów 💙❤️ Ultrakrew nikogo nie wyklucza 💪
 
-![](/media/uploads/2025/12/UK-2025-1920x1080-1.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/startuje-10-zimowa-edycja-ultrakrwi/galeria.jpg)

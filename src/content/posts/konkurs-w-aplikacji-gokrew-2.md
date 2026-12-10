@@ -5,7 +5,7 @@ date: 2024-12-04
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2024/12/GoKrew-konkurs.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-w-aplikacji-gokrew-2/gokrew-konkurs.jpg
 sourceId: 1389
 sourceHash: 113b1938eba87b285be028ed4a23750c7acd7cfb4ff8a6c21b7008b97e88aeb5
 ---

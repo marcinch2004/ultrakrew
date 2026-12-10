@@ -6,7 +6,7 @@ excerpt: "Do grona naszych Ambasadorów dołączył Adam Korol, złoty medalista
 author: marcin
 categories:
   - uncategorized
-featuredImage: uploads/2016/12/adam_korol.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/adam-korol-ambasadorem-ultrakrwi/adam-korol.jpg
 sourceId: 315
 sourceHash: f4939431bed4d23de9d9d2bba23493a736059a868415b0bc6f74b546fbefc3f9
 ---

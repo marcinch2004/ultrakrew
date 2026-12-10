@@ -6,7 +6,7 @@ excerpt: "Dla wszystkich, którzy z niecierpliwością czekają na godzinowy roz
 author: marcin
 categories:
   - uncategorized
-featuredImage: uploads/2016/12/ultra-rozpiska-2.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/spotkaj-nas-na-trasie/ultra-rozpiska.jpg
 sourceId: 390
 sourceHash: 7013dfe60a55b733371b03261130dc2771559a346024505f1894a4317005d2d5
 ---

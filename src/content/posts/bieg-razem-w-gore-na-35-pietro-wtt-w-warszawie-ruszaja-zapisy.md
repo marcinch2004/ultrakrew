@@ -10,7 +10,7 @@ tags:
   - globalworth
   - razemwgore
   - ultrakrew
-featuredImage: uploads/2025/07/1280x1024_1.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/bieg-razem-w-gore-na-35-pietro-wtt-w-warszawie-ruszaja-zapisy/glowne.png
 sourceId: 1442
 sourceHash: 34968c74b7156364dd70113ee58537fb4d9c147cf0b6a5fd2bdc245ca128a774
 ---

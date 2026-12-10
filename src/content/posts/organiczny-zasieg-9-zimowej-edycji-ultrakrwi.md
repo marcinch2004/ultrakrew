@@ -5,7 +5,7 @@ date: 2025-02-17
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2025/05/487464551_1089660336530538_2024021027765485429_n.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/organiczny-zasieg-9-zimowej-edycji-ultrakrwi/glowne.jpg
 sourceId: 1405
 sourceHash: bde076d47331ac5b3f818a7f9fae570850c4d526cab599bf33a5113eb5fcbad5
 ---

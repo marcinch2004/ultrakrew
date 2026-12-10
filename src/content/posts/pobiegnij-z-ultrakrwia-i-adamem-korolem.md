@@ -7,14 +7,14 @@ author: marcin
 categories:
   - trening
   - uncategorized
-featuredImage: uploads/2018/12/uk-korol.jpeg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/pobiegnij-z-ultrakrwia-i-adamem-korolem/uk-korol.jpeg
 sourceId: 554
 sourceHash: d7918635be586208abdb28803546843234c78af1594ccb879589c9e091d0daaf
 ---
 
 ##### Nasz Ambasador, Mistrz Olimpijski Adam Korol poprowadzi fragment trasy Ultrakrwi: Gdynia Orłowo - Gdańsk Brzeźno
 
-![](/media/uploads/2019/01/trening-z-korolem.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/pobiegnij-z-ultrakrwia-i-adamem-korolem/trening-z-korolem.png)
 
 Fot. Agata Masiulaniec
 

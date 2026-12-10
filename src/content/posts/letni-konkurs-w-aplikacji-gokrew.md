@@ -9,7 +9,7 @@ tags:
   - aplikacja
   - gokrew
   - konkurs
-featuredImage: uploads/2024/06/448401588_1173808223809683_4064467985317796626_n.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/letni-konkurs-w-aplikacji-gokrew/glowne.png
 sourceId: 1350
 sourceHash: 04f7ea5377e8bfc1a4084e64f218876110b050bf070a3df809a89ff14ada5beb
 ---

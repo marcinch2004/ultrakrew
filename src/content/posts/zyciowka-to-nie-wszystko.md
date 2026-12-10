@@ -7,7 +7,7 @@ author: marcin
 categories:
   - trening
   - uncategorized
-featuredImage: uploads/2023/05/road-908176_1920-800x533-1.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/zyciowka-to-nie-wszystko/glowne.jpg
 sourceId: 1100
 sourceHash: 24c3d51062128d6b2e62cf8a3d2b6c710000f7c320b44f9ce2e99c882841af6f
 ---

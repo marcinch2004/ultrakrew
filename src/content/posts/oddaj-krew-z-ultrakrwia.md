@@ -6,7 +6,7 @@ excerpt: "Od dziś tj. 15.12.2016 do 15.01.2017 na hasło ULTRAKREW można odda�
 author: marcin
 categories:
   - uncategorized
-featuredImage: uploads/2016/12/shutterstock_blood_2.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/oddaj-krew-z-ultrakrwia/shutterstock-blood.jpg
 sourceId: 364
 sourceHash: 922dc9cfd6f1b33b40704ccece2c191bb3252d1d55027cb4bc6d66a8c01e34c8
 ---

@@ -5,7 +5,7 @@ date: 2024-06-14
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2024/06/2024-plakat-lato-1920x1080-1.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/rusza-3-letnia-ogolnopolska-akcja-spoleczna-ultrakrew/plakat-lato.jpg
 sourceId: 1338
 sourceHash: bdcf3f3bfc4ccd761669b078d5ebbf142e5eb4d7565ccf33a9212c70ca24e8a3
 ---

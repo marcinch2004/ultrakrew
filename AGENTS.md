@@ -4,7 +4,7 @@ Ultrakrew is a Polish association site moving from WordPress to a static Astro s
 
 ## Current gate
 
-Phase 7, the visual rebuild, is in place. A published post on Cloudflare Pages, the bulk media upload, and Cloudflare authentication are not done. Read `docs/project-status.md` before choosing the next task.
+Phase 6 is done: referenced photographs are on R2 under descriptive keys, and the content URLs are rewritten locally. Do not point `ultrakrew.pl` at this host yet. Read `docs/project-status.md` before choosing the next task.
 
 ## Read before working
 

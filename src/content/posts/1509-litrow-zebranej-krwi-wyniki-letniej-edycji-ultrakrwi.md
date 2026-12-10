@@ -8,7 +8,7 @@ categories:
 tags:
   - ultrakrew
   - zbiorka-krwi
-featuredImage: uploads/2023/09/Niebieski-i-Bialy-Lato-Detaliczny-Sklep-Promocja-Facebook-Post.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/1509-litrow-zebranej-krwi-wyniki-letniej-edycji-ultrakrwi/niebieski-i-bialy-lato-detaliczny-sklep-promocja-post.png
 sourceId: 1256
 sourceHash: 8d03067faea7f424c8d6da14e02e313429a64c40670b217de4ebd02c2793ce7d
 ---

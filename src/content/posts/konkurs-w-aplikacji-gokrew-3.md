@@ -11,7 +11,7 @@ tags:
   - gokrew
   - konkurs
   - ultrakrew
-featuredImage: uploads/2025/12/Konkurs-w-GoKrew-zima-202526-1.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-w-aplikacji-gokrew-3/konkurs-w-gokrew-zima-202526.png
 sourceId: 1476
 sourceHash: d859fe2b1fe25ff38dd7a6c05180324fd85b077196a359d7444fa2f3cf507693
 ---

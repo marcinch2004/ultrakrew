@@ -9,7 +9,7 @@ sourceHash: 8290ef1d37d176cb0dfddb6a05b62d7495203482dd78da2b7cd35b223a72f240
 
 # Konkurs kalendarzowy 2027
 
-![](/media/uploads/2026/07/kalendarz-202627.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-kalendarzowy-2027/kalendarz.png)
 
 Organizujemy kolejną edycję konkursu fotograficznego. Zapraszamy do udziału. Czekamy na wasze zdjęcia z donacji lub aktywności terenowej w koszulce, czapce, skarpetkach lub chuście technicznej Ultrakrwi do 15 października 2026 r.
 

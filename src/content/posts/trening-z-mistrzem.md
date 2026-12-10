@@ -6,7 +6,7 @@ author: marcin
 categories:
   - trening
   - uncategorized
-featuredImage: uploads/2017/12/Trening-Ultrakrwi-4.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/trening-z-mistrzem/trening-ultrakrwi.jpg
 sourceId: 422
 sourceHash: 162dde58d2137fc49f7c12058ea75a053fbc16624e982503a82223978954a878
 ---

@@ -10,7 +10,7 @@ tags:
   - gokrew
   - konkurs
   - ultrakrew
-featuredImage: uploads/2024/04/unnamed.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-w-aplikacji-gokrew/glowne.png
 sourceId: 1315
 sourceHash: 1fee6cc0edf205b8da213def3093bca28968dc1a867ce982970f57f52f8dd01f
 ---

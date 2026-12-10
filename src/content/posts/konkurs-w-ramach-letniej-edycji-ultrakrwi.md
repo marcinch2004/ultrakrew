@@ -9,7 +9,7 @@ tags:
   - bieg
   - gokrew
   - ultrakrew
-featuredImage: uploads/2025/07/509287756_1152396900256881_2405533274027305755_n.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-w-ramach-letniej-edycji-ultrakrwi/glowne.jpg
 sourceId: 1439
 sourceHash: 67c1e81f9b593e48ce78565b4d5c6970464b34836abb4f7042870b2500c54176
 ---

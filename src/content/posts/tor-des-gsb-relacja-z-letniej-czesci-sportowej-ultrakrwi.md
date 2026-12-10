@@ -5,7 +5,7 @@ date: 2023-09-11
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2023/09/375769657_688684459451291_3972588413446965852_n.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/poznaj-nas-i-dolacz-do-akcji-2.jpg
 sourceId: 1246
 sourceHash: e287b9450e43ff118a98750e949a41784f119035b655f4a5d802baa01d371c82
 ---
@@ -32,7 +32,7 @@ Szybka poranna pobudka i od startu nadprogramowe metry.
 
 W amoku startu nie zauważyliśmy, że oficjalny start jest za nami a nie przed nami. Musieliśmy wracać, ale udało się nam rozpocząć zgodnie z planem.
 
-![](/media/uploads/2023/09/375763740_1898546313847079_4121710407921161266_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/tor-des-gsb-relacja-z-letniej-czesci-sportowej-ultrakrwi/juz-te-poranne-godziny-pokazywaly-ze-bedzie-cieplo-zaje-goraco.jpg)
 
 Już te poranne godziny pokazywały, że będzie ciepło. Zaje…..gorąco.
 
@@ -104,7 +104,7 @@ Wielokrotnie klaszczemy, kilka razy mocno krzyczymy, gdy znienacka pełno odgło
 
 **Od teraz słowo „GDZIEKOLWIEK” robi swoją karierę.**
 
-![](/media/uploads/2023/09/377496513_1361296121122816_8648037562832989772_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/poznaj-nas-i-dolacz-do-akcji.jpg)
 
 Pierwsza decyzja, o przerwie zapada, gdy odbijamy się od każdej ze stron leśnej drogi. Krótki odpoczynek robi swoje.
 
@@ -164,7 +164,7 @@ Miałem w życiu wiele ciekawych spotkań, ale to zapamiętam na zawsze. Szlak p
 
 Rozmowa się rozkręca, opowiadamy co robimy, gdy nagle jeden z uczestników przystawia nam mikrofon. Okazuje się, że spotkaliśmy się dziennikarzem Radia Rzeszów i zaczynamy wywiad. To było tak niespodziewane, że przez moment czułem się jak w ukrytej kamerze.
 
-![](/media/uploads/2023/09/373490485_2711125325692784_3790262300064343342_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/tor-des-gsb-relacja-z-letniej-czesci-sportowej-ultrakrwi/galeria.jpg)
 
 Dostajemy poradę jak możemy sobie skrócić drogę do Iwonicza omijając Rymanów. My na to, że nie możemy bo nas monitorują 😊 Było to jednak kuszące.
 
@@ -368,7 +368,7 @@ Robi się taka mgła, że Sebastian po wyjściu na trasę postanawia się przesp
 
 Dla Sebastiana rozpoczyna się nowy dzień w Gorcach, w którym towarzyszyć będą mu Mario i Justyna.
 
-![](/media/uploads/2023/09/377121883_1113588222938579_3026638273445587659_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/tor-des-gsb-relacja-z-letniej-czesci-sportowej-ultrakrwi/galeria-2.jpg)
 
 Wieczorem widzimy się w Rabce. W ciągu dnia nad Gorcami przechodzi ogromna ulewa z burzą. To w Rabce podjąłem ostateczną z ostatecznych decyzji „STOP THE RACE”. Wcześniej miałem jeszcze nadzieję…
 
@@ -386,7 +386,7 @@ Niespodziankę zrobił Piotr Pogocki, który na ostatnich kilometrach towarzyszy
 
 Zrobił to!! Zrobił!!
 
-![](/media/uploads/2023/09/377467808_9900605533347546_8879658153389134165_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/tor-des-gsb-relacja-z-letniej-czesci-sportowej-ultrakrwi/chcialem-krzyczec-na-cale-osiedle.jpg)
 
 Chciałem krzyczeć na całe osiedle.
 

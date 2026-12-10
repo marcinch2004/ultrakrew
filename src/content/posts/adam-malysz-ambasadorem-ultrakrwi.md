@@ -5,9 +5,9 @@ date: 2024-12-13
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2024/12/f7ae8287-d262-4090-9b72-7893e2465451.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/adam-malysz-ambasadorem-ultrakrwi/glowne.jpg
 gallery:
-  - image: uploads/2024/12/f7ae8287-d262-4090-9b72-7893e2465451.jpg
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/adam-malysz-ambasadorem-ultrakrwi/glowne.jpg
     width: 940
     height: 788
 sourceId: 1385

@@ -1,10 +1,10 @@
 # Project status
 
-Updated: 10 December 2026, after the visual rebuild. `/homepage/` is not repeated in `public/_redirects`, so Cloudflare does not reject the deploy.
+Updated: 10 December 2026. Referenced photographs are on R2 under descriptive keys. `ultrakrew.pl` still points at WordPress.
 
 ## Current phase
 
-Phase 7 is done. The imported pages use the campaign layout. A published post on Cloudflare Pages, and the bulk media upload, are still ahead. Do not upload the WordPress archive yet.
+Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl` at this host yet. `media.ultrakrew.pl` and CMS sign-in without a personal access token are still open.
 
 ## Completed
 
@@ -21,15 +21,17 @@ Phase 7 is done. The imported pages use the campaign layout. A published post on
 - Phase 7 visual rebuild. The homepage has the route dates, counters, story, photo gallery, and logo rows. Blog teasers show a category and a pager. Posts link to the neighbouring entries. Team and support pages use the coast band. Legal pages keep a contents toggle. Galleries open in PhotoSwipe.
 - Draft post `proba-galerii` with three gallery images on `pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev`. Each URL returned the image. The post stays unpublished. `przyklad-schematu` is unchanged.
 - Phase 5 importer. 34 published posts and 8 published pages are written. The WordPress blog page is accounted for as the existing `/blog/` archive and is not a content file. Legal pages keep HTML. The report is `docs/content-migration-report.md`. One referenced file is missing: `uploads/2016/12/rozpiska-800x161.png`.
+- Phase 4 publishing proof, 10 December 2026. A post created in Sveltia on `ultrakrew.marcinch2004-cfc.workers.dev/admin/` is visible there with its R2 photographs.
+- Phase 6 media migration. 99 referenced files uploaded to `ultrakrew-media` with descriptive keys. Content URLs point at `r2.dev`. Report: `docs/media-migration-report.md`. `uploads/2016/12/rozpiska-800x161.png` is still missing.
 
 ## In progress
 
-- Phase 4: a published post once Cloudflare Pages exists.
+- Nothing in the written plan. `media.ultrakrew.pl` and CMS sign-in without a token are open, and `ultrakrew.pl` stays on WordPress.
 
 ## Remaining
 
-- Phase 4: publish one post after Cloudflare Pages exists. Public hostname target remains `media.ultrakrew.pl`. Do not bulk-upload media.
-- Phase 6: media manifest and R2 upload, after the one-post remote proof.
+- `media.ultrakrew.pl` and a CMS sign-in that does not need a personal access token.
+
 ## Known issues
 
 - No Buy Me a Coffee URL was provided. The bank account and copy button are on the homepage.
@@ -37,12 +39,11 @@ Phase 7 is done. The imported pages use the campaign layout. A published post on
 - The blog lists the imported posts, ten per page.
 - `/homepage/` is a meta refresh in local preview. Cloudflare turns that page into a `/homepage/` redirect, so `public/_redirects` only lists `/homepage` without the slash. A second `/homepage/` line fails the deploy. `/admin/` is not in `_redirects`: a 200 rewrite to `index.html` makes Cloudflare redirect `/admin/` to itself.
 - Node 22.13 cannot run this Astro version. Use 22.24.0 from `.nvmrc`.
-- `/admin/` cannot publish to the live site until Cloudflare Pages exists. Current sign-in is Chromium’s “Work with Local Repository”. Token sign-in uses a PAT on `marcinch2004/ultrakrew`. Images upload to the R2 bucket `ultrakrew-media`.
+- Sign-in on the deployed `/admin/` is a GitHub personal access token. “Work with Local Repository” stays on localhost. Images upload to the R2 bucket `ultrakrew-media`.
 - The CMS chrome language follows the browser, not a config option. Field labels are Polish regardless.
 
 ## Blockers
 
-- Cloudflare and GitHub credentials before any remote CMS, R2, or deploy test.
 - Buy Me a Coffee URL, if that button is required later.
 - A decision to load GA4, and how consent should work.
 
@@ -55,11 +56,13 @@ Phase 7 is done. The imported pages use the campaign layout. A published post on
 - `npm run build` includes `/admin/` and `/admin/config.yml`.
 - Playwright: 9 passed after the visual rebuild, including the homepage gallery and partners, a post gallery with neighbouring links, the regulations contents toggle, the support copy button, the blog pager, and `/admin/`.
 - Browser pass of `/admin/` at desktop and phone widths: title CMS — Ultrakrew, no config-validation error, “Work with Local Repository” and “Sign In Using Access Token”, no collection-configuration UI. Chrome language followed the browser (English here; Polish under Playwright `pl-PL`). Field labels in the served config are Polish.
+- Owner check on 10 December 2026: a post published from the deployed Sveltia is visible on `ultrakrew.marcinch2004-cfc.workers.dev` with its photographs.
 
 ## Tests still required
 
-- A published post and a Cloudflare Pages deploy. The gallery on draft `proba-galerii` is in place; the three image URLs responded.
+- Phone publishing was not part of the 10 December check.
+- The content URL change is local until it is pushed. Cloudflare still serves the previous Markdown.
 
 ## Next recommended action
 
-Phase 4: publish one post after Cloudflare Pages exists. Leave the WordPress archive in the local media folder. Keep `proba-galerii` and `przyklad-schematu` as drafts. Phase 6 waits for that one-post remote proof.
+Push the rewritten content when a commit is requested. Keep `ultrakrew.pl` on WordPress. `media.ultrakrew.pl` can replace the `r2.dev` host later.

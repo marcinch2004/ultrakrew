@@ -15,7 +15,7 @@ sourceId: 1415
 sourceHash: e3475cef8e0f4d525ccec1ae3e26782259c0468fb288073f87848614795abf2f
 ---
 
-![](/media/uploads/2025/05/Ultrakrew-konkurs-Razem-w-gore.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-w-aplikacji-gokrew-wygraj-miejsce-w-biegu-razem-w-gore-na-35-pietro-wtt-w-warszawie/ultrakrew-konkurs-razem-w-gore.jpg)
 
 Czy Prima Aprilis, to dobry dzień na ogłoszenie wyzwania sportowego?
 

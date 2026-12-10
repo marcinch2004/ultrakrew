@@ -6,7 +6,7 @@ excerpt: "18.12. widzimy się w Oliwie na końcu ulicy Abrahama o godz. 8.00 na 
 author: marcin
 categories:
   - uncategorized
-featuredImage: uploads/2016/12/korol.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/szykujecie-forme-trening-z-adamem-korolem/korol.jpg
 sourceId: 354
 sourceHash: 41207b2325d7673cd76bcc0b8eb8a223e782da2872b3dd7249e57ebfc1baedf3
 ---

@@ -7,14 +7,14 @@ author: marcin
 categories:
   - konkurs
   - uncategorized
-featuredImage: uploads/2018/12/uk-koszulka.jpeg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/uk-koszulka.jpeg
 sourceId: 544
 sourceHash: 418a54b5e3f1a52327796f0d1aac4818c018045d677a33020024e7885417c60b
 ---
 
 ##### KRWIODAWCY TO JEST DLA WAS – mamy 120 koszulek sportowych Ultrakrwi. Dajcie znać innym w sieci, zróbmy znowu pozytywny hałas.
 
-![](/media/uploads/2019/01/48916106_2135421260102138_2437238973764993024_n.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/konkurs-koszulki-do-wygrania/krwiodawcy-to-jest-dla-was-mamy-120-koszulek-sportowych-ultrakrwi-dajcie-znac-innym-w-sieci-zrobmy-znowu-pozytywny-halas.png)
 
 Wylosujemy je wśród osób, które wezmą udział w akcji (60 męskich, 60 damskich). Oto zasady, dla osób, które chcą mieć oficjalną koszulkę Ultrakrwi:
 

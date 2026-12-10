@@ -6,7 +6,7 @@ excerpt: Dziesięć porad naszego Ambasadora Marcina Świerca jak skutecznie tre
 author: marcin
 categories:
   - uncategorized
-featuredImage: uploads/2016/11/MG_5795.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/trening-zima/glowne.jpg
 sourceId: 296
 sourceHash: 511147bb1c14b2dd913fe83a2030578e3ca986bed4a97a102af97dae7fb6c588
 ---

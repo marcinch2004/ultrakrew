@@ -11,7 +11,7 @@ tags:
   - gokrew
   - tdgsb
   - ultrakrew
-featuredImage: uploads/2025/07/517940071_1170918378404733_5133332029547060411_n.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/adam-malysz-ambasadorem-letniej-edycji/glowne.jpg
 sourceId: 1446
 sourceHash: d5d82771d281226d6435deee4c5a7055c0c95111906b31454c495833658235ad
 ---

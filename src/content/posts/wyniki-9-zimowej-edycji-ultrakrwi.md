@@ -5,7 +5,7 @@ date: 2025-02-09
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2025/05/Dodaj-naglowek-3.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wyniki-9-zimowej-edycji-ultrakrwi/dodaj-naglowek.png
 sourceId: 1402
 sourceHash: 683796e2fc98de83b2ff67d8ca58b5130158510a92f395e99330a51bc8175544
 ---

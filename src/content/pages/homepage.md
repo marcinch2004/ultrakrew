@@ -19,47 +19,47 @@ sourceHash: a3f2f2ab884fc7ec6dca4c5bf85d488dcf9db5acdcc92e6f5ca3b465baded61a
 
 10.01 Meta
 
-![Mapa ultrakrwi](/media/uploads/2023/05/ultrakrew-notext-2023.svg)
+![Mapa ultrakrwi](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/mapa-ultrakrwi.svg)
 
-![](/media/uploads/2023/05/poznaj-nas-transparent.webp)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-transparent.webp)
 
 ## Poznaj nas i dołącz do akcji
 
 Akcja „Każdy ma swój krwiobieg” to charytatywne pokonanie całego polskiego wybrzeża biegiem lub marszem zimą, a także wydarzenia organizowane latem, wśród których wymienić można "Powitanie Lata" na Mierzei Wiślanej i bieg "[Razem w górę](https://razemwgore.ultrakrew.pl/)". Celem Ultrakrwi jest promocja honorowego oddawania krwi i zdrowego stylu życia.
 
-![](/media/uploads/2023/05/83756236_2420536938257234_1527958753268203520_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji.jpeg)
 
-![](/media/uploads/2023/05/82886425_2417272868583641_8287151225971933184_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-2.jpeg)
 
-![](/media/uploads/2023/05/271740574_2981657742145148_2488167138207370420_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-3.jpeg)
 
-![](/media/uploads/2023/05/271735709_2981657575478498_5152760553731587196_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-4.jpeg)
 
-![](/media/uploads/2023/05/271705095_2980934688884120_8336667932692507621_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-5.jpeg)
 
-![](/media/uploads/2023/05/82529430_2420805891563672_4992952975417671680_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-6.jpeg)
 
-![](/media/uploads/2023/05/141273569_2731210700523188_4602478233621000079_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-7.jpeg)
 
-![](/media/uploads/2023/05/140439951_2729798920664366_4288075336093990944_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-8.jpeg)
 
-![](/media/uploads/2023/05/140025812_2728918517419073_5849725144207039678_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-9.jpeg)
 
-![](/media/uploads/2023/05/83885384_2423898771254384_2253674657104265216_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-10.jpeg)
 
-![](/media/uploads/2018/12/uk-koszulka.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/uk-koszulka.jpeg)
 
-![](/media/uploads/2023/09/377496513_1361296121122816_8648037562832989772_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/poznaj-nas-i-dolacz-do-akcji.jpg)
 
-![](/media/uploads/2023/09/375769657_688684459451291_3972588413446965852_n.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/poznaj-nas-i-dolacz-do-akcji-2.jpg)
 
 ### Jedenasta edycja zimowa 2027
 
-![](/media/uploads/2026/12/936088264_1786684555962038_4361756625560900443_n.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jedenasta-edycja-zimowa-2027.jpeg)
 
 <h2 id="section-1">Dlaczego to robimy?</h2>
 
-![](/media/uploads/2023/05/UCK.jpeg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/uck.jpeg)
 
 Szpital UCK / fot: Facebook
 
@@ -85,7 +85,7 @@ Jacek z Jolą (żoną) napisali [artykuł](https://lnkd.in/d3jbYjV), po którym 
 
 W historii Asi największe wrażenie robią liczby: by przeżyć i wyzdrowieć potrzebowała 171 opakowań osocza. A to oznacza, że 171 osób musiało oddać krew. Osocze jest podawane z użyciem specjalistycznego sprzętu, gdzie jednorazowa aplikacja trwa kilka godzin. Takich podań robi się n-liczba. A to oznacza ogromny wysiłek.
 
-![](/media/uploads/2016/10/inphographics.svg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/inphographics.svg)
 
 Szpital UCK
 
@@ -95,60 +95,60 @@ A zatem idea Jacka i ultra ekipy to: 550 km za 171 opakowań osocza przyjętych 
 
 „Każdy ma swój krwiobieg” – to myśl przewodnia naszej akcji. Jesteśmy zdania, że każdy człowiek jest odpowiedzialny za siebie. Za to co robi dla jakości, zdrowia swojej krwi. Jesteśmy odpowiedzialni za to, by maksymalnie wykorzystać to, na co mamy wpływ dbając o siebie. Odpowiedzialni będziemy również wtedy, kiedy pomyślimy – a co kiedy moja dbałość nie wystarczy? Co kiedy pomimo zdrowego trybu życia będę bezradny wobec tego, co dzieje się w moim ciele? Dlatego takie miejsca jak szpitale uniwersyteckie, specjalistyczny sprzęt dostęp do leków (nierefundowanych w rzadkich chorobach) oraz świetnej kadry to podstawa naszego bezpieczeństwa.
 
-![ludzie-530px](/media/uploads/2016/10/ludzie-530px.svg)
+![ludzie-530px](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/ludzie.svg)
 
 #### Partnerzy:
 
-![](/media/uploads/2026/06/saltus.webp)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/saltus.webp)
 
-![](/media/uploads/2023/12/interrisk.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/interrisk.jpg)
 
-![](/media/uploads/2023/06/muszynianka.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/muszynianka.jpg)
 
-![](/media/uploads/2023/06/grupa-kety.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/grupa-kety.jpg)
 
-![](/media/uploads/2023/06/hrset.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hrset.jpg)
 
-![](/media/uploads/2023/06/stroer.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/stroer.jpg)
 
-![](/media/uploads/2023/06/hegelmann.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hegelmann.jpg)
 
-![](/media/uploads/2024/06/helios-media.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/helios-media.jpg)
 
-![](/media/uploads/2026/12/10-Trzy-wyspy-transparentne-tlo-1.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trzy-wyspy-transparentne-tlo.png)
 
-![](/media/uploads/2023/12/milenium.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/milenium.jpg)
 
-![](/media/uploads/2023/12/jantar-1.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jantar.jpg)
 
-![](/media/uploads/2026/12/13-lidologo_glowne_gold_rgb.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/lidologo-glowne-gold-rgb.png)
 
-![](/media/uploads/2024/12/bookingcamper.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/bookingcamper.jpg)
 
-![](/media/uploads/2023/12/trackcourse.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trackcourse.jpg)
 
-![](/media/uploads/2026/12/TPG.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/tpg.png)
 
-![](/media/uploads/2026/12/iglotex.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/iglotex.png)
 
 #### Patronat honorowy:
 
-![](/media/uploads/2023/06/patronat-struk.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-struk.jpg)
 
-![](/media/uploads/2023/06/patronat-podkarpackie.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-podkarpackie.jpg)
 
-![](/media/uploads/2023/05/wielkopolska_marszalek.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/wielkopolska-marszalek.jpg)
 
-![](/media/uploads/2026/12/malopolska-marszalek.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/malopolska-marszalek.png)
 
-![](/media/uploads/2024/12/gdansk-prezydent-new-1.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdansk-prezydent-new.jpg)
 
-![](/media/uploads/2024/06/gdynia-kosiorek.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdynia-kosiorek.jpg)
 
-![](/media/uploads/2023/12/rumia.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/rumia.jpg)
 
-![](/media/uploads/2025/12/kolobrzeg-prezydent-2025.png)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/kolobrzeg-prezydent.png)
 
-![](/media/uploads/2023/05/leba.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/leba.jpg)
 
-![](/media/uploads/2025/12/pusty-empty-1.jpg)
+![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/pusty-empty.jpg)

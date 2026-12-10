@@ -5,7 +5,7 @@ date: 2024-06-19
 author: jacek
 categories:
   - uncategorized
-featuredImage: uploads/2024/06/1280x1024.png
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/bieg-razem-w-gore-na-35-pietro-wtt-w-warszawie/glowne.png
 sourceId: 1334
 sourceHash: 26d6c261c23ed1bb4f40dc9f9e9c3c1576b4f4020ede2540677897bbdf221b33
 ---

@@ -9,7 +9,7 @@ tags:
   - aplikacja
   - gokrew
   - ultrakrew
-featuredImage: uploads/2025/05/492061317_1108126638017241_5309764204678010091_n.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/100-tysiecy-kilometrow-w-aplikacji-gokrew-pokonane/glowne.jpg
 sourceId: 1411
 sourceHash: e770cec779a620374e262ec2a872eee6227620f5f6c5088bb13d7a82b44483dc
 ---

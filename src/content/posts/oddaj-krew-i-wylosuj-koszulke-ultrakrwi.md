@@ -7,7 +7,7 @@ author: marcin
 categories:
   - konkurs
   - uncategorized
-featuredImage: uploads/2023/05/akcja-zdjecie-800x450-1.jpg
+featuredImage: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/oddaj-krew-i-wylosuj-koszulke-ultrakrwi/akcja-zdjecie.jpg
 sourceId: 1096
 sourceHash: 48468c21ff5868a81b5db03a5f13ab7af1cd5d4c396b5de84b77c518634b2de2
 ---
