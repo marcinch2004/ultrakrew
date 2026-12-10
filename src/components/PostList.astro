@@ -19,33 +19,34 @@ const { posts } = Astro.props;
       {posts.map((post) => {
         const image = mediaUrl(post.data.featuredImage);
         const picture = image ? responsiveImage(image, imageSizes.teaser) : {};
-        const imageAlt = post.data.featuredImageAlt || post.data.title;
+        const described = post.data.featuredImageAlt?.trim();
+        const imageAlt = described && described !== post.data.title ? described : '';
         const category = post.data.categories.find((item) => item !== 'uncategorized');
         return (
           <li class="post-teaser">
-            {image && (
-              <a class="teaser-image" href={`/${post.id}/`}>
-                <img
-                  src={image}
-                  srcset={picture.srcset}
-                  sizes={picture.srcset ? imageSizes.teaser : undefined}
-                  width={picture.width}
-                  height={picture.height}
-                  alt={imageAlt}
-                  loading="lazy"
-                />
-              </a>
-            )}
-            <p class="post-meta">
-              <time datetime={isoDate(post.data.date)}>{formatDate(post.data.date)}</time>
-              {category && <span class:list={['category-badge', category]}>{category}</span>}
-            </p>
-            <h2>
-              <a href={`/${post.id}/`}>{post.data.title}</a>
-            </h2>
-            {post.data.excerpt && <p>{post.data.excerpt}</p>}
-            <a class="text-button" href={`/${post.id}/`}>
-              Czytaj więcej
+            <a class="post-card" href={`/${post.id}/`}>
+              {image && (
+                <span class="teaser-image">
+                  <img
+                    src={image}
+                    srcset={picture.srcset}
+                    sizes={picture.srcset ? imageSizes.teaser : undefined}
+                    width={picture.width}
+                    height={picture.height}
+                    alt={imageAlt}
+                    loading="lazy"
+                  />
+                </span>
+              )}
+              <span class="post-card-body">
+                <span class="post-meta">
+                  <time datetime={isoDate(post.data.date)}>{formatDate(post.data.date)}</time>
+                  {category && <span class:list={['category-badge', category]}>{category}</span>}
+                </span>
+                <h2>{post.data.title}</h2>
+                {post.data.excerpt && <p class="post-excerpt">{post.data.excerpt}</p>}
+                <span class="post-card-more">Czytaj więcej</span>
+              </span>
             </a>
           </li>
         );
