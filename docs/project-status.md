@@ -22,7 +22,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 - Draft post `proba-galerii` with three gallery images on `pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev`. Each URL returned the image. The post stays unpublished. `przyklad-schematu` is unchanged.
 - Phase 5 importer. 34 published posts and 8 published pages are written. The WordPress blog page is accounted for as the existing `/blog/` archive and is not a content file. Legal pages keep HTML. The report is `docs/content-migration-report.md`. One referenced file is missing: `uploads/2016/12/rozpiska-800x161.png`.
 - Phase 4 publishing proof, 10 December 2026. A post created in Sveltia on `ultrakrew.marcinch2004-cfc.workers.dev/admin/` is visible there with its R2 photographs.
-- Phase 6 media migration. 99 referenced files uploaded to `ultrakrew-media` with descriptive keys. Content URLs point at `r2.dev`. Report: `docs/media-migration-report.md`. `uploads/2016/12/rozpiska-800x161.png` is still missing.
+- Phase 6 media migration. 99 referenced files uploaded to `ultrakrew-media` with descriptive keys. Content URLs point at `r2.dev`. Report: `docs/media-migration-report.md`. `uploads/2016/12/rozpiska-800x161.png` is still missing. On 10 December 2026 `origin/main` (`f716a8a`) already contained that rewrite, and `ultrakrew.marcinch2004-cfc.workers.dev` served the homepage and a post from those keys.
 
 ## In progress
 
@@ -61,8 +61,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 ## Tests still required
 
 - Phone publishing was not part of the 10 December check.
-- The content URL change is local until it is pushed. Cloudflare still serves the previous Markdown.
 
 ## Next recommended action
 
-Push the rewritten content when a commit is requested. Keep `ultrakrew.pl` on WordPress. `media.ultrakrew.pl` can replace the `r2.dev` host later.
+`media.ultrakrew.pl` can replace the `r2.dev` host later. CMS sign-in without a personal access token is still open. Keep `ultrakrew.pl` on WordPress.
