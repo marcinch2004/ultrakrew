@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T15:30:00+01:00",
+  "title": "Design System: Ultrakrew",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Coast blue", "canonical": "#6cc6ea" },
+      "primary-text": { "role": "primary", "displayName": "Coast text", "canonical": "#187da7" },
+      "secondary": { "role": "secondary", "displayName": "Coral", "canonical": "#e04a38" },
+      "secondary-strong": { "role": "secondary", "displayName": "Coral pressed", "canonical": "#cf4534" },
+      "heart-blue": { "role": "secondary", "displayName": "Heart blue", "canonical": "#5cbfe8" },
+      "black": { "role": "neutral", "displayName": "Ink", "canonical": "#060606" },
+      "gray": { "role": "neutral", "displayName": "Slate", "canonical": "#455a64" },
+      "white": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff" },
+      "sheet": { "role": "neutral", "displayName": "Sheet", "canonical": "#ededed" },
+      "line": { "role": "neutral", "displayName": "Line", "canonical": "#d7e3e8" },
+      "badge": { "role": "neutral", "displayName": "Badge gray", "canonical": "#cdcdcd" },
+      "badge-training": { "role": "neutral", "displayName": "Training chip", "canonical": "#e6ee9c" },
+      "badge-contest": { "role": "neutral", "displayName": "Contest chip", "canonical": "#ef9a9a" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page title in the layout. Coral, uppercase." },
+      "headline": { "displayName": "Headline", "purpose": "Campaign and team headings. Not a chapter inside an article." },
+      "title": { "displayName": "Title", "purpose": "Prose h2, written as ## in the editor." },
+      "body": { "displayName": "Body", "purpose": "Georgia paragraphs and lists, about 65ch." },
+      "label": { "displayName": "Label", "purpose": "Quiet heading, contents label, and post lead. Sentence case." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "menu", "value": "transform 0.45s cubic-bezier(0.77, 0.2, 0.05, 1)", "purpose": "The narrow-screen menu slides in." }
+    ],
+    "breakpoints": [
+      { "name": "legal-stack", "value": "799px" },
+      { "name": "logo-grid", "value": "900px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled coast-text button. Hover fills with ink.",
+      "html": "<button class=\"ds-btn-primary\">Kopiuj</button>",
+      "css": ".ds-btn-primary { background: #187da7; color: #ffffff; border: 0; border-radius: 0.4rem; padding: 0.5rem 1rem; font-family: Rubik, sans-serif; font-size: 1.05rem; font-weight: 700; cursor: pointer; } .ds-btn-primary:hover { background: #060606; } .ds-btn-primary:focus-visible { outline: 2px solid #187da7; outline-offset: 3px; }"
+    },
+    {
+      "name": "Contents Button",
+      "kind": "button",
+      "refersTo": "button-toc",
+      "description": "Opens the legal contents list on a narrow screen.",
+      "html": "<button class=\"ds-btn-toc\" type=\"button\">Spis treści</button>",
+      "css": ".ds-btn-toc { display: inline-flex; align-items: center; min-height: 2.4rem; padding: 0.35rem 0.8rem; border: 1px solid #6cc6ea; border-radius: 0; background: #ffffff; color: #060606; font-family: Rubik, sans-serif; font-size: 0.85rem; font-weight: 400; cursor: pointer; } .ds-btn-toc:focus-visible { outline: 2px solid #187da7; outline-offset: 3px; }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "refersTo": "chip-category",
+      "description": "Archive category. Training and contest use their own fills.",
+      "html": "<span class=\"ds-chip\">trening</span>",
+      "css": ".ds-chip { color: #060606; font-family: Rubik, sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: #e6ee9c; border-radius: 0.5rem; padding: 0.1rem 0.5rem; }"
+    },
+    {
+      "name": "Support Card",
+      "kind": "card",
+      "refersTo": "card-support",
+      "description": "White card on the coast-blue support band.",
+      "html": "<article class=\"ds-card\"><h3>Nasze konto</h3><p>mBank</p></article>",
+      "css": ".ds-card { background: #ffffff; color: #060606; border-radius: 1rem; padding: 0.4rem 1.4rem 1.2rem; font-family: Georgia, 'Times New Roman', serif; } .ds-card h3 { font-family: Rubik, sans-serif; font-size: 1.15rem; margin: 0.4rem 0; text-transform: uppercase; } .ds-card p { margin: 0; }"
+    },
+    {
+      "name": "Chapter",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "A prose h2 written as ## . Legal paragraphs use the quiet label size.",
+      "html": "<div class=\"ds-prose\"><h2>Cele i środki działania</h2><h3>§ 1</h3><p>Stowarzyszenie działa zgodnie z prawem.</p></div>",
+      "css": ".ds-prose { font-family: Georgia, 'Times New Roman', serif; font-size: 1.125rem; line-height: 1.5; color: #060606; } .ds-prose h2 { font-family: Rubik, sans-serif; font-weight: 700; font-size: clamp(1.25rem, 2.5vw, 1.7rem); line-height: 1.15; text-transform: uppercase; margin: 1.3rem 0 0.3rem; } .ds-prose h3 { font-family: Rubik, sans-serif; font-weight: 700; font-size: 1.05rem; line-height: 1.15; text-transform: none; margin: 1rem 0 0.2rem; } .ds-prose p { max-width: 65ch; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The coast passage",
+    "overview": "The site is the public face of a Gdańsk association whose action is one exchange: kilometres along the Polish Baltic shore, litres of blood, and the people who give them. This file records the current dress and the Markdown roles editors use. It does not open a new visual world.",
+    "keyCharacteristics": [
+      "Coral and coast blue, with the heart split between them.",
+      "A red page title, then black text on white.",
+      "Campaign headings stay large. A chapter inside an article stays smaller.",
+      "Documents are headings and lists. The contents list is built by the template."
+    ],
+    "rules": [
+      { "name": "The One Exchange Rule", "body": "Kilometres, litres, and people stay one sentence.", "section": "colors" },
+      { "name": "The Editor Role Rule", "body": "Editors use headings, lists, links, and emphasis. Article files do not carry presentation classes.", "section": "typography" },
+      { "name": "The Lead Rule", "body": "A post lead is a field, drawn as a Rubik sentence, not as a heading.", "section": "typography" }
+    ],
+    "dos": [
+      "Keep the page title in the layout and start the article at ##.",
+      "Use a real list for numbered clauses.",
+      "Leave the contents list to the template."
+    ],
+    "donts": [
+      "Don't put WordPress classes or a hand-built contents tree in the article.",
+      "Don't make a lead or a statute paragraph a skipped heading.",
+      "Don't restyle the homepage story headings with the chapter size."
+    ]
+  }
+}

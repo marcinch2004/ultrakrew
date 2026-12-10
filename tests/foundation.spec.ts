@@ -20,13 +20,13 @@ test('old homepage path resolves to the front page', async ({ page }) => {
 test('blog and a preserved category archive render', async ({ page }) => {
   await page.goto('/blog/');
   await expect(page).toHaveTitle('Blog — Ultrakrew');
-  await expect(page.getByRole('link', { name: 'Startuje 10 zimowa edycja Ultrakrwi' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 2, name: 'Startuje 10 zimowa edycja Ultrakrwi' })).toBeVisible();
   await expect(page.getByRole('link', { name: '2', exact: true })).toBeVisible();
   await page.goto('/blog/page/2/');
   await expect(page.getByRole('heading', { level: 1, name: 'Blog' })).toBeVisible();
   await page.goto('/category/bieg/');
   await expect(page.getByRole('heading', { level: 1, name: 'bieg' })).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Wspólne zdjęcie krwiodawców' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 2, name: 'Wspólne zdjęcie krwiodawców' })).toBeVisible();
   await page.goto('/author/jacek/');
   await expect(page.getByRole('heading', { level: 1, name: 'jacek' })).toBeVisible();
 });
