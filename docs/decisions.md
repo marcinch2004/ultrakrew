@@ -56,6 +56,10 @@ GoKrew remains an external app. `/aplikacja/` remains its terms and privacy page
 
 A migrated photograph is stored under `uploads/{entry}/{name}`. The name comes from the alt text, then a readable file name, then a short caption, then the section or the entry. A Facebook id or camera name is not kept. A file used by more than one entry lives under `uploads/wspolne/`. Photographs wider than 1600px are stored as a smaller derivative of the same format. The missing `rozpiska-800x161.png` stays unreplaced.
 
+### D014 — Homepage dates and logos are fields
+
+The route start and finish are date fields on the home page. The map badges and the date range under the title are formatted from those dates. The edition field keeps the slogan only. Partner and patron logos are ordered lists of image and name. The story heading for the current edition stays in the article, above its poster. Counter labels, the words Start and Meta, and the logo-section headings stay in the template. The WordPress importer is unchanged; running it again would overwrite these fields.
+
 ### D011 — Local work continues without Cloudflare
 
 R2, the media domain `media.ultrakrew.pl`, the auth worker, and GitHub deploy are specified with placeholders. Remote tests are pending until credentials exist. The full media upload waits for a successful small R2 publishing test.

@@ -212,15 +212,38 @@ collections:
           - { label: Wsparcie, value: support }
           - { label: Dokument, value: legal }
       - name: edition
-        label: Edycja
+        label: Hasło edycji
         widget: string
         required: false
-        hint: Tylko strona główna. Tekst pod tytułem, np. daty zbiórki.
+        condition:
+          field: layout
+          value: home
+        hint: Tylko strona główna. Tekst pod tytułem, bez dat. Daty dopiszą się same.
+      - name: route
+        label: Daty edycji
+        widget: object
+        required: false
+        condition:
+          field: layout
+          value: home
+        hint: Tylko strona główna. Te same daty są na mapie i w linii pod tytułem. Słowa Start i Meta zostają.
+        fields:
+          - name: start
+            label: Początek
+            widget: datetime
+            type: date
+          - name: finish
+            label: Meta
+            widget: datetime
+            type: date
       - name: counters
         label: Liczniki
         widget: object
         required: false
         collapsed: true
+        condition:
+          field: layout
+          value: home
         hint: Tylko strona główna.
         fields:
           - name: bloodLitres
@@ -240,6 +263,44 @@ collections:
             value_type: int
             min: 0
             after_input: km
+      - name: partners
+        label: Partnerzy
+        label_singular: Partner
+        widget: list
+        required: false
+        summary: '{{name}}'
+        minimize_collapsed: true
+        condition:
+          field: layout
+          value: home
+        hint: Tylko strona główna. Kolejność listy jest kolejnością na stronie.
+        fields:
+          - name: image
+            label: Logotyp
+            widget: image
+            choose_url: true
+          - name: name
+            label: Nazwa
+            widget: string
+      - name: patrons
+        label: Patronat honorowy
+        label_singular: Patron
+        widget: list
+        required: false
+        summary: '{{name}}'
+        minimize_collapsed: true
+        condition:
+          field: layout
+          value: home
+        hint: Tylko strona główna. Kolejność listy jest kolejnością na stronie.
+        fields:
+          - name: image
+            label: Logotyp
+            widget: image
+            choose_url: true
+          - name: name
+            label: Nazwa
+            widget: string
       - name: bankAccount
         label: Numer konta
         widget: string
@@ -310,4 +371,4 @@ collections:
       - name: body
         label: Treść
         widget: markdown
-        hint: Statut, regulamin i strona aplikacji — włącz tryb źródła, żeby zachować HTML nagłówków i list.
+        hint: Strona główna zaczyna się od mapy. Daty, liczniki i logotypy są polami powyżej, a śródtytuł edycji zostaje w tekście nad plakatem. Statut, regulamin i strona aplikacji — włącz tryb źródła, żeby zachować HTML nagłówków i list.

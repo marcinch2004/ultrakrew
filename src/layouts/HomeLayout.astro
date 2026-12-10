@@ -1,10 +1,12 @@
 ---
 import type { Page } from '../utils/content';
+import { editionLine, formatRouteDay } from '../utils/edition.mjs';
 import { presentHome } from '../utils/present-html.mjs';
 import BaseLayout from './BaseLayout.astro';
 import CopyAccount from '../components/CopyAccount.astro';
 import Counters from '../components/Counters.astro';
 import Lightbox from '../components/Lightbox.astro';
+import LogoGrid from '../components/LogoGrid.astro';
 import { site } from '../data/site';
 
 interface Props {
@@ -15,6 +17,10 @@ const { page } = Astro.props;
 const description = page.data.seoDescription || page.data.excerpt || site.description;
 const title = page.data.seoTitle || page.data.title;
 const presented = presentHome(page.rendered?.html ?? '');
+const route = page.data.route;
+const edition = editionLine(page.data.edition, route?.start, route?.finish);
+const partners = page.data.partners;
+const patrons = page.data.patrons;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -23,14 +29,30 @@ const presented = presentHome(page.rendered?.html ?? '');
       <div class="title-copy">
         <p class="kicker">Każdy ma swój krwiobieg</p>
         <h1>{page.data.title}</h1>
-        {page.data.edition && <p class="edition">{page.data.edition}</p>}
+        {edition && <p class="edition">{edition}</p>}
       </div>
       {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
     </header>
     {
       presented ? (
         <>
-          <div class="route" set:html={presented.route} />
+          <div class="route">
+            {
+              route && (
+                <div class="event-dates">
+                  <p class="event-date event-date--start">
+                    <span class="event-day">{formatRouteDay(route.start)}</span>
+                    <span class="event-label">Start</span>
+                  </p>
+                  <p class="event-date event-date--finish">
+                    <span class="event-day">{formatRouteDay(route.finish)}</span>
+                    <span class="event-label">Meta</span>
+                  </p>
+                </div>
+              )
+            }
+            <Fragment set:html={presented.route} />
+          </div>
           <div class="campaign">
             {page.data.counters && (
               <Counters
@@ -41,7 +63,12 @@ const presented = presentHome(page.rendered?.html ?? '');
             )}
             <div class="campaign-body" set:html={presented.story} />
           </div>
-          {presented.partners && <div class="partners" set:html={presented.partners} />}
+          {(partners.length > 0 || patrons.length > 0) && (
+            <div class="partners">
+              <LogoGrid id="partnerzy" heading="Partnerzy:" logos={partners} />
+              <LogoGrid id="patronat-honorowy" heading="Patronat honorowy:" logos={patrons} />
+            </div>
+          )}
         </>
       ) : (
         <>

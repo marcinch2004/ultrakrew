@@ -5,19 +5,70 @@ date: 2016-10-26
 excerpt: Strona stowarzyszenia Ultrakrew. Promujemy oddawanie krwi i aktywność fizyczną.
 author: marcin
 layout: home
-edition: "550 kilometrów dla ratowania życia, 04-10 stycznia 2027"
+edition: "550 kilometrów dla ratowania życia"
+route:
+  start: "2027-01-04"
+  finish: "2027-01-10"
 counters:
   bloodLitres: 26694
   people: 170000
   kilometres: 5500
 bankAccount: "61 1140 2004 0000 3102 7724 0348"
+partners:
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/saltus.webp
+    name: Saltus
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/interrisk.jpg
+    name: InterRisk
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/muszynianka.jpg
+    name: Muszynianka
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/grupa-kety.jpg
+    name: Grupa Kęty
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hrset.jpg
+    name: HRSET
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/stroer.jpg
+    name: Ströer
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hegelmann.jpg
+    name: Hegelmann
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/helios-media.jpg
+    name: Helios Media
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trzy-wyspy-transparentne-tlo.png
+    name: Trzy Wyspy
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/milenium.jpg
+    name: Milenium
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jantar.jpg
+    name: Jantar
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/lidologo-glowne-gold-rgb.png
+    name: Lidl
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/bookingcamper.jpg
+    name: Booking Camper
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trackcourse.jpg
+    name: Trackcourse
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/tpg.png
+    name: TPG
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/iglotex.png
+    name: Iglotex
+patrons:
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-struk.jpg
+    name: Mieczysław Struk, Marszałek Województwa Pomorskiego
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-podkarpackie.jpg
+    name: Województwo Podkarpackie
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/wielkopolska-marszalek.jpg
+    name: Marszałek Województwa Wielkopolskiego
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/malopolska-marszalek.png
+    name: Marszałek Województwa Małopolskiego
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdansk-prezydent-new.jpg
+    name: Prezydent Gdańska
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdynia-kosiorek.jpg
+    name: Prezydent Gdyni
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/rumia.jpg
+    name: Miasto Rumia
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/kolobrzeg-prezydent.png
+    name: Prezydent Kołobrzegu
+  - image: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/leba.jpg
+    name: Miasto Łeba
 sourceId: 4
 sourceHash: a3f2f2ab884fc7ec6dca4c5bf85d488dcf9db5acdcc92e6f5ca3b465baded61a
 ---
-
-04.01 Start
-
-10.01 Meta
 
 ![Mapa ultrakrwi](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/mapa-ultrakrwi.svg)
 
@@ -96,59 +147,3 @@ A zatem idea Jacka i ultra ekipy to: 550 km za 171 opakowań osocza przyjętych 
 „Każdy ma swój krwiobieg” – to myśl przewodnia naszej akcji. Jesteśmy zdania, że każdy człowiek jest odpowiedzialny za siebie. Za to co robi dla jakości, zdrowia swojej krwi. Jesteśmy odpowiedzialni za to, by maksymalnie wykorzystać to, na co mamy wpływ dbając o siebie. Odpowiedzialni będziemy również wtedy, kiedy pomyślimy – a co kiedy moja dbałość nie wystarczy? Co kiedy pomimo zdrowego trybu życia będę bezradny wobec tego, co dzieje się w moim ciele? Dlatego takie miejsca jak szpitale uniwersyteckie, specjalistyczny sprzęt dostęp do leków (nierefundowanych w rzadkich chorobach) oraz świetnej kadry to podstawa naszego bezpieczeństwa.
 
 ![Każdy ma swój krwiobieg](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/ludzie.svg)
-
-## Partnerzy:
-
-![Saltus](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/saltus.webp)
-
-![InterRisk](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/interrisk.jpg)
-
-![Muszynianka](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/muszynianka.jpg)
-
-![Grupa Kęty](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/grupa-kety.jpg)
-
-![HRSET](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hrset.jpg)
-
-![Ströer](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/stroer.jpg)
-
-![Hegelmann](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/hegelmann.jpg)
-
-![Helios Media](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/helios-media.jpg)
-
-![Trzy Wyspy](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trzy-wyspy-transparentne-tlo.png)
-
-![Milenium](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/milenium.jpg)
-
-![Jantar](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jantar.jpg)
-
-![Lidl](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/lidologo-glowne-gold-rgb.png)
-
-![Booking Camper](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/bookingcamper.jpg)
-
-![Trackcourse](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/trackcourse.jpg)
-
-![TPG](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/tpg.png)
-
-![Iglotex](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/iglotex.png)
-
-## Patronat honorowy:
-
-![Mieczysław Struk, Marszałek Województwa Pomorskiego](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-struk.jpg)
-
-![Województwo Podkarpackie](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/patronat-podkarpackie.jpg)
-
-![Marszałek Województwa Wielkopolskiego](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/wielkopolska-marszalek.jpg)
-
-![Marszałek Województwa Małopolskiego](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/malopolska-marszalek.png)
-
-![Prezydent Gdańska](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdansk-prezydent-new.jpg)
-
-![Prezydent Gdyni](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/gdynia-kosiorek.jpg)
-
-![Miasto Rumia](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/rumia.jpg)
-
-![Prezydent Kołobrzegu](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/kolobrzeg-prezydent.png)
-
-![Miasto Łeba](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/leba.jpg)
-
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/pusty-empty.jpg)

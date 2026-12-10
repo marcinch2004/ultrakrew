@@ -1,0 +1,44 @@
+---
+import { imageSizes, responsiveImage } from '../utils/images.mjs';
+import { mediaUrl } from '../utils/media';
+
+interface Logo {
+  image: string;
+  name: string;
+}
+
+interface Props {
+  id: string;
+  heading: string;
+  logos: Logo[];
+}
+
+const { id, heading, logos } = Astro.props;
+---
+
+{
+  logos.length > 0 && (
+    <>
+      <h2 id={id}>{heading}</h2>
+      <ul class="logo-grid">
+        {logos.map((logo) => {
+          const src = mediaUrl(logo.image);
+          const picture = src ? responsiveImage(src, imageSizes.logo) : {};
+          return (
+            <li>
+              <img
+                src={src}
+                srcset={picture.srcset}
+                sizes={picture.srcset ? imageSizes.logo : undefined}
+                alt={logo.name}
+                width={picture.width}
+                height={picture.height}
+                loading="lazy"
+              />
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  )
+}

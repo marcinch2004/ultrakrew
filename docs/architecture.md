@@ -35,7 +35,7 @@ Two collections are enough.
 
 **posts.** Title, publication date, slug, excerpt, body, featured image, featured image alt, gallery images with captions, categories, tags, optional SEO title, optional SEO description, and draft status. Slugs stay equal to the current WordPress slugs so `/{slug}/` keeps working.
 
-**pages.** The same editorial fields, plus a `layout` value: `home`, `team`, `support`, `legal`, or `default`. The homepage counters (26 694 litres, 170 000 people, 5 500 km) and the bank account are fields on the home page, so an editor can change them without a code change.
+**pages.** The same editorial fields, plus a `layout` value: `home`, `team`, `support`, `legal`, or `default`. The homepage counters (26 694 litres, 170 000 people, 5 500 km), the edition slogan, the route dates, the partner and patron logos, and the bank account are fields on the home page, so an editor can change them without a code change. The route dates also fill the line under the title. The edition heading in the story stays in the article, above its poster.
 
 Legal pages (`/statut/`, `/regulamin/`, `/aplikacja/`) keep their heading and list structure. Store HTML for any section that Markdown would flatten.
 

@@ -7,7 +7,7 @@ export const imageSizes = {
   gallery: '(min-width: 1100px) 14rem, (min-width: 700px) 30vw, 45vw',
   figure: '(min-width: 900px) 52rem, calc(100vw - 2rem)',
   logo: '(min-width: 1100px) 10rem, 30vw',
-  team: '(min-width: 800px) 12rem, calc(100vw - 3rem)',
+  team: '15rem',
   teaser: '(min-width: 1100px) 26rem, (min-width: 800px) 46vw, calc(100vw - 2rem)',
   featured: '(min-width: 900px) 52rem, calc(100vw - 2rem)',
 };

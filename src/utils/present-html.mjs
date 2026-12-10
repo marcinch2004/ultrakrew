@@ -2,59 +2,21 @@ import { imageSizes, responsiveImage } from './images.mjs';
 
 /** Turn imported Markdown HTML into the sections the public layouts expect. */
 
-const LOGO_NAMES = {
-  saltus: 'Saltus',
-  interrisk: 'InterRisk',
-  muszynianka: 'Muszynianka',
-  'grupa-kety': 'Grupa Kęty',
-  hrset: 'HRSET',
-  stroer: 'Ströer',
-  hegelmann: 'Hegelmann',
-  'helios-media': 'Helios Media',
-  'trzy-wyspy-transparentne-tlo': 'Trzy Wyspy',
-  milenium: 'Milenium',
-  jantar: 'Jantar',
-  'lidologo-glowne-gold-rgb': 'Lidl',
-  bookingcamper: 'Booking Camper',
-  trackcourse: 'Trackcourse',
-  tpg: 'TPG',
-  iglotex: 'Iglotex',
-  'patronat-struk': 'Mieczysław Struk, Marszałek Województwa Pomorskiego',
-  'patronat-podkarpackie': 'Województwo Podkarpackie',
-  'wielkopolska-marszalek': 'Marszałek Województwa Wielkopolskiego',
-  'malopolska-marszalek': 'Marszałek Województwa Małopolskiego',
-  'gdansk-prezydent-new': 'Prezydent Gdańska',
-  'gdynia-kosiorek': 'Prezydent Gdyni',
-  rumia: 'Miasto Rumia',
-  'kolobrzeg-prezydent': 'Prezydent Kołobrzegu',
-  leba: 'Miasto Łeba',
-};
-
 const BLOCK = /<(h[2-5]|p|ul|ol|blockquote|figure|div)\b[^>]*>[\s\S]*?<\/\1>/gi;
 
+/** The first image is the route map. Dates and logo rows are page fields, not body copy. */
 export function presentHome(html) {
   const parts = parseBlocks(html);
-  let index = 0;
-  const dates = [];
-  while (index < parts.length && dates.length < 2 && isDate(parts[index])) {
-    dates.push(parts[index]);
-    index += 1;
-  }
-  if (dates.length < 2) return null;
+  const mapAt = parts.findIndex(isImage);
+  if (mapAt === -1) return null;
 
-  const map = isImage(parts[index]) ? parts[index++] : null;
-  const banner = isImage(parts[index]) ? parts[index++] : null;
-  const rest = parts.slice(index);
-  const partnerAt = rest.findIndex(
-    (part) => (part.type === 'h2' || part.type === 'h4') && /partnerzy|patronat/i.test(textOf(part.html)),
-  );
-  const storyParts = partnerAt === -1 ? rest : rest.slice(0, partnerAt);
-  const partnerParts = partnerAt === -1 ? [] : rest.slice(partnerAt);
+  const map = parts[mapAt];
+  const banner = isImage(parts[mapAt + 1]) ? parts[mapAt + 1] : null;
+  const rest = parts.slice(mapAt + (banner ? 2 : 1));
 
   return {
-    route: `${eventDates(dates)}${map ? illustration(map) : ''}`,
-    story: `${banner ? bannerFigure(banner) : ''}${renderStory(storyParts)}`,
-    partners: renderPartners(partnerParts),
+    route: illustration(map),
+    story: `${banner ? bannerFigure(banner) : ''}${renderStory(rest)}`,
   };
 }
 
@@ -147,27 +109,6 @@ function renderStory(parts) {
   return sections.join('\n');
 }
 
-function renderPartners(parts) {
-  if (parts.length === 0) return '';
-  let html = '';
-  let images = [];
-  const flush = () => {
-    if (images.length === 0) return;
-    html += logoGrid(images);
-    images = [];
-  };
-  for (const part of parts) {
-    if (isImage(part)) {
-      images.push(part);
-    } else {
-      flush();
-      html += part.html;
-    }
-  }
-  flush();
-  return html;
-}
-
 function renderFlow(parts, minGroup, fallbackLabel = '') {
   let html = '';
   let images = [];
@@ -192,20 +133,6 @@ function renderFlow(parts, minGroup, fallbackLabel = '') {
   }
   flush();
   return html;
-}
-
-function eventDates(parts) {
-  const kinds = ['start', 'finish'];
-  const items = parts
-    .map((part, index) => {
-      const text = textOf(part.html);
-      const match = text.match(/^(\d{2}\.\d{2})\s+(.+)$/);
-      const day = match?.[1] ?? text;
-      const label = match?.[2] ?? '';
-      return `<p class="event-date event-date--${kinds[index] ?? 'finish'}"><span class="event-day">${escapeHtml(day)}</span><span class="event-label">${escapeHtml(label)}</span></p>`;
-    })
-    .join('');
-  return `<div class="event-dates">${items}</div>`;
 }
 
 function illustration(part) {
@@ -235,19 +162,6 @@ function photoGallery(parts, alts) {
     })
     .join('');
   return `<ul class="photo-gallery">${items}</ul>`;
-}
-
-function logoGrid(parts) {
-  const items = parts
-    .map((part) => {
-      const { src, alt } = imageAttrs(part.html);
-      if (!src) return '';
-      const name = usableAlt(alt, src) || LOGO_NAMES[fileStem(src)] || '';
-      const image = renderImg({ src, alt: name, loading: 'lazy', sizes: imageSizes.logo });
-      return `<li>${image}</li>`;
-    })
-    .join('');
-  return `<ul class="logo-grid">${items}</ul>`;
 }
 
 function memberCard(member) {
@@ -326,10 +240,6 @@ function usableAlt(alt, src) {
 function fileStem(src) {
   const name = decodeURIComponent(src.split('?')[0].split('/').pop() || '');
   return name.replace(/\.[a-z0-9]+$/i, '');
-}
-
-function isDate(part) {
-  return part?.type === 'p' && !isImage(part) && /^\d{2}\.\d{2}\s+\S/.test(textOf(part.html));
 }
 
 function isImage(part) {

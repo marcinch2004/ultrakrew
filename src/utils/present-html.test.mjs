@@ -16,31 +16,21 @@ const home = `
 <p><img src="/media/edition.jpg" alt="Edycja"></p>
 <h2 id="section-1">Dlaczego to robimy?</h2>
 <p>Jest kilka powodów.</p>
-<h4>Partnerzy:</h4>
-<p><img src="/media/logo-a.jpg" alt="Saltus"></p>
-<p><img src="/media/logo-b.jpg" alt=""></p>
-<h4>Patronat honorowy:</h4>
-<p><img src="/media/crest.jpg" alt="Gdańsk"></p>
 `;
 
-test('homepage splits the route, the story gallery, and the logo rows', () => {
+test('homepage splits the route map from the story gallery', () => {
   const presented = presentHome(home);
   assert.ok(presented);
-  assert.match(presented.route, /event-date--start/);
-  assert.match(presented.route, /event-date--finish/);
   assert.match(presented.route, /alt="Mapa ultrakrwi"/);
+  assert.doesNotMatch(presented.route, /event-date/);
+  assert.doesNotMatch(presented.route, /04\.01/);
   assert.match(presented.story, /section-banner/);
   assert.match(presented.story, /class="story"/);
   assert.match(presented.story, /class="photo-gallery"/);
   assert.match(presented.story, /href="\/media\/a\.jpg"/);
   assert.match(presented.story, /alt="Poznaj nas, zdjęcie 1"/);
   assert.match(presented.story, /id="section-1"/);
-  assert.doesNotMatch(presented.story, /logo-a/);
-  assert.match(presented.partners, /Partnerzy:/);
-  assert.match(presented.partners, /class="logo-grid"/);
-  assert.match(presented.partners, /alt="Saltus"/);
-  assert.match(presented.partners, /Patronat honorowy:/);
-  assert.doesNotMatch(presented.partners, /photo-gallery/);
+  assert.match(presented.story, /Jedenasta edycja/);
 });
 
 test('team profiles become named cards', () => {

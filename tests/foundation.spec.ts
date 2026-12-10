@@ -35,11 +35,15 @@ test('homepage shows the route, the gallery, and the partners', async ({ page })
   await page.goto('/');
   await expect(page.getByText('04.01')).toBeVisible();
   await expect(page.getByText('10.01')).toBeVisible();
+  await expect(page.getByText('550 kilometrów dla ratowania życia, 04-10 stycznia 2027')).toBeVisible();
   await expect(page.getByRole('img', { name: 'Mapa ultrakrwi' })).toBeVisible();
   await expect(page.getByText('litrów zebranej krwi')).toBeVisible();
   await expect(page.locator('.photo-gallery img')).toHaveCount(13);
   await expect(page.getByRole('heading', { name: 'Partnerzy:' })).toBeVisible();
-  await expect(page.locator('.logo-grid img')).toHaveCount(26);
+  await expect(page.getByRole('heading', { name: 'Patronat honorowy:' })).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Saltus' })).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Mieczysław Struk, Marszałek Województwa Pomorskiego' })).toBeVisible();
+  await expect(page.locator('.logo-grid img')).toHaveCount(25);
 });
 
 test('a post shows its gallery and neighbouring posts', async ({ page }) => {

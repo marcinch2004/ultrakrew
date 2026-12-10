@@ -10,6 +10,23 @@ const galleryImage = z.object({
   height: z.number().int().positive().optional(),
 });
 
+const logo = z.object({
+  image: z.string(),
+  name: z.string(),
+});
+
+/** YAML dates arrive as Date at UTC midnight. Keep the calendar day, not the local one. */
+const isoDay = z.preprocess((value) => {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    const year = value.getUTCFullYear();
+    const month = String(value.getUTCMonth() + 1).padStart(2, '0');
+    const day = String(value.getUTCDate()).padStart(2, '0');
+    return `${year}-${month}-${day}`;
+  }
+  if (typeof value === 'string') return value.slice(0, 10);
+  return value;
+}, z.string().regex(/^\d{4}-\d{2}-\d{2}$/));
+
 const baseSchema = z.object({
   title: z.string(),
   date: z.coerce.date(),
@@ -36,6 +53,14 @@ const pages = defineCollection({
   schema: baseSchema.extend({
     layout: z.enum(['home', 'team', 'support', 'legal', 'default']).default('default'),
     edition: z.string().optional(),
+    route: z
+      .object({
+        start: isoDay,
+        finish: isoDay,
+      })
+      .optional(),
+    partners: z.array(logo).default([]),
+    patrons: z.array(logo).default([]),
     counters: z
       .object({
         bloodLitres: z.number().nonnegative(),
