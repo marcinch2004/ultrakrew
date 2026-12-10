@@ -1,10 +1,10 @@
 # Project status
 
-Updated: 9 December 2026, after Phase 3.
+Updated: 9 December 2026, after a set of gallery images reached R2 from Sveltia.
 
 ## Current phase
 
-Phase 3 is complete. Phase 4, R2 and CMS authentication, is next and stays pending without credentials. Local content work can continue with Phase 5.
+Phase 4 is in progress. Several images uploaded from Sveltia are in the bucket. Putting them on one entry’s gallery field, a published post, and Cloudflare Pages are still ahead. Do not upload the WordPress archive yet.
 
 ## Completed
 
@@ -22,11 +22,11 @@ Phase 3 is complete. Phase 4, R2 and CMS authentication, is next and stays pendi
 
 ## In progress
 
-Nothing.
+- Phase 4: one gallery field on an entry, using the images already in R2.
 
 ## Remaining
 
-- Phase 4: R2, the media hostname, and remote CMS authentication. Local repository sign-in is the current method. Replace the placeholder GitHub repo and use a token when a remote exists.
+- Phase 4: a gallery field on one entry, then a published post once Cloudflare Pages exists. Public hostname target remains `media.ultrakrew.pl`. Do not bulk-upload media.
 - Phase 5: import the 9 December WXR. The homepage body is still a placeholder. The draft post `przyklad-schematu` is a schema fixture and must stay unpublished.
 - Phase 6: media manifest and R2 upload, after the one-post remote proof.
 - Phase 7: the full visual rebuild. The shell uses the logo, colours, Rubik, menu, and footer facts. It is not the finished design.
@@ -38,7 +38,7 @@ Nothing.
 - The blog lists no posts yet. The pager appears once there are more than ten published posts.
 - `/homepage/` is a meta refresh in local preview. Cloudflare Pages uses `public/_redirects` for the 301.
 - Node 22.13 cannot run this Astro version. Use 22.24.0 from `.nvmrc`.
-- `/admin/` cannot publish to the live site until GitHub, Cloudflare Pages, and R2 exist. Current sign-in is Chromium’s “Work with Local Repository”. Token sign-in waits until `backend.repo` is a real GitHub repository.
+- `/admin/` cannot publish to the live site until Cloudflare Pages exists. Current sign-in is Chromium’s “Work with Local Repository”. Token sign-in uses a PAT on `marcinch2004/ultrakrew`. Images upload to the R2 bucket `ultrakrew-media`.
 - The CMS chrome language follows the browser, not a config option. Field labels are Polish regardless.
 
 ## Blockers
@@ -56,10 +56,10 @@ Nothing.
 
 ## Tests still required
 
-- CMS login, image upload, R2 delivery, and deploy. These stay untested.
+- A gallery field on an entry, a published post, and a Cloudflare Pages deploy. Several images uploaded from Sveltia are already in R2.
 - The importer's count check against all 34 posts and 9 pages.
 - Playwright coverage of a real post, a gallery, and the pager once content exists.
 
 ## Next recommended action
 
-Phase 5: write the WXR importer, still using local media. Phase 4 waits on credentials.
+Add those R2 images to one entry’s gallery field in Sveltia. Leave the WordPress archive in the local media folder. Phase 5, the WXR importer, can start after that gallery is on an entry.

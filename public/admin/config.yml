@@ -5,15 +5,12 @@
 
 backend:
   name: github
-  # Dummy name for IndexedDB. Local editing never contacts GitHub.
-  # When a real repository exists, replace this and sign in with a token.
-  repo: ultrakrew/ultrakrew
+  repo: marcinch2004/ultrakrew
   branch: main
-  # Current sign-in: Chromium → /admin/index.html → Work with Local Repository.
-  # Later, with a GitHub repo: Sign In Using Access Token (fine-grained PAT, Contents read/write).
-  # Phase 4: set base_url to the Cloudflare auth worker and add oauth.
+  # Sign-in: local repository on this machine, or a GitHub PAT (Contents: read and write).
+  # Phase 4: set base_url to the Cloudflare auth worker and add oauth for editors without a PAT.
   # base_url: https://cms-auth.example.workers.dev
-  # Keep token only until then, so GitHub OAuth does not go to Netlify.
+  # Token only until then, so GitHub OAuth does not go to Netlify.
   auth_methods: [token]
   commit_messages:
     create: 'Treść: utwórz {{collection}} „{{slug}}”'
@@ -28,6 +25,18 @@ app_title: CMS — Ultrakrew
 # Local files in ./media, served at /media in dev. Production media is R2 (Phase 4).
 media_folder: /media
 public_folder: /media
+
+media_libraries:
+  default: false
+  cloudflare_r2:
+    label: Fotografie
+    default: true
+    access_key_id: '11bf53e3b3683ca5f8588601b317aec0'
+    bucket: ultrakrew-media
+    account_id: 'cfcb93e50e060f866b084e9adf1ee6aa'
+    public_url: https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev
+    prefix: uploads/
+    jurisdiction: default
 
 slug:
   encoding: ascii

@@ -65,6 +65,23 @@ if (!yaml.includes('base_url:') || !yaml.includes('# Phase 4')) {
   errors.push('public/admin/config.yml must keep the Phase 4 base_url placeholder commented out');
 }
 
+if (/secret_access_key/i.test(yaml)) {
+  errors.push('public/admin/config.yml must not contain an R2 secret');
+}
+
+if (!/media_libraries:[\s\S]*cloudflare_r2:/.test(yaml)) {
+  errors.push('public/admin/config.yml is missing media_libraries.cloudflare_r2');
+} else {
+  if (!/media_libraries:\n\s+default:\s+false/.test(yaml)) {
+    errors.push('public/admin/config.yml should disable git media so uploads go to R2');
+  }
+  for (const key of ['access_key_id', 'bucket', 'account_id', 'public_url', 'jurisdiction']) {
+    if (!new RegExp(`${key}:\\s+\\S`).test(yaml)) {
+      errors.push(`public/admin/config.yml cloudflare_r2 is missing ${key}`);
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error(errors.join('\n'));
   process.exit(1);

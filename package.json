@@ -13,7 +13,8 @@
     "check": "astro check && node scripts/check-content.mjs && node scripts/check-cms.mjs",
     "test": "playwright test",
     "migrate": "node scripts/migration/content.mjs",
-    "migrate:media": "node scripts/migration/media.mjs"
+    "migrate:media": "node scripts/migration/media.mjs",
+    "setup:r2": "bash scripts/setup-r2.sh"
   },
   "dependencies": {
     "astro": "^7.4.14",

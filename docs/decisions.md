@@ -18,7 +18,7 @@ The file `ultrakrew.WordPress.2026-12-09.xml` matches the live post and page sit
 
 ### D012 — CMS is local until GitHub and Cloudflare exist
 
-Sveltia is configured against GitHub with the placeholder repository `ultrakrew/ultrakrew`. Sign-in is Chromium’s “Work with Local Repository” until a real GitHub remote exists, then a personal access token. The UI language follows the browser; field labels are Polish. Editors do not see collection or backend settings. Without a real GitHub repository, Cloudflare Pages, and R2, an editor cannot publish from `/admin/` to the live site. Replace the placeholder repo when the remote exists. Set `backend.base_url` only if a Worker is added later.
+Sveltia is configured against GitHub `marcinch2004/ultrakrew`. Sign-in is Chromium’s “Work with Local Repository” on this machine, or a personal access token against that repository. The UI language follows the browser; field labels are Polish. Editors do not see collection or backend settings. Cloudflare Pages and R2 are still required to publish from `/admin/` to the live site. Set `backend.base_url` only if a Worker is added later.
 
 ## Approved
 

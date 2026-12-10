@@ -41,6 +41,9 @@ test('admin serves Sveltia with Polish fields matching the collections', async (
   expect(yaml).toContain('label: Galeria');
   expect(yaml).toContain('label: Liczniki');
   expect(yaml).toContain('media_folder: /media');
+  expect(yaml).toContain('cloudflare_r2:');
+  expect(yaml).toMatch(/media_libraries:\n\s+default:\s+false/);
+  expect(yaml).not.toMatch(/secret_access_key/i);
   for (const name of schemaFields) {
     expect(yaml, `config.yml should define ${name}`).toMatch(new RegExp(`name:\\s*${name}(?![A-Za-z])`));
   }
