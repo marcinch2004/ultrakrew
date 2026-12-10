@@ -35,7 +35,7 @@ Phase 7 is done. The imported pages use the campaign layout. A published post on
 - No Buy Me a Coffee URL was provided. The bank account and copy button are on the homepage.
 - GA4 stays unloaded.
 - The blog lists the imported posts, ten per page.
-- `/homepage/` is a meta refresh in local preview. Cloudflare turns that page into a `/homepage/` redirect, so `public/_redirects` only lists `/homepage` without the slash. A second `/homepage/` line fails the deploy.
+- `/homepage/` is a meta refresh in local preview. Cloudflare turns that page into a `/homepage/` redirect, so `public/_redirects` only lists `/homepage` without the slash. A second `/homepage/` line fails the deploy. `/admin/` is not in `_redirects`: a 200 rewrite to `index.html` makes Cloudflare redirect `/admin/` to itself.
 - Node 22.13 cannot run this Astro version. Use 22.24.0 from `.nvmrc`.
 - `/admin/` cannot publish to the live site until Cloudflare Pages exists. Current sign-in is Chromium’s “Work with Local Repository”. Token sign-in uses a PAT on `marcinch2004/ultrakrew`. Images upload to the R2 bucket `ultrakrew-media`.
 - The CMS chrome language follows the browser, not a config option. Field labels are Polish regardless.
