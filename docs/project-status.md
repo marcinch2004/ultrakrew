@@ -1,10 +1,10 @@
 # Project status
 
-Updated: 10 December 2026, after the 9 December WXR was imported.
+Updated: 10 December 2026, after the visual rebuild.
 
 ## Current phase
 
-Phase 5 is done. The published posts and pages are in the content collections. A published post on Cloudflare Pages, and the bulk media upload, are still ahead. Do not upload the WordPress archive yet.
+Phase 7 is done. The imported pages use the campaign layout. A published post on Cloudflare Pages, and the bulk media upload, are still ahead. Do not upload the WordPress archive yet.
 
 ## Completed
 
@@ -18,25 +18,22 @@ Phase 5 is done. The published posts and pages are in the content collections. A
 - Sveltia at `/admin/` with Polish field labels matching the collection schema. Collection configuration is hidden from the editing UI. D012 records the publishing limits.
 - Playwright tests for the homepage, the homepage redirect, the blog, a category archive, the 404, and the CMS admin page.
 - `npm run check` passes, including a CMS-config check against the schema. `npm test` is the browser suite.
-- The phone menu wraps onto its own row under the logo. The open state is `flex: 1 0 100%` on a wrapping header bar.
+- Phase 7 visual rebuild. The homepage has the route dates, counters, story, photo gallery, and logo rows. Blog teasers show a category and a pager. Posts link to the neighbouring entries. Team and support pages use the coast band. Legal pages keep a contents toggle. Galleries open in PhotoSwipe.
 - Draft post `proba-galerii` with three gallery images on `pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev`. Each URL returned the image. The post stays unpublished. `przyklad-schematu` is unchanged.
 - Phase 5 importer. 34 published posts and 8 published pages are written. The WordPress blog page is accounted for as the existing `/blog/` archive and is not a content file. Legal pages keep HTML. The report is `docs/content-migration-report.md`. One referenced file is missing: `uploads/2016/12/rozpiska-800x161.png`.
 
 ## In progress
 
 - Phase 4: a published post once Cloudflare Pages exists.
-- Phase 7: the visual rebuild of the imported pages.
 
 ## Remaining
 
 - Phase 4: publish one post after Cloudflare Pages exists. Public hostname target remains `media.ultrakrew.pl`. Do not bulk-upload media.
 - Phase 6: media manifest and R2 upload, after the one-post remote proof.
-- Phase 7: the full visual rebuild. The shell uses the logo, colours, Rubik, menu, and footer facts. It is not the finished design.
 ## Known issues
 
 - No Buy Me a Coffee URL was provided. The bank account and copy button are on the homepage.
 - GA4 stays unloaded.
-- The imported pages use the current shell. The finished homepage, team, and legal layouts are still Phase 7.
 - The blog lists the imported posts, ten per page.
 - `/homepage/` is a meta refresh in local preview. Cloudflare Pages uses `public/_redirects` for the 301.
 - Node 22.13 cannot run this Astro version. Use 22.24.0 from `.nvmrc`.
@@ -56,14 +53,13 @@ Phase 5 is done. The published posts and pages are in the content collections. A
 - `npm run migrate` accounted for 34 posts and 9 pages.
 - Browser pass of `/`, `/blog/`, `/blog/page/2/`, the Adam Małysz post, and `/regulamin/`, including a contents link. The route map SVG was served from `/media/uploads/`.
 - `npm run build` includes `/admin/` and `/admin/config.yml`.
-- Playwright: 5 passed after the import, including the blog archive and pager, a category and author archive, and `/admin/` serving Sveltia.
+- Playwright: 9 passed after the visual rebuild, including the homepage gallery and partners, a post gallery with neighbouring links, the regulations contents toggle, the support copy button, the blog pager, and `/admin/`.
 - Browser pass of `/admin/` at desktop and phone widths: title CMS — Ultrakrew, no config-validation error, “Work with Local Repository” and “Sign In Using Access Token”, no collection-configuration UI. Chrome language followed the browser (English here; Polish under Playwright `pl-PL`). Field labels in the served config are Polish.
 
 ## Tests still required
 
 - A published post and a Cloudflare Pages deploy. The gallery on draft `proba-galerii` is in place; the three image URLs responded.
-- Playwright coverage of a post gallery and a legal page in the browser suite. The blog pager is covered.
 
 ## Next recommended action
 
-Phase 7, the visual rebuild, can start from the imported pages. Leave the WordPress archive in the local media folder. Keep `proba-galerii` and `przyklad-schematu` as drafts. Phase 6 waits for the one-post remote proof.
+Phase 4: publish one post after Cloudflare Pages exists. Leave the WordPress archive in the local media folder. Keep `proba-galerii` and `przyklad-schematu` as drafts. Phase 6 waits for that one-post remote proof.

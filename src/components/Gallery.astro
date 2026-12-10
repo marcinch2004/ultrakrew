@@ -43,18 +43,3 @@ const { items } = Astro.props;
     </ul>
   )
 }
-
-<script>
-  import PhotoSwipeLightbox from 'photoswipe/lightbox';
-  import 'photoswipe/style.css';
-
-  const galleries = document.querySelectorAll('.photo-gallery');
-  if (galleries.length > 0) {
-    const lightbox = new PhotoSwipeLightbox({
-      gallery: '.photo-gallery',
-      children: 'a',
-      pswpModule: () => import('photoswipe'),
-    });
-    lightbox.init();
-  }
-</script>

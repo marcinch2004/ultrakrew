@@ -17,7 +17,7 @@ const items = [
 <ul class="counters">
   {
     items.map((item) => (
-      <li>
+      <li class="counter-card">
         <p class="counter-value" data-count={item.value}>
           {format.format(item.value)}
         </p>

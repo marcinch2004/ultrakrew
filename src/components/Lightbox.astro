@@ -1,0 +1,23 @@
+<script>
+  import PhotoSwipeLightbox from 'photoswipe/lightbox';
+  import 'photoswipe/style.css';
+
+  const galleries = document.querySelectorAll('.photo-gallery, .content-figure');
+  if (galleries.length > 0) {
+    const lightbox = new PhotoSwipeLightbox({
+      gallery: '.photo-gallery, .content-figure',
+      children: 'a',
+      pswpModule: () => import('photoswipe'),
+    });
+    lightbox.addFilter('domItemData', (itemData, element) => {
+      const link = element instanceof HTMLElement ? element : null;
+      if (!itemData.width || !itemData.height) {
+        const image = link?.querySelector('img');
+        itemData.width = image?.naturalWidth || 1600;
+        itemData.height = image?.naturalHeight || 1067;
+      }
+      return itemData;
+    });
+    lightbox.init();
+  }
+</script>

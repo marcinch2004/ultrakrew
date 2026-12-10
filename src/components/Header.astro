@@ -58,8 +58,19 @@ const linkIsCurrent = (href: string) => current === href;
 <script>
   const button = document.querySelector<HTMLButtonElement>('[data-menu-button]');
   const menu = document.querySelector<HTMLElement>('[data-menu]');
+  const mobile = window.matchMedia('(max-width: 799px)');
+
+  const sync = () => {
+    const open = menu?.classList.contains('is-open') ?? false;
+    if (mobile.matches && !open) menu?.setAttribute('inert', '');
+    else menu?.removeAttribute('inert');
+  };
+
   button?.addEventListener('click', () => {
     const open = menu?.classList.toggle('is-open') ?? false;
     button.setAttribute('aria-expanded', String(open));
+    sync();
   });
+  mobile.addEventListener('change', sync);
+  sync();
 </script>

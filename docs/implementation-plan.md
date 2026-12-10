@@ -36,6 +36,8 @@ Build the manifest from `docs/media-audit.md`. Produce web derivatives for overs
 
 ## Phase 7 — Frontend
 
+Done. The imported pages use the campaign layout: homepage route and counters, photo and logo galleries in PhotoSwipe, blog teasers with a visible pager, article neighbours, team and support cards, and a contents toggle on the legal pages.
+
 Rebuild the audited pages:
 
 - Homepage with the campaign story, counters, route illustration, copy-account button, photo gallery, partners, and patronage.

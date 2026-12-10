@@ -17,15 +17,17 @@ const { posts } = Astro.props;
     <ul class="post-list">
       {posts.map((post) => {
         const image = mediaUrl(post.data.featuredImage);
+        const category = post.data.categories.find((item) => item !== 'uncategorized');
         return (
           <li class="post-teaser">
             {image && (
-              <a href={`/${post.id}/`}>
+              <a class="teaser-image" href={`/${post.id}/`}>
                 <img src={image} alt={post.data.featuredImageAlt} loading="lazy" />
               </a>
             )}
             <p class="post-meta">
               <time datetime={isoDate(post.data.date)}>{formatDate(post.data.date)}</time>
+              {category && <span class:list={['category-badge', category]}>{category}</span>}
             </p>
             <h2>
               <a href={`/${post.id}/`}>{post.data.title}</a>

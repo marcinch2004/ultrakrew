@@ -1,8 +1,10 @@
 ---
 import type { Page } from '../utils/content';
+import { presentHome } from '../utils/present-html.mjs';
 import BaseLayout from './BaseLayout.astro';
 import CopyAccount from '../components/CopyAccount.astro';
 import Counters from '../components/Counters.astro';
+import Lightbox from '../components/Lightbox.astro';
 import { site } from '../data/site';
 
 interface Props {
@@ -12,25 +14,50 @@ interface Props {
 const { page } = Astro.props;
 const description = page.data.seoDescription || page.data.excerpt || site.description;
 const title = page.data.seoTitle || page.data.title;
+const presented = presentHome(page.rendered?.html ?? '');
 ---
 
 <BaseLayout title={title} description={description}>
-  <article class="container home">
-    <p class="kicker">Każdy ma swój krwiobieg</p>
-    <h1>{page.data.title}</h1>
-    {page.data.edition && <p class="edition">{page.data.edition}</p>}
-    {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+  <article class="home">
+    <header class="title-container">
+      <div class="title-copy">
+        <p class="kicker">Każdy ma swój krwiobieg</p>
+        <h1>{page.data.title}</h1>
+        {page.data.edition && <p class="edition">{page.data.edition}</p>}
+      </div>
+      {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+    </header>
     {
-      page.data.counters && (
-        <Counters
-          bloodLitres={page.data.counters.bloodLitres}
-          people={page.data.counters.people}
-          kilometres={page.data.counters.kilometres}
-        />
+      presented ? (
+        <>
+          <div class="route" set:html={presented.route} />
+          <div class="campaign">
+            {page.data.counters && (
+              <Counters
+                bloodLitres={page.data.counters.bloodLitres}
+                people={page.data.counters.people}
+                kilometres={page.data.counters.kilometres}
+              />
+            )}
+            <div class="campaign-body" set:html={presented.story} />
+          </div>
+          {presented.partners && <div class="partners" set:html={presented.partners} />}
+        </>
+      ) : (
+        <>
+          {page.data.counters && (
+            <Counters
+              bloodLitres={page.data.counters.bloodLitres}
+              people={page.data.counters.people}
+              kilometres={page.data.counters.kilometres}
+            />
+          )}
+          <div class="prose">
+            <slot />
+          </div>
+        </>
       )
     }
-    <div class="prose">
-      <slot />
-    </div>
   </article>
+  <Lightbox />
 </BaseLayout>

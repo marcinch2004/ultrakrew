@@ -1,8 +1,11 @@
 ---
 import type { Page } from '../utils/content';
+import { presentSupport, presentTeam } from '../utils/present-html.mjs';
 import BaseLayout from './BaseLayout.astro';
+import CoastMap from '../components/CoastMap.astro';
 import CopyAccount from '../components/CopyAccount.astro';
 import Gallery from '../components/Gallery.astro';
+import Lightbox from '../components/Lightbox.astro';
 import { site } from '../data/site';
 
 interface Props {
@@ -12,15 +15,61 @@ interface Props {
 const { page } = Astro.props;
 const description = page.data.seoDescription || page.data.excerpt || site.description;
 const title = page.data.seoTitle || page.data.title;
+const layout = page.data.layout;
+const filledMap = layout === 'team' || layout === 'support';
+const teamHtml = layout === 'team' ? presentTeam(page.rendered?.html ?? '') : null;
+const support = layout === 'support' ? presentSupport(page.rendered?.html ?? '') : null;
 ---
 
 <BaseLayout title={title} description={description}>
-  <article class:list={['container', 'page', page.data.layout]}>
-    <h1>{page.data.title}</h1>
-    {page.data.layout === 'support' && page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
-    <Gallery items={page.data.gallery} />
-    <div class="prose">
-      <slot />
+  <article class:list={['page', layout]}>
+    <CoastMap filled={filledMap} />
+    <div class="page-sheet">
+      <h1>{page.data.title}</h1>
+      {
+        support ? (
+          <div class="support-stack">
+            <div class="support-intro" set:html={support.title} />
+            <div class="support-card">
+              <div set:html={support.account} />
+              {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+            </div>
+            <div class="support-card" set:html={support.contact} />
+          </div>
+        ) : teamHtml ? (
+          <div class="prose" set:html={teamHtml} />
+        ) : (
+          <>
+            {layout === 'support' && page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+            <Gallery items={page.data.gallery} />
+            <div class="prose">
+              <slot />
+            </div>
+          </>
+        )
+      }
     </div>
   </article>
+  <Lightbox />
+  {
+    layout === 'legal' && (
+      <script>
+        for (const toc of document.querySelectorAll<HTMLElement>('.table-of-content')) {
+          const trigger = toc.querySelector<HTMLElement>('.clicker a, .clicker');
+          if (!trigger) continue;
+          trigger.setAttribute('role', 'button');
+          trigger.setAttribute('aria-expanded', 'false');
+          if (!trigger.textContent?.trim()) trigger.setAttribute('aria-label', 'Spis treści');
+          const toggle = () => {
+            const open = toc.classList.toggle('is-open');
+            trigger.setAttribute('aria-expanded', String(open));
+          };
+          trigger.addEventListener('click', (event) => {
+            event.preventDefault();
+            toggle();
+          });
+        }
+      </script>
+    )
+  }
 </BaseLayout>

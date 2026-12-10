@@ -7,21 +7,43 @@ const { account } = Astro.props;
 ---
 
 <div class="account-box">
-  <p>Stowarzyszenie Ultrakrew KRS: 0000700359</p>
-  <p>
-    mBank: <span class="account-number">{account}</span>
+  <p class="account-org">Stowarzyszenie Ultrakrew</p>
+  <p class="account-krs">KRS: 0000700359</p>
+  <p class="account-number">
+    mBank: <span>{account}</span>
   </p>
   <button type="button" data-copy-account={account}>Kopiuj</button>
 </div>
 
 <script>
+  async function copyText(value: string) {
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(value);
+        return;
+      } catch {
+        // Fall through when the page has no clipboard permission.
+      }
+    }
+    const field = document.createElement('textarea');
+    field.value = value;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.left = '-9999px';
+    document.body.append(field);
+    field.select();
+    const copied = document.execCommand('copy');
+    field.remove();
+    if (!copied) throw new Error('copy failed');
+  }
+
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-copy-account]');
   for (const button of buttons) {
     button.addEventListener('click', async () => {
       const value = button.dataset.copyAccount ?? '';
       const original = button.textContent;
       try {
-        await navigator.clipboard.writeText(value);
+        await copyText(value);
         button.textContent = 'Skopiowane';
       } catch {
         button.textContent = 'Nie udało się skopiować';

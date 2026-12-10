@@ -31,6 +31,43 @@ test('blog and a preserved category archive render', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1, name: 'jacek' })).toBeVisible();
 });
 
+test('homepage shows the route, the gallery, and the partners', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByText('04.01')).toBeVisible();
+  await expect(page.getByText('10.01')).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Mapa ultrakrwi' })).toBeVisible();
+  await expect(page.getByText('litrów zebranej krwi')).toBeVisible();
+  await expect(page.locator('.photo-gallery img')).toHaveCount(13);
+  await expect(page.getByRole('heading', { name: 'Partnerzy:' })).toBeVisible();
+  await expect(page.locator('.logo-grid img')).toHaveCount(26);
+});
+
+test('a post shows its gallery and neighbouring posts', async ({ page }) => {
+  await page.goto('/adam-malysz-ambasadorem-ultrakrwi/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Adam Małysz Ambasadorem Ultrakrwi' })).toBeVisible();
+  await expect(page.locator('.photo-gallery img')).toHaveCount(1);
+  await expect(page.getByRole('link', { name: /Nowszy:/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Starszy:/ })).toBeVisible();
+});
+
+test('the regulations page lists its contents', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto('/regulamin/');
+  const contents = page.getByRole('button', { name: 'Spis treści' });
+  await expect(contents).toBeVisible();
+  await contents.click();
+  await expect(page.getByRole('link', { name: 'Cele i założenia biegu' })).toBeVisible();
+});
+
+test('the support page can copy the bank account', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/wsparcie/');
+  await expect(page.getByRole('heading', { name: 'Daj siłę' })).toBeVisible();
+  await page.getByRole('button', { name: 'Kopiuj' }).click();
+  await expect(page.getByRole('button', { name: 'Skopiowane' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'mail@ultrakrew.pl' }).first()).toBeVisible();
+});
+
 test('unknown addresses use the site layout', async ({ page }) => {
   const response = await page.goto('/nie-ma-takiej-strony/');
   expect(response?.status()).toBe(404);
