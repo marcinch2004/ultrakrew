@@ -1,6 +1,6 @@
 # Implementation plan
 
-Phase 1 is complete and approved. The Astro foundation from Phase 2 is in the repository. Content has not been migrated.
+Phase 1 is complete and approved. The Astro foundation from Phase 2 is in the repository. The 9 December export has been imported.
 
 The build instruction received with this project ends mid-sentence in the frontend phase. This plan covers the phases that were fully stated. If the owner sends the rest, add it here before Phase 2.
 
@@ -28,7 +28,7 @@ Prepare the bucket, `media.ultrakrew.pl`, CORS, a restricted token, and the Work
 
 ## Phase 5 — Content migration
 
-Write a repeatable importer over the 9 December WXR. Preserve Polish text, dates, slugs, categories, and tags. Convert simple HTML to Markdown and keep HTML for the statute, regulations, and GoKrew legal page where Markdown would lose structure. Resolve featured images, galleries, localhost URLs, and internal links. Exclude the private post, both drafts, and the pending thumbnail. Support dry-run. Refuse to overwrite an entry that has been edited by hand unless an explicit flag is set. The report must account for all 34 published posts and 9 published pages.
+Done. `npm run migrate` reads the 9 December WXR. It preserves Polish text, dates, slugs, categories, and tags, converts simple HTML to Markdown, and keeps HTML for the statute, regulations, and GoKrew legal page. Featured images, galleries, localhost URLs, and internal links are resolved. The private post, both drafts, and the pending thumbnail stay out. `--dry-run` prints the report without writing. A file edited by hand is left in place unless `--force` is set. The report accounts for all 34 published posts and 9 published pages. The blog page is the existing archive route, not a content file.
 
 ## Phase 6 — Media migration
 
