@@ -1,6 +1,6 @@
 # CMS sign-in without a token
 
-Recorded 11 December 2026. The editor should open the deployed `/admin/` and sign in with GitHub. They should not paste a personal access token. Local **Work with Local Repository** stays as it is.
+Recorded 11 December 2026. The editor should open the deployed `/admin/` and sign in with GitHub. They should not paste a personal access token. Local **Work with Local Repository** stays as it is on a window at least 400×300. Below that, Chrome will not open the folder picker, and `public/admin/index.html` keeps the click from failing silently. The token button remains the phone path until this plan’s GitHub sign-in exists.
 
 ## Current sign-in
 

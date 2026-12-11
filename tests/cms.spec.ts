@@ -60,3 +60,22 @@ test('admin serves Sveltia with Polish fields matching the collections', async (
     timeout: 30000,
   });
 });
+
+test.describe('narrow CMS window', () => {
+  test.use({
+    viewport: { width: 390, height: 664 },
+    isMobile: true,
+    hasTouch: true,
+    locale: 'pl-PL',
+  });
+
+  test('the folder button explains the Chrome limit instead of opening a picker', async ({ page }) => {
+    await page.goto('/admin/');
+    const local = page.getByRole('button', { name: /local repository|lokaln\p{L}*\s+repozytor/iu });
+    await expect(local).toBeVisible({ timeout: 30000 });
+    await local.click();
+    await expect(page.locator('#narrow-folder-note')).toHaveText(/węższe niż 400 px/);
+    await expect(page.getByRole('button', { name: /access token|tokenu dostępu/i })).toBeVisible();
+    await expect(page.getByText(/could not be selected|unexpected error/i)).toHaveCount(0);
+  });
+});

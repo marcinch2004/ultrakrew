@@ -39,23 +39,33 @@ const { account } = Astro.props;
     if (!copied) throw new Error('copy failed');
   }
 
+  const RESET_MS = 4000;
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-copy-account]');
   for (const button of buttons) {
     const status = button.parentElement?.querySelector<HTMLElement>('[data-copy-status]');
-    const announce = (message: string) => {
+    let resetTimer = 0;
+    const announce = (message: string, temporary = false) => {
       if (!status) return;
+      window.clearTimeout(resetTimer);
+      button.removeAttribute('data-copied');
       status.textContent = '';
       window.requestAnimationFrame(() => {
         status.textContent = message;
+        if (!temporary) return;
+        button.setAttribute('data-copied', 'true');
+        resetTimer = window.setTimeout(() => {
+          status.textContent = '';
+          button.removeAttribute('data-copied');
+        }, RESET_MS);
       });
     };
     button.addEventListener('click', async () => {
       const value = button.dataset.copyAccount ?? '';
       try {
         await copyText(value);
-        announce('Numer skopiowany. Wklej go w przelewie.');
+        announce('Numer skopiowany. Wklej go w przelewie.', true);
       } catch {
-        announce('Nie udało się skopiować');
+        announce('Nie udało się skopiować. Zaznacz numer powyżej.');
       }
     });
   }

@@ -6,7 +6,7 @@ excerpt: Strona stowarzyszenia Ultrakrew. Promujemy oddawanie krwi i aktywność
 author: marcin
 layout: home
 edition: "550 kilometrów dla ratowania życia"
-openingBlood: "Każda osoba w Polsce ma możliwość oddać krew – realizujemy ogólnopolską akcję na hasło ULTRAKREW."
+openingBlood: "Krew na hasło ULTRAKREW można oddać od 1 grudnia 2026 do 31 stycznia 2027."
 route:
   start: "2027-01-04"
   finish: "2027-01-10"
@@ -79,6 +79,8 @@ sourceHash: a3f2f2ab884fc7ec6dca4c5bf85d488dcf9db5acdcc92e6f5ca3b465baded61a
 
 Akcja „Każdy ma swój krwiobieg” to charytatywne pokonanie całego polskiego wybrzeża biegiem lub marszem zimą, a także wydarzenia organizowane latem, wśród których wymienić można "Powitanie Lata" na Mierzei Wiślanej i bieg "[Razem w górę](https://razemwgore.ultrakrew.pl/)". Celem Ultrakrwi jest promocja honorowego oddawania krwi i zdrowego stylu życia.
 
+Start biegu: 4 stycznia 2027, godzina 8:00, plaża w Świnoujściu na granicy. Do biegu można dołączyć w dowolnym miejscu i na dowolnym odcinku. Pytania: [mail@ultrakrew.pl](mailto:mail@ultrakrew.pl). Zasady są w [regulaminie](/regulamin/).
+
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji.jpeg)
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-2.jpeg)
@@ -106,6 +108,8 @@ Akcja „Każdy ma swój krwiobieg” to charytatywne pokonanie całego polskieg
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/wspolne/poznaj-nas-i-dolacz-do-akcji-2.jpg)
 
 ### Jedenasta edycja zimowa 2027
+
+Bieg trwa od 4 do 10 stycznia 2027. Meta jest 10 stycznia. Zbiórka krwi na hasło ULTRAKREW trwa od 1 grudnia 2026 do 31 stycznia 2027.
 
 ![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/jedenasta-edycja-zimowa-2027.jpeg)
 

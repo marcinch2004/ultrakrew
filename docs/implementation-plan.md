@@ -24,7 +24,7 @@ Done. `/admin/` loads Sveltia with Polish field labels that match the posts and 
 
 Prepare the bucket, `media.ultrakrew.pl`, CORS, a restricted token, and the Worker auth flow from the current Sveltia R2 documentation. Secrets stay out of the repository.
 
-**Gate.** Passed on 10 December 2026 for desktop: an editor signed in with a token on `ultrakrew.marcinch2004-cfc.workers.dev/admin/`, published a post, and saw its R2 photographs on that host. Phone publishing was not checked. `media.ultrakrew.pl` stays on the old site (D017); tests keep the `r2.dev` host. Sign-in without a personal access token is `docs/cms-auth-plan.md`. Do not upload the full archive as a dump; Phase 6 uploads the referenced files.
+**Gate.** Passed on 10 December 2026 for desktop: an editor signed in with a token on `ultrakrew.marcinch2004-cfc.workers.dev/admin/`, published a post, and saw its R2 photographs on that host. On 11 December 2026 the same admin’s token form was checked at 390px: it fits, and no post was saved. `media.ultrakrew.pl` stays on the old site (D017); tests keep the `r2.dev` host. Sign-in without a personal access token is `docs/cms-auth-plan.md`. Do not upload the full archive as a dump; Phase 6 uploads the referenced files.
 
 ## Phase 5 — Content migration
 
@@ -32,7 +32,7 @@ Done. `npm run migrate` reads the 9 December WXR. It preserves Polish text, date
 
 ## Phase 6 — Media migration
 
-Done. `npm run migrate:media` plans the upload. `npm run migrate:media -- --upload` sends the files and rewrites content URLs. The report is `docs/media-migration-report.md`. Names follow D013. One referenced file is still missing: `uploads/2016/12/rozpiska-800x161.png`. Unused originals stay in the local archive.
+Done. `npm run migrate:media` plans the upload. `npm run migrate:media -- --upload` sends the files and rewrites content URLs. The report is `docs/media-migration-report.md`. Names follow D013. The sized file `rozpiska-800x161.png` was dropped on 11 December 2026. Unused originals stay in the local archive.
 
 ## Phase 7 — Frontend
 

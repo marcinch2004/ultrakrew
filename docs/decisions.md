@@ -42,7 +42,7 @@ Each page gets its own title and description. The document language becomes `pl`
 
 ### D008 — Support and analytics stay owner-controlled
 
-The bank account and the copy button stay. A Buy Me a Coffee button needs a URL from the owner; the current site does not have one. GA4 `G-983C021M3S` stays unloaded until the owner confirms that it should remain and how consent should work. The theme currently loads it with no banner.
+The bank account and the copy button stay. Buy Me a Coffee is not part of the site. On 11 December 2026 the owner confirmed that the account number remains the only payment control. GA4 loads only after the choice in D018. The WordPress theme loads the same measurement ID with no banner.
 
 ### D009 — External products stay external
 
@@ -54,7 +54,7 @@ GoKrew remains an external app. `/aplikacja/` remains its terms and privacy page
 
 ### D013 — Editorial images use a descriptive object key
 
-A migrated photograph is stored under `uploads/{entry}/{name}`. The name comes from the alt text, then a readable file name, then a short caption, then the section or the entry. A Facebook id or camera name is not kept. A file used by more than one entry lives under `uploads/wspolne/`. Photographs wider than 1600px are stored as a smaller derivative of the same format. The missing `rozpiska-800x161.png` stays unreplaced.
+A migrated photograph is stored under `uploads/{entry}/{name}`. The name comes from the alt text, then a readable file name, then a short caption, then the section or the entry. A Facebook id or camera name is not kept. A file used by more than one entry lives under `uploads/wspolne/`. Photographs wider than 1600px are stored as a smaller derivative of the same format. On 11 December 2026 the missing sized file `rozpiska-800x161.png` was dropped. The post keeps its featured image, `uploads/spotkaj-nas-na-trasie/ultra-rozpiska.jpg`.
 
 ### D014 — Homepage dates and logos are fields
 
@@ -82,6 +82,10 @@ The opening blood sentence is the homepage field `openingBlood`. Clearing that f
 
 Recorded from the owner on 11 December 2026. The domain exists and still serves the old Ultrakrew site. Do not point it at R2 for tests. Published photographs stay on `https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev`. A later cutover waits until this domain no longer serves that site.
 
+### D018 — GA4 loads only after Akceptuję
+
+Accepted by the owner on 11 December 2026. The choice is stored on the device in `localStorage` under `ultrakrew-pomiar` (`akceptuje` or `odrzuca`). After Akceptuję the page injects gtag for `G-983C021M3S` and counts visits and opened pages. Ad storage, ad user data, ad personalisation, and Google signals stay off. Odrzucam leaves the script out and deletes `_ga` and `_ga_*`. The bottom panel shows two equal buttons, Akceptuję and Odrzucam, and the sentence „Liczymy odwiedziny i otwarte strony. Odbiorcą jest Google. Zgodę możesz wycofać w stopce.” After the choice, that sentence sits in the footer beside „Pomiar odwiedzin”, which opens the panel again.
+
 ## Still open
 
-No Buy Me a Coffee URL was provided, so that button is not part of the site. wplacam.ngo was declined. GA4 stays unloaded. No text beyond the truncated build instruction was provided, so the written plan is the scope.
+`ultrakrew.pl` stays on WordPress for now. `media.ultrakrew.pl` stays on the old site (D017). Buy Me a Coffee stays out, and wplacam.ngo stays declined. The account number and “Kopiuj” stay (D016). No text beyond the truncated build instruction was provided, so the written plan is the scope. The website has no privacy page of its own. `/aplikacja/` is the GoKrew document. D018 covers the measurement sentence and the choice.

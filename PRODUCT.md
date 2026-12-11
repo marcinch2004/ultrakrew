@@ -48,9 +48,7 @@ Regulamin and statut are documents editors change in Sveltia. They are Markdown 
 
 `/regulamin/` is titled „Regulamin”. Point III follows the homepage run, 4–10 January 2027. The blood-collection window in point I is 1 December 2026–31 January 2027, from the edition poster. `/o-nas/` still describes seven winter editions and the totals as of 1 December 2022, in the same sentence as the litres. The national editions have no financial collection and participation is free; the mBank line in the footer is the association’s account. The homepage describes the eleventh winter edition and different counters. Do not invent a new sum to reconcile them.
 
-GA4 measurement ID `G-983C021M3S` stays unloaded until the owner decides whether it remains and how consent works.
-
-One referenced file is missing and stays missing: `uploads/2016/12/rozpiska-800x161.png`.
+GA4 measurement ID `G-983C021M3S` loads only after „Akceptuję”. The choice is stored in `localStorage`. „Odrzucam” leaves the script unloaded. D018.
 
 ## Brand Commitments
 

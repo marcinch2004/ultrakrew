@@ -81,6 +81,6 @@ Published pages accounted: 9 of 9.
 - Body images removed because the layout already shows that featured image: 18.
 - Envira photo gallery 961 expanded to 13 images.
 - Older Envira galleries left out: none in the converted bodies.
-- Missing files: 1.
-  - `uploads/2016/12/rozpiska-800x161.png`
+- Missing files at import: 1.
+  - `uploads/2016/12/rozpiska-800x161.png` was removed from the post on 11 December 2026.
 

@@ -73,7 +73,7 @@ NextGEN `gallery/kiedy-start/` holds ten photographs that also exist under `uplo
 
 ## Broken and local-only references
 
-- Missing sized image: `2016/12/rozpiska-800x161.png`.
+- Missing sized image at audit time: `2016/12/rozpiska-800x161.png`. Dropped on 11 December 2026.
 - `https://localhost/ultrakrew-ok/wp-content/uploads/...` inside two published posts, the reusable team block, and the unused navigation block. Rewrite a reference when the same path exists under `uploads/`. List any path that does not exist in the migration report.
 
 ## Delivery

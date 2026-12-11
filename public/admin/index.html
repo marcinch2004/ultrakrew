@@ -9,6 +9,68 @@
   <body>
     <script>
       window.CMS_MANUAL_INIT = true;
+
+      // Chrome refuses showDirectoryPicker when the top-level window is under
+      // 400×300 and reports the dismissal as a failed sign-in. On a phone-width
+      // window the token button is the path that can open the editor.
+      (function () {
+        var minWidth = 400;
+        var minHeight = 300;
+        var noteId = 'narrow-folder-note';
+        var localButton = /local repository|lokaln\p{L}*\s+repozytor/iu;
+        var noteText =
+          'Chrome nie otwiera wyboru folderu, gdy okno jest węższe niż 400 px albo niższe niż 300 px. Poszerz okno albo zaloguj się tokenem.';
+
+        function pickerWindowTooSmall() {
+          var width = window.outerWidth > 0 ? window.outerWidth : window.innerWidth;
+          var height = window.outerHeight > 0 ? window.outerHeight : window.innerHeight;
+          return width < minWidth || height < minHeight;
+        }
+
+        function findLocalButton() {
+          return Array.prototype.find.call(document.querySelectorAll('button'), function (button) {
+            return localButton.test(button.textContent || '');
+          });
+        }
+
+        function syncNote() {
+          var button = findLocalButton();
+          var note = document.getElementById(noteId);
+          if (!button || !pickerWindowTooSmall()) {
+            if (note) note.remove();
+            return;
+          }
+          if (!note) {
+            note = document.createElement('p');
+            note.id = noteId;
+            note.setAttribute('role', 'status');
+            note.style.cssText =
+              'max-width:20rem;margin:0.75rem auto 0;color:#7f1d1d;font:1rem/1.4 system-ui,sans-serif;text-align:center;';
+            note.textContent = noteText;
+          }
+          if (note.previousElementSibling !== button) button.insertAdjacentElement('afterend', note);
+          button.setAttribute('aria-describedby', noteId);
+        }
+
+        document.addEventListener(
+          'click',
+          function (event) {
+            var target = event.target;
+            var button = target && target.closest ? target.closest('button') : null;
+            if (!button || !localButton.test(button.textContent || '') || !pickerWindowTooSmall()) return;
+            event.preventDefault();
+            event.stopImmediatePropagation();
+            syncNote();
+          },
+          true,
+        );
+
+        window.addEventListener('resize', syncNote);
+        new MutationObserver(syncNote).observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+      })();
     </script>
     <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
     <script>

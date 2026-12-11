@@ -111,6 +111,6 @@ Web derivatives are photographs wider than 1600px. Smaller files and SVG files s
 
 ## Missing
 
-- `uploads/2016/12/rozpiska-800x161.png` in `src/content/posts/spotkaj-nas-na-trasie.md`
+Dropped on 11 December 2026. `uploads/2016/12/rozpiska-800x161.png` was removed from `src/content/posts/spotkaj-nas-na-trasie.md`. The post keeps `uploads/spotkaj-nas-na-trasie/ultra-rozpiska.jpg`.
 
 Uploaded or already present: 99.

@@ -87,7 +87,7 @@ Full lists are in `docs/content-inventory.md` and `docs/url-inventory.csv`.
 
 Uploads are 1 343 files and 143.7 MiB. About 1 042 of those are generated size variants, 81.2 MiB. Full-size files are about 288 files and 61.1 MiB. The largest original is 2.68 MiB. NextGEN files add 4.4 MiB. The whole `wp-content` tree, including plugins and cache, is 212.4 MiB. That is inside the stated 300 MiB limit.
 
-Extensions among attachments: 116 jpg, 41 png, 24 jpeg, 8 svg, 8 webp. No PDF or office documents. Every attachment URL exists as a local file. One sized URL referenced by content, `/wp-content/uploads/2016/12/rozpiska-800x161.png`, is missing locally and returns 404 on production.
+Extensions among attachments: 116 jpg, 41 png, 24 jpeg, 8 svg, 8 webp. No PDF or office documents. Every attachment URL exists as a local file. One sized URL referenced by content, `/wp-content/uploads/2016/12/rozpiska-800x161.png`, was missing locally and returned 404 on production. The reference was removed from the post on 11 December 2026.
 
 Fourteen groups of full-size files are byte-identical, fifteen extra copies, mostly team portraits and logos re-uploaded in a later year.
 
