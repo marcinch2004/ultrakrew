@@ -538,6 +538,22 @@ main { padding-bottom: 2rem; }
 .content-figure a { display: block; }
 .content-figure img { display: block; border-radius: 0.35rem; }
 
+.edition-poster { margin: 1.4rem 0 0.2rem; }
+
+.edition-poster-copy h3 { margin-top: 0; }
+.edition-poster-copy p:last-child { margin-bottom: 0; }
+
+.edition-poster .content-figure {
+  width: min(100%, var(--measure));
+  margin: 0.85rem 0 0;
+}
+
+.edition-poster .content-figure a,
+.edition-poster .content-figure img {
+  width: 100%;
+  height: auto;
+}
+
 .prose :where(p, ul, ol) { max-width: var(--measure); }
 .prose :where(p, li) {
   hyphens: auto;

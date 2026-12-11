@@ -16,7 +16,7 @@ export function presentHome(html) {
 
   return {
     route: illustration(map),
-    story: `${banner ? bannerFigure(banner) : ''}${renderStory(rest)}`,
+    story: `${banner ? bannerFigure(banner) : ''}${pinEditionPoster(renderStory(rest))}`,
   };
 }
 
@@ -165,6 +165,17 @@ function parseBlocks(html) {
 function blockFrom(html) {
   const match = html.match(/^<(h[2-5]|p|ul|ol|blockquote|figure|div)\b/i);
   return { type: match ? match[1].toLowerCase() : 'raw', html };
+}
+
+/** The edition heading, its short note, and the poster share one left edge. */
+function pinEditionPoster(html) {
+  return html.replace(
+    /(<h3\b[^>]*>[\s\S]*?<\/h3>)(\s*(?:<p\b[^>]*>[\s\S]*?<\/p>\s*)*)(<figure class="content-figure">[\s\S]*?<\/figure>)/,
+    (_, heading, copy, figure) => {
+      const sized = figure.replace(/sizes="[^"]*"/, `sizes="${escapeAttr(imageSizes.poster)}"`);
+      return `<div class="edition-poster"><div class="edition-poster-copy">${heading}${copy}</div>${sized}</div>`;
+    },
+  );
 }
 
 function renderStory(parts) {

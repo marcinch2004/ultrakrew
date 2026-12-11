@@ -55,7 +55,8 @@ test('homepage splits the route map from the story gallery', () => {
   assert.match(presented.story, /href="\/media\/a\.jpg"/);
   assert.match(presented.story, /alt="Poznaj nas, zdjęcie 1"/);
   assert.match(presented.story, /<h2>Dlaczego to robimy\?<\/h2>/);
-  assert.match(presented.story, /Jedenasta edycja/);
+  assert.match(presented.story, /class="edition-poster"/);
+  assert.match(presented.story, /edition-poster-copy[\s\S]*<h3>Jedenasta edycja<\/h3>[\s\S]*edition\.jpg/);
 });
 
 test('team profiles become named cards', () => {
