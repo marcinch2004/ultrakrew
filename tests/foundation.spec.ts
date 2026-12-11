@@ -115,75 +115,38 @@ test('the support page can copy the bank account', async ({ page, context }) => 
   await expect(page.getByRole('link', { name: 'mail@ultrakrew.pl' }).first()).toBeVisible();
 });
 
-test('measurement waits for an equal choice and stays quiet after rejection', async ({ page }) => {
+test('the site does not load Google Analytics', async ({ page }) => {
   const google: string[] = [];
   page.on('request', (request) => {
     if (/google|doubleclick|gstatic/i.test(request.url())) google.push(request.url());
   });
-  await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1, name: 'Ultrakrew' })).toBeVisible();
-  const panel = page.locator('#pomiar');
-  await expect(panel).toBeVisible();
-  await expect(panel).toContainText(
-    'Liczymy odwiedziny i otwarte strony. Odbiorcą jest Google. Zgodę możesz wycofać w stopce.',
-  );
-  const accept = panel.getByRole('button', { name: 'Akceptuję' });
-  const reject = panel.getByRole('button', { name: 'Odrzucam' });
-  await expect(accept).toBeVisible();
-  await expect(reject).toBeVisible();
-  const acceptBox = await accept.boundingBox();
-  const rejectBox = await reject.boundingBox();
-  expect(acceptBox && rejectBox).toBeTruthy();
-  expect(Math.abs((acceptBox?.width ?? 0) - (rejectBox?.width ?? 0))).toBeLessThan(2);
-  expect(Math.abs((acceptBox?.height ?? 0) - (rejectBox?.height ?? 0))).toBeLessThan(2);
-  await page.getByRole('heading', { level: 1, name: 'Ultrakrew' }).click({ trial: true });
-  expect(google).toEqual([]);
+  await expect(page.locator('#pomiar')).toHaveCount(0);
   await expect(page.locator('script[src*="googletagmanager"]')).toHaveCount(0);
-
-  await reject.click();
-  await expect(panel).toBeHidden();
-  await expect(page.locator('html')).toHaveAttribute('data-pomiar', 'odrzuca');
-  await expect(page.locator('.footer-measurement-note')).toBeVisible();
-  expect(await page.evaluate(() => localStorage.getItem('ultrakrew-pomiar'))).toBe('odrzuca');
+  await expect(page.getByRole('link', { name: 'Polityka prywatności' }).first()).toHaveAttribute(
+    'href',
+    '/polityka-prywatnosci/',
+  );
   expect(google).toEqual([]);
-
-  await page.getByRole('button', { name: 'Pomiar odwiedzin' }).click();
-  await expect(panel).toBeVisible();
-  await expect(accept).toBeVisible();
-  await page.keyboard.press('Escape');
-  await expect(panel).toBeHidden();
+  await page.goto('/blog/');
   expect(google).toEqual([]);
 });
 
-test('acceptance loads page measurement and withdrawal removes it', async ({ page }) => {
-  const google: string[] = [];
-  page.on('request', (request) => {
-    if (/google|doubleclick|gstatic/i.test(request.url())) google.push(request.url());
-  });
-  await page.goto('/');
-  expect(google).toEqual([]);
-  await page.getByRole('button', { name: 'Akceptuję' }).click();
-  await expect.poll(() => google.some((url) => url.includes('gtag/js?id=G-983C021M3S'))).toBe(true);
-  expect(google.every((url) => /googletagmanager\.com\/gtag\/js|google-analytics\.com|analytics\.google\.com/.test(url))).toBe(true);
-  await expect(page.locator('html')).toHaveAttribute('data-pomiar', 'akceptuje');
-  await expect(page.locator('.footer-measurement-note')).toContainText('Odbiorcą jest Google');
-
-  await page.context().addCookies([
-    { name: '_ga', value: 'GA1.1.test', url: 'http://127.0.0.1:4322/' },
-    { name: '_ga_G983C021M3S', value: 'GS1.1.test', url: 'http://127.0.0.1:4322/' },
-  ]);
-  await page.getByRole('button', { name: 'Pomiar odwiedzin' }).click();
-  await page.getByRole('button', { name: 'Odrzucam' }).click();
-  await page.waitForLoadState('load');
-  await expect(page.locator('html')).toHaveAttribute('data-pomiar', 'odrzuca');
-  await expect(page.locator('script[src*="googletagmanager"]')).toHaveCount(0);
-  const cookies = await page.context().cookies();
-  expect(cookies.filter((cookie) => cookie.name === '_ga' || cookie.name.startsWith('_ga_'))).toEqual([]);
-
-  const settled = google.length;
-  await page.goto('/blog/');
-  expect(google.slice(settled)).toEqual([]);
+test('the privacy page states that Cloudflare counts visits', async ({ page }) => {
+  await page.goto('/polityka-prywatnosci/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Polityka prywatności' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Statystyki odwiedzin' })).toBeVisible();
+  await expect(page.getByText('Stowarzyszenie Ultrakrew, ul. Gen. Kazimierza Sosnkowskiego 1C/8')).toBeVisible();
+  await expect(
+    page.getByText('Nie korzystamy z Google Analytics ani dodatkowych skryptów śledzących odwiedzających.'),
+  ).toBeVisible();
+  await expect(page.getByText('G-983C021M3S')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'uodo.gov.pl' })).toHaveAttribute('href', 'https://uodo.gov.pl/');
+  await expect(page.getByRole('link', { name: 'politykę prywatności i regulamin' })).toHaveAttribute(
+    'href',
+    '/aplikacja/',
+  );
 });
 
 test('unknown addresses use the site layout', async ({ page }) => {

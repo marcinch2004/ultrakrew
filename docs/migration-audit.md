@@ -37,7 +37,7 @@ A single post shows the date, the title as an `h3`, the body, and previous/next 
 | Animated counters | homepage `data-val` 26694, 170000, 5500, `counter.js` | Editable fields and a small script |
 | Copy bank account | homepage and support page, `copy-account.js` | Keep the button |
 | Table of contents | pages 287, 413, 1055 | A contents list generated from headings |
-| GA4 | theme header | Decision D008 |
+| GA4 | theme header | Do not carry it. Visit counts stay in Cloudflare (D020) |
 | RSS feed | `/feed/` returns 200 | Optional. Not required for the editorial workflow |
 | Comments | zero comments; one default sample row in the CSV | Omit |
 | Forms | none | None to rebuild |

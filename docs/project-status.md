@@ -8,7 +8,8 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Completed
 
-- Measurement consent, 11 December 2026. D018. Two equal buttons, Akceptuję and Odrzucam. `G-983C021M3S` loads only after Akceptuję. The footer keeps the sentence and „Pomiar odwiedzin”.
+- Visit counts stay in Cloudflare, 11 December 2026. D020. D018 is withdrawn. The site does not load Google Analytics and does not ask for a measurement choice.
+- Website privacy notice, 11 December 2026. D019. `/polityka-prywatnosci/` covers the visit counted in Cloudflare, mail, phone, a transfer, and published photographs. The footer and the Dokumenty menu link to it.
 - Accessibility pass, 10 December 2026. The skip link focuses the content below the sticky header. Legal pages keep one `id="tresc"`. The copy control announces its result and keeps the label "Kopiuj". The group photograph has a name. Homepage type sizes and the two extra radii are recorded in `DESIGN.md`.
 - Phase 1 audit, accepted by the owner on 9 December 2026. Decisions D004–D011 are approved.
 - Astro 7.4 static project with TypeScript, SCSS, and the package lockfile.
@@ -42,7 +43,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 - The opening blood sentence is the homepage field `openingBlood` (D016). Clear it to restore the slogan and the dates alone. The regulations title is „Regulamin”. Point III uses the homepage run, 4–10 January 2027. The blood-collection window in point I is 1 December 2026–31 January 2027, from the edition poster. O nas keeps the 1 December 2022 litres in that sentence, and the national editions are separate from the association’s mBank account. On a wide window up to 900px tall, the counter row and its labels fit in the first screen. “Kopiuj” stays. wplacam.ngo was declined. The support page keeps the piggy bank and “Daj siłę”.
 - The CMS test posts `test-sveltie` and `test2-sveltia-online` are removed.
 - Buy Me a Coffee stays out. The account number and “Kopiuj” are the payment control.
-- GA4 `G-983C021M3S` loads only after „Akceptuję” (D018). „Odrzucam” sends nothing to Google.
+- The new site does not load GA4. Visit counts stay in Cloudflare (D020). The WordPress theme at `ultrakrew.pl` still loads `G-983C021M3S`.
 - The blog lists the imported posts, ten per page.
 - `/homepage/` is a meta refresh in local preview. Cloudflare turns that page into a `/homepage/` redirect, so `public/_redirects` only lists `/homepage` without the slash. A second `/homepage/` line fails the deploy. `/admin/` is not in `_redirects`: a 200 rewrite to `index.html` makes Cloudflare redirect `/admin/` to itself.
 - Node 22.13 cannot run this Astro version. Use 22.24.0 from `.nvmrc`.
@@ -60,7 +61,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 - `npm run migrate` accounted for 34 posts and 9 pages.
 - Browser pass of `/`, `/blog/`, `/blog/page/2/`, the Adam Małysz post, and `/regulamin/`, including a contents link. The route map SVG was served from `/media/uploads/`.
 - `npm run build` includes `/admin/` and `/admin/config.yml`.
-- Playwright: 13 passed on 11 December 2026. The measurement choice sends no Google request before Akceptuję, the two buttons are the same size, and Odrzucam removes the script and the `_ga` cookies. The earlier visual checks still pass, including `/admin/`.
+- Playwright on 11 December 2026: the homepage and `/blog/` send no request to Google and load no gtag script. `/polityka-prywatnosci/` states that visit counts come from Cloudflare. The earlier visual checks, including `/admin/`, passed before this removal.
 - Browser pass of `/admin/` at desktop and phone widths: title CMS — Ultrakrew, no config-validation error, “Work with Local Repository” and “Sign In Using Access Token”, no collection-configuration UI. Chrome language followed the browser (English here; Polish under Playwright `pl-PL`). Field labels in the served config are Polish.
 - Owner check on 10 December 2026: a post published from the deployed Sveltia is visible on `ultrakrew.marcinch2004-cfc.workers.dev` with its photographs.
 

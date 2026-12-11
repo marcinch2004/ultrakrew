@@ -2,9 +2,6 @@ export const site = {
   name: 'Ultrakrew',
   url: 'https://ultrakrew.pl',
   description: 'Strona stowarzyszenia Ultrakrew. Promujemy oddawanie krwi i aktywność fizyczną.',
-  measurementId: 'G-983C021M3S',
-  measurementNote:
-    'Liczymy odwiedziny i otwarte strony. Odbiorcą jest Google. Zgodę możesz wycofać w stopce.',
   bankAccount: '61 1140 2004 0000 3102 7724 0348',
   email: 'mail@ultrakrew.pl',
   phone: '534 106 539',
@@ -30,6 +27,7 @@ export const menu: MenuItem[] = [
     label: 'Dokumenty',
     children: [
       { href: '/regulamin/', label: 'Regulamin' },
+      { href: '/polityka-prywatnosci/', label: 'Polityka prywatności' },
       { href: '/statut/', label: 'Statut' },
       { href: '/aplikacja/', label: 'Aplikacja' },
     ],

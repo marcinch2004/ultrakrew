@@ -42,7 +42,7 @@ Each page gets its own title and description. The document language becomes `pl`
 
 ### D008 — Support and analytics stay owner-controlled
 
-The bank account and the copy button stay. Buy Me a Coffee is not part of the site. On 11 December 2026 the owner confirmed that the account number remains the only payment control. GA4 loads only after the choice in D018. The WordPress theme loads the same measurement ID with no banner.
+The bank account and the copy button stay. Buy Me a Coffee is not part of the site. On 11 December 2026 the owner confirmed that the account number remains the only payment control. Visit counts stay in Cloudflare (D020). The WordPress theme still loads GA4 `G-983C021M3S` with no banner. The new site does not.
 
 ### D009 — External products stay external
 
@@ -84,8 +84,16 @@ Recorded from the owner on 11 December 2026. The domain exists and still serves 
 
 ### D018 — GA4 loads only after Akceptuję
 
-Accepted by the owner on 11 December 2026. The choice is stored on the device in `localStorage` under `ultrakrew-pomiar` (`akceptuje` or `odrzuca`). After Akceptuję the page injects gtag for `G-983C021M3S` and counts visits and opened pages. Ad storage, ad user data, ad personalisation, and Google signals stay off. Odrzucam leaves the script out and deletes `_ga` and `_ga_*`. The bottom panel shows two equal buttons, Akceptuję and Odrzucam, and the sentence „Liczymy odwiedziny i otwarte strony. Odbiorcą jest Google. Zgodę możesz wycofać w stopce.” After the choice, that sentence sits in the footer beside „Pomiar odwiedzin”, which opens the panel again.
+Withdrawn the same day, 11 December 2026. D020 replaces it. The site does not load GA4.
+
+### D019 — The website has its own privacy page
+
+Recorded from the owner on 11 December 2026. `/polityka-prywatnosci/` is the notice for this website. It covers the visit counted in Cloudflare, mail, the phone, a bank transfer, and published photographs. `/aplikacja/` stays the GoKrew document. The footer and the Dokumenty menu link to the website notice.
+
+### D020 — Visit counts stay in Cloudflare
+
+Recorded from the owner on 11 December 2026. The site does not load Google Analytics and does not ask for a measurement choice. Visit counts are read in Cloudflare, which already delivers the pages and the photographs. This repository adds no measurement script and no measurement cookie.
 
 ## Still open
 
-`ultrakrew.pl` stays on WordPress for now. `media.ultrakrew.pl` stays on the old site (D017). Buy Me a Coffee stays out, and wplacam.ngo stays declined. The account number and “Kopiuj” stay (D016). No text beyond the truncated build instruction was provided, so the written plan is the scope. The website has no privacy page of its own. `/aplikacja/` is the GoKrew document. D018 covers the measurement sentence and the choice.
+`ultrakrew.pl` stays on WordPress for now. `media.ultrakrew.pl` stays on the old site (D017). Buy Me a Coffee stays out, and wplacam.ngo stays declined. The account number and “Kopiuj” stay (D016). No text beyond the truncated build instruction was provided, so the written plan is the scope. `/polityka-prywatnosci/` is the website notice (D019). `/aplikacja/` is the GoKrew document. Visit counts stay in Cloudflare (D020). The new site does not load GA4.

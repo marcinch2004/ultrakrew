@@ -42,13 +42,13 @@ The homepage keeps the route dates, the counters (26 694 litres, 170 000 people,
 
 The footer keeps the mission, the address Gen. Kazimierza Sosnkowskiego 1C/8, 80-041 Gdańsk, `mail@ultrakrew.pl`, phone 534 106 539, KRS 0000700359, REGON 36857218000000, and NIP 5833269214.
 
-Legal pages stay quieter than the homepage. The blog is the campaign archive, not a lifestyle magazine. `/aplikacja/` holds the terms and privacy policy of the external GoKrew app. GoKrew itself stays external.
+Legal pages stay quieter than the homepage. The blog is the campaign archive, not a lifestyle magazine. `/polityka-prywatnosci/` is the privacy notice for this website. `/aplikacja/` holds the terms and privacy policy of the external GoKrew app. GoKrew itself stays external.
 
-Regulamin and statut are documents editors change in Sveltia. They are Markdown in `src/content/pages/regulamin.md` and `src/content/pages/statut.md`, in the pages collection’s markdown body. Routes that are not documents stay in code: the blog archive and its pager, category, tag, and author indexes, the 404, and the site chrome.
+Regulamin, the privacy notice, and statut are documents editors change in Sveltia. They are Markdown in `src/content/pages/regulamin.md`, `src/content/pages/polityka-prywatnosci.md`, and `src/content/pages/statut.md`, in the pages collection’s markdown body. Routes that are not documents stay in code: the blog archive and its pager, category, tag, and author indexes, the 404, and the site chrome.
 
 `/regulamin/` is titled „Regulamin”. Point III follows the homepage run, 4–10 January 2027. The blood-collection window in point I is 1 December 2026–31 January 2027, from the edition poster. `/o-nas/` still describes seven winter editions and the totals as of 1 December 2022, in the same sentence as the litres. The national editions have no financial collection and participation is free; the mBank line in the footer is the association’s account. The homepage describes the eleventh winter edition and different counters. Do not invent a new sum to reconcile them.
 
-GA4 measurement ID `G-983C021M3S` loads only after „Akceptuję”. The choice is stored in `localStorage`. „Odrzucam” leaves the script unloaded. D018.
+The site does not load Google Analytics. Visit counts stay in Cloudflare, which already delivers the pages. D020.
 
 ## Brand Commitments
 
