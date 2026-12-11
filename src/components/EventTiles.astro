@@ -113,6 +113,10 @@ function chips(value?: string) {
                 {item.when && item.look === 'razem' && (
                   <p class="event-when event-when--single">{item.when}</p>
                 )}
+              </div>
+            </div>
+            {(hasPills || item.note) && (
+              <div class="event-tile-foot">
                 {hasPills && (
                   <p class="event-pills">
                     {detailChips.map((chip) => (
@@ -132,9 +136,9 @@ function chips(value?: string) {
                     {item.badge && <span class="event-pill event-pill--badge">{item.badge}</span>}
                   </p>
                 )}
+                {item.note && <p class="event-note" set:html={rich(item.note)} />}
               </div>
-            </div>
-            {item.note && <p class="event-note" set:html={rich(item.note)} />}
+            )}
           </article>
         </li>
       );
@@ -146,10 +150,15 @@ function chips(value?: string) {
   .event-tiles {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 0.85rem;
+    gap: var(--card-gap);
     margin: 0.4rem 0 1.6rem;
     padding: 0;
     list-style: none;
+    align-items: stretch;
+  }
+
+  .event-tiles > li {
+    display: flex;
   }
 
   .event-tiles :is(p, h3) {
@@ -161,10 +170,10 @@ function chips(value?: string) {
     container-type: inline-size;
     position: relative;
     display: flex;
+    flex: 1;
     flex-direction: column;
     overflow: hidden;
     border-radius: 1.15rem;
-    padding-bottom: 1.15rem;
     background: var(--white);
     color: var(--black);
     font-family: Rubik, sans-serif;
@@ -179,6 +188,9 @@ function chips(value?: string) {
   }
 
   .event-tile-main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     padding: 1.15rem 1.15rem 0;
   }
 
@@ -271,6 +283,11 @@ function chips(value?: string) {
     text-transform: uppercase;
   }
 
+  .event-tile-foot {
+    margin-top: auto;
+    padding: 0 1.15rem 1.15rem;
+  }
+
   .event-pills {
     display: flex;
     flex-wrap: wrap;
@@ -305,7 +322,7 @@ function chips(value?: string) {
   .event-note {
     position: relative;
     z-index: 1;
-    margin: 1.15rem 1.15rem 0;
+    margin: 1.15rem 0 0;
     padding-left: 0.7rem;
     border-left: 4px solid var(--event-accent);
     font-size: 0.92rem;
