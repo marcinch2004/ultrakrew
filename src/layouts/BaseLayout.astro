@@ -32,7 +32,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <body>
     <a class="skip-link" href="#tresc">Przejdź do treści</a>
     <Header />
-    <main id="tresc">
+    <main id="tresc" tabindex="-1">
       <slot />
     </main>
     <Footer />

@@ -4,10 +4,13 @@
 
   const galleries = document.querySelectorAll('.photo-gallery, .content-figure');
   if (galleries.length > 0) {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const lightbox = new PhotoSwipeLightbox({
       gallery: '.photo-gallery, .content-figure',
       children: 'a',
       pswpModule: () => import('photoswipe'),
+      showHideAnimationType: reduceMotion ? 'none' : 'zoom',
+      zoomAnimationDuration: reduceMotion ? 0 : 333,
     });
     lightbox.addFilter('domItemData', (itemData, element) => {
       const link = element instanceof HTMLElement ? element : null;

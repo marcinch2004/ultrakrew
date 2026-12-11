@@ -13,6 +13,7 @@ const { account } = Astro.props;
     mBank: <span>{account}</span>
   </p>
   <button type="button" data-copy-account={account}>Kopiuj</button>
+  <p class="sr-only" role="status" data-copy-status></p>
 </div>
 
 <script>
@@ -39,18 +40,22 @@ const { account } = Astro.props;
 
   const buttons = document.querySelectorAll<HTMLButtonElement>('[data-copy-account]');
   for (const button of buttons) {
+    const status = button.parentElement?.querySelector<HTMLElement>('[data-copy-status]');
+    const announce = (message: string) => {
+      if (!status) return;
+      status.textContent = '';
+      window.requestAnimationFrame(() => {
+        status.textContent = message;
+      });
+    };
     button.addEventListener('click', async () => {
       const value = button.dataset.copyAccount ?? '';
-      const original = button.textContent;
       try {
         await copyText(value);
-        button.textContent = 'Skopiowane';
+        announce('Skopiowane');
       } catch {
-        button.textContent = 'Nie udało się skopiować';
+        announce('Nie udało się skopiować');
       }
-      window.setTimeout(() => {
-        button.textContent = original;
-      }, 2000);
     });
   }
 </script>

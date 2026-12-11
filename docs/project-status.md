@@ -1,6 +1,6 @@
 # Project status
 
-Updated: 10 December 2026. Referenced photographs are on R2 under descriptive keys. `ultrakrew.pl` still points at WordPress.
+Updated: 11 December 2026. Referenced photographs are on R2 under descriptive keys. `ultrakrew.pl` still points at WordPress.
 
 ## Current phase
 
@@ -8,6 +8,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Completed
 
+- Accessibility pass, 10 December 2026. The skip link focuses the content below the sticky header. Legal pages keep one `id="tresc"`. The copy control announces its result and keeps the label "Kopiuj". The group photograph has a name. Homepage type sizes and the two extra radii are recorded in `DESIGN.md`.
 - Phase 1 audit, accepted by the owner on 9 December 2026. Decisions D004–D011 are approved.
 - Astro 7.4 static project with TypeScript, SCSS, and the package lockfile.
 - Content collections `posts` and `pages`, with filename/slug checking.
@@ -36,7 +37,9 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Known issues
 
-- No Buy Me a Coffee URL was provided. The bank account and copy button are on the homepage.
+- Critique F1 still waits (D016): the opening blood sentence. The regulations title is „Regulamin 2019”. O nas keeps the 1 December 2022 litres in that sentence, and the national editions are separate from the association’s mBank account. On a wide window up to 900px tall, the counter row and its labels fit in the first screen. “Kopiuj” stays until that pass replaces it with wplacam.ngo. The support page keeps the piggy bank and “Daj siłę”.
+- The CMS test posts `test-sveltie` and `test2-sveltia-online` are removed.
+- No Buy Me a Coffee URL was provided. That button is not the payment control.
 - GA4 stays unloaded.
 - The blog lists the imported posts, ten per page.
 - `/homepage/` is a meta refresh in local preview. Cloudflare turns that page into a `/homepage/` redirect, so `public/_redirects` only lists `/homepage` without the slash. A second `/homepage/` line fails the deploy. `/admin/` is not in `_redirects`: a 200 rewrite to `index.html` makes Cloudflare redirect `/admin/` to itself.
@@ -46,7 +49,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Blockers
 
-- Buy Me a Coffee URL, if that button is required later.
+- wplacam.ngo URL and placement, when the deferred P1 pass starts. Buy Me a Coffee stays out.
 - A decision to load GA4, and how consent should work.
 
 ## Tests performed
@@ -66,4 +69,4 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Next recommended action
 
-`media.ultrakrew.pl` can replace the `r2.dev` host later. CMS sign-in without a personal access token is still open. Keep `ultrakrew.pl` on WordPress.
+Leave the opening blood sentence and the wplacam.ngo replacement until the owner starts that pass. The copy button stays. `media.ultrakrew.pl` can replace the `r2.dev` host later. CMS sign-in without a personal access token is still open. Keep `ultrakrew.pl` on WordPress.

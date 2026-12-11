@@ -25,33 +25,35 @@ const patrons = page.data.patrons;
 
 <BaseLayout title={title} description={description}>
   <article class="home">
-    <header class="title-container">
-      <div class="title-copy">
-        <p class="kicker">Każdy ma swój krwiobieg</p>
-        <h1>{page.data.title}</h1>
-        {edition && <p class="edition">{edition}</p>}
-      </div>
-      {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
-    </header>
     {
       presented ? (
         <>
-          <div class="route">
-            {
-              route && (
-                <div class="event-dates">
-                  <p class="event-date event-date--start">
-                    <span class="event-day">{formatRouteDay(route.start)}</span>
-                    <span class="event-label">Start</span>
-                  </p>
-                  <p class="event-date event-date--finish">
-                    <span class="event-day">{formatRouteDay(route.finish)}</span>
-                    <span class="event-label">Meta</span>
-                  </p>
-                </div>
-              )
-            }
-            <Fragment set:html={presented.route} />
+          <div class="home-open">
+            <header class="title-container">
+              <div class="title-copy">
+                <p class="kicker">Każdy ma swój krwiobieg</p>
+                <h1>{page.data.title}</h1>
+                {edition && <p class="edition">{edition}</p>}
+              </div>
+              {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+            </header>
+            <div class="route">
+              {
+                route && (
+                  <div class="event-dates">
+                    <p class="event-date event-date--start">
+                      <span class="event-day">{formatRouteDay(route.start)}</span>
+                      <span class="event-label">Start</span>
+                    </p>
+                    <p class="event-date event-date--finish">
+                      <span class="event-day">{formatRouteDay(route.finish)}</span>
+                      <span class="event-label">Meta</span>
+                    </p>
+                  </div>
+                )
+              }
+              <Fragment set:html={presented.route} />
+            </div>
           </div>
           <div class="campaign">
             {page.data.counters && (
@@ -72,6 +74,14 @@ const patrons = page.data.patrons;
         </>
       ) : (
         <>
+          <header class="title-container">
+            <div class="title-copy">
+              <p class="kicker">Każdy ma swój krwiobieg</p>
+              <h1>{page.data.title}</h1>
+              {edition && <p class="edition">{edition}</p>}
+            </div>
+            {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
+          </header>
           {page.data.counters && (
             <Counters
               bloodLitres={page.data.counters.bloodLitres}

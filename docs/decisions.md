@@ -42,7 +42,7 @@ Each page gets its own title and description. The document language becomes `pl`
 
 ### D008 — Support and analytics stay owner-controlled
 
-The bank account and copy button stay. A Buy Me a Coffee button needs a URL from the owner; the current site does not have one. GA4 `G-983C021M3S` stays unloaded until the owner confirms that it should remain and how consent should work. The theme currently loads it with no banner.
+The bank account stays. The copy button stays until D016 replaces it. A Buy Me a Coffee button needs a URL from the owner; the current site does not have one. GA4 `G-983C021M3S` stays unloaded until the owner confirms that it should remain and how consent should work. The theme currently loads it with no banner.
 
 ### D009 — External products stay external
 
@@ -68,6 +68,16 @@ R2, the media domain `media.ultrakrew.pl`, the auth worker, and GitHub deploy ar
 
 Statute, regulations, and the GoKrew terms are Markdown headings and lists. Sveltia edits those with its own heading and list styles. The public page keeps the current sizes: a prose chapter is the smaller heading, a statute paragraph is the quiet 1.05rem heading, a nested list is lower-alpha. The contents column is not stored in the article. Depth 2 links the chapters. The GoKrew page sets `tocDepth: 3`, so each document title is a label and the paragraphs are the links. A post lead is a plain-text field, not a class in the body.
 
+### D016 — P1 waits, and wplacam.ngo replaces Kopiuj
+
+Recorded from the owner on 11 December 2026, after the 10 December critique of the public site.
+
+The opening blood sentence still waits. On 11 December 2026 the owner took the other three: the regulations title carries 2019, O nas keeps the 1 December 2022 litres in that sentence and separates the national editions from the association account, and the desktop counter row fits in the first screen. The support page keeps the piggy bank and “Daj siłę”.
+
+“Kopiuj” is not polished. In that later pass it is replaced by wplacam.ngo. No second payment control is added beside it. Until then the copy button stays as it is.
+
+The two CMS test posts, `test-sveltie` and `test2-sveltia-online`, are already removed from `src/content/posts/`.
+
 ## Still open
 
-No Buy Me a Coffee URL was provided, so that button is not part of the site. GA4 stays unloaded. No text beyond the truncated build instruction was provided, so the written plan is the scope.
+No Buy Me a Coffee URL was provided, so that button is not part of the site. wplacam.ngo is the named replacement for “Kopiuj”, and it is not built yet. GA4 stays unloaded. No text beyond the truncated build instruction was provided, so the written plan is the scope.

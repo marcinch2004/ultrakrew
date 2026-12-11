@@ -269,7 +269,7 @@ function memberCard(member) {
 function imageTag(html, sizes) {
   const { src, alt } = imageAttrs(html);
   if (!src) return html;
-  return renderImg({ src, alt: usableAlt(alt, src), sizes });
+  return renderImg({ src, alt: usableAlt(alt, src) || 'Zdjęcie', sizes });
 }
 
 function renderImg({ src, alt, loading, sizes }) {

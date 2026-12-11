@@ -17,7 +17,7 @@ Do chwili obecnej zrealizowaliśmy 7 edycji zimowych i dwie edycje letnie. Każd
 
 Do chwili obecnej (stan na 01.12.2022) zebraliśmy łącznie ponad 3800 litrów krwi, co przekłada się statystycznie na uratowanie zdrowia lub życia ponad 24 tysiącom osób.
 
-Edycjom ogólnopolskim nie towarzyszą żadne zbiórki finansowe, a udział w wydarzeniu jest bezpłatny.
+Edycjom ogólnopolskim nie towarzyszą żadne zbiórki finansowe, a udział w wydarzeniu jest bezpłatny. Konto mBank w stopce należy do Stowarzyszenia Ultrakrew.
 
 ### CELEM STOWARZYSZENIA ZGODNIE Z STATUTEM JEST:
 

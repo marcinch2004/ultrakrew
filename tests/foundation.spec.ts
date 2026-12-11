@@ -37,6 +37,7 @@ test('homepage shows the route, the gallery, and the partners', async ({ page })
   await expect(page.getByText('10.01')).toBeVisible();
   await expect(page.getByText('550 kilometrów dla ratowania życia, 04-10 stycznia 2027')).toBeVisible();
   await expect(page.getByRole('img', { name: 'Mapa ultrakrwi' })).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Grupa uczestników Ultrakrwi' })).toBeVisible();
   await expect(page.getByText('litrów zebranej krwi')).toBeVisible();
   await expect(page.locator('.photo-gallery img')).toHaveCount(13);
   await expect(page.getByRole('heading', { name: 'Partnerzy:' })).toBeVisible();
@@ -54,6 +55,24 @@ test('a post shows its gallery and neighbouring posts', async ({ page }) => {
   await expect(page.getByRole('link', { name: /Starszy:/ })).toBeVisible();
 });
 
+test('the skip link moves focus below the header', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/');
+  await page.evaluate(() => window.scrollTo(0, 2000));
+  await page.getByRole('link', { name: 'Przejdź do treści' }).focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('main')).toBeFocused();
+  const clearOfHeader = await page.evaluate(() => {
+    const main = document.querySelector('main');
+    const header = document.querySelector('.site-header');
+    if (!main || !header) return false;
+    return main.getBoundingClientRect().top >= header.getBoundingClientRect().bottom - 1;
+  });
+  expect(clearOfHeader).toBe(true);
+  await page.goto('/regulamin/');
+  expect(await page.locator('[id="tresc"]').count()).toBe(1);
+});
+
 test('the regulations page lists its contents', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 800 });
   await page.goto('/regulamin/');
@@ -68,7 +87,8 @@ test('the support page can copy the bank account', async ({ page, context }) => 
   await page.goto('/wsparcie/');
   await expect(page.getByRole('heading', { name: 'Daj siłę' })).toBeVisible();
   await page.getByRole('button', { name: 'Kopiuj' }).click();
-  await expect(page.getByRole('button', { name: 'Skopiowane' })).toBeVisible();
+  await expect(page.getByRole('status')).toHaveText('Skopiowane');
+  await expect(page.getByRole('button', { name: 'Kopiuj' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'mail@ultrakrew.pl' }).first()).toBeVisible();
 });
 

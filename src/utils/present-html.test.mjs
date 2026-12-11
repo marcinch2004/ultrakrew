@@ -25,6 +25,7 @@ test('homepage splits the route map from the story gallery', () => {
   assert.doesNotMatch(presented.route, /event-date/);
   assert.doesNotMatch(presented.route, /04\.01/);
   assert.match(presented.story, /section-banner/);
+  assert.match(presented.story, /alt="Zdjęcie"/);
   assert.match(presented.story, /class="story"/);
   assert.match(presented.story, /class="photo-gallery"/);
   assert.match(presented.story, /href="\/media\/a\.jpg"/);

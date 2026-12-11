@@ -1,5 +1,5 @@
 ---
-title: Regulamin
+title: Regulamin 2019
 slug: regulamin
 date: 2016-11-17
 author: marcin

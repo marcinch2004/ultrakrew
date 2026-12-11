@@ -72,7 +72,7 @@ sourceHash: a3f2f2ab884fc7ec6dca4c5bf85d488dcf9db5acdcc92e6f5ca3b465baded61a
 
 ![Mapa ultrakrwi](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/mapa-ultrakrwi.svg)
 
-![](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-transparent.webp)
+![Grupa uczestników Ultrakrwi](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-transparent.webp)
 
 ## Poznaj nas i dołącz do akcji
 
@@ -130,11 +130,11 @@ Asi historia zakończyła się pozytywnie. Wyszła ze śpiączki. Wróciła do p
 
 Kiedy Asia była w śpiączce, Jacek (na co dzień ultra maratończyk) złożył jej obietnicę: „Jeśli wrócisz do nas, to ja dla Ciebie przebiegnę polskie wybrzeże”. Asia wróciła, a Jacek słowa dotrzyma. Okazało się, że takie historie nie lubią samotności. Do Jacka dołączyła rodzina i przyjaciele – biegacze i nie-biegacze. Tak powstała akcja „Każdy ma swój krwiobieg”.
 
-Jacek z Jolą (żoną) napisali [artykuł](https://lnkd.in/d3jbYjV), po którym również inni ludzie zaczęli mówić i pisać, że chcą wesprzeć tę ideę. Chcemy inspirować i zachęcać do dzielenia się tym, co dobre. Nigdy nie wiemy, ilu ludzi wokół nas chce zrobić coś sensownego dla innych. Podejrzewamy jednak, że jest ich całkiem sporo. Potrzebują bodźca. Może Ty Czytelniku naszej strony będziesz bodźcem dla innych.
+Jacek z Jolą (żoną) napisali [artykuł](https://lnkd.in/d3jbYjV), po którym również inni ludzie zaczęli mówić i pisać, że chcą wesprzeć tę ideę. Chcemy inspirować i zachęcać do dzielenia się tym, co dobre. Nigdy nie wiemy, ilu ludzi wokół nas chce zrobić coś sensownego dla innych. Podejrzewamy jednak, że jest ich całkiem sporo. Potrzebują bodźca. Może Ty Czytelniku naszej strony będziesz bodźcem dla&nbsp;innych.
 
 ## Dlaczego Ultrakrew?
 
-W historii Asi największe wrażenie robią liczby: by przeżyć i wyzdrowieć potrzebowała 171 opakowań osocza. A to oznacza, że 171 osób musiało oddać krew. Osocze jest podawane z użyciem specjalistycznego sprzętu, gdzie jednorazowa aplikacja trwa kilka godzin. Takich podań robi się n-liczba. A to oznacza ogromny wysiłek.
+W historii Asi największe wrażenie robią liczby: by przeżyć i wyzdrowieć potrzebowała 171 opakowań osocza. A to oznacza, że 171 osób musiało oddać krew. Osocze jest podawane z użyciem specjalistycznego sprzętu, gdzie jednorazowa aplikacja trwa kilka godzin. Takich podań robi się n-liczba. A to oznacza ogromny&nbsp;wysiłek.
 
 ![Infografika: 171 krwiodawców, 171 opakowań osocza i jedno uratowane życie](https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/inphographics.svg)
 

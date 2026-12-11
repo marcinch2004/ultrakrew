@@ -46,7 +46,7 @@ const legal = layout === 'legal' ? presentLegal(page.rendered?.html ?? '', page.
               <button type="button" class="legal-toc-toggle" aria-expanded="false">Spis treści</button>
               <div class="legal-toc-list" set:html={legal.toc} />
             </nav>
-            <div class="legal-body prose" id="tresc" set:html={legal.html} />
+            <div class="legal-body prose" set:html={legal.html} />
           </div>
         ) : (
           <>
