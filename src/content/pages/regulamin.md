@@ -1,5 +1,5 @@
 ---
-title: Regulamin 2019
+title: Regulamin
 slug: regulamin
 date: 2016-11-17
 author: marcin
@@ -10,7 +10,7 @@ sourceHash: 29c9cfbc91fe05177d07bc97d9891db3b022c889b84014a3da10ac7e7d380c10
 
 ## I. Cele i założenia biegu
 
-1. Zbiórka krwi w całym kraju od 01.12.2018 do 30.01.2019 na hasło „Ultrakrew" i zbiórka finansowa na rehabilitacje osób chcących powrócić do aktywności ruchowej.
+1. Zbiórka krwi w całym kraju od 01.12.2026 do 31.01.2027 na hasło „Ultrakrew" i zbiórka finansowa na rehabilitacje osób chcących powrócić do aktywności ruchowej.
 2. Popularyzacja biegania jako najprostszej formy ruchu.
 3. Upowszechnianie kultury fizycznej i sportu.
 4. Integracja środowiska biegaczy.
@@ -21,7 +21,7 @@ Głównym organizatorem imprezy pn. Ultrakrew Każdy ma swój krwiobieg (określ
 
 ## III. Termin i miejsce
 
-1. Bieg odbędzie się w dniach 14.01 2019- 20.01.2019 r. Godzina startu – 08.00
+1. Bieg odbędzie się w dniach 04.01.2027-10.01.2027 r. Godzina startu – 08.00
 2. Start zlokalizowany będzie na plaży w Świnoujściu na granicy państw.
 3. Szczegółowa trasa Biegu zostanie opublikowana na stronie internetowej www.ultrakrew.pl
 

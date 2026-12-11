@@ -78,6 +78,6 @@ NextGEN `gallery/kiedy-start/` holds ten photographs that also exist under `uplo
 
 ## Delivery
 
-Public base, when DNS exists: `https://media.ultrakrew.pl/`. Until then, a local media directory serves the same object keys. The manifest columns are source path, original public URL, R2 object key, destination URL, byte size, and status.
+Public base for tests: the `r2.dev` host in the CMS config. `media.ultrakrew.pl` exists and still serves the old site (D017). A local media directory serves the same object keys in dev. The manifest columns are source path, original public URL, R2 object key, destination URL, byte size, and status.
 
 Astro's remote image service is not assumed to work against R2. The first implemented page should use explicit dimensions and the public media URL, then the assumption can be revised with a real object.

@@ -36,8 +36,19 @@ test('homepage shows the route, the gallery, and the partners', async ({ page })
   await expect(page.getByText('04.01')).toBeVisible();
   await expect(page.getByText('10.01')).toBeVisible();
   await expect(page.getByText('550 kilometrów dla ratowania życia, 04-10 stycznia 2027')).toBeVisible();
-  await expect(page.getByRole('img', { name: 'Mapa ultrakrwi' })).toBeVisible();
-  await expect(page.getByRole('img', { name: 'Grupa uczestników Ultrakrwi' })).toBeVisible();
+  await expect(page.locator('.opening-blood')).toHaveText(
+    'Każda osoba w Polsce ma możliwość oddać krew – realizujemy ogólnopolską akcję na hasło ULTRAKREW.',
+  );
+  const map = page.getByRole('img', { name: 'Mapa ultrakrwi' });
+  await expect(map).toBeVisible();
+  await expect(map).toHaveAttribute('width', '972');
+  await expect(map).toHaveAttribute('height', '300');
+  const banner = page.getByRole('img', { name: 'Grupa uczestników Ultrakrwi' });
+  await expect(banner).toBeVisible();
+  await expect(banner).toHaveAttribute('srcset', /poznaj-nas-transparent-w480\.webp 480w/);
+  await expect(banner).toHaveAttribute('fetchpriority', 'high');
+  await expect(page.locator('.photo-gallery img').first()).toHaveAttribute('srcset', /w480\.webp 480w/);
+  await expect(page.locator('.photo-gallery a').nth(1)).toHaveAttribute('href', /poznaj-nas-i-dolacz-do-akcji-2-w960\.webp/);
   await expect(page.getByText('litrów zebranej krwi')).toBeVisible();
   await expect(page.locator('.photo-gallery img')).toHaveCount(13);
   await expect(page.getByRole('heading', { name: 'Partnerzy:' })).toBeVisible();
@@ -87,7 +98,7 @@ test('the support page can copy the bank account', async ({ page, context }) => 
   await page.goto('/wsparcie/');
   await expect(page.getByRole('heading', { name: 'Daj siłę' })).toBeVisible();
   await page.getByRole('button', { name: 'Kopiuj' }).click();
-  await expect(page.getByRole('status')).toHaveText('Skopiowane');
+  await expect(page.getByRole('status')).toHaveText('Numer skopiowany. Wklej go w przelewie.');
   await expect(page.getByRole('button', { name: 'Kopiuj' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'mail@ultrakrew.pl' }).first()).toBeVisible();
 });

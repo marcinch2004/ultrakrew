@@ -65,11 +65,18 @@ const legal = layout === 'legal' ? presentLegal(page.rendered?.html ?? '', page.
         for (const toc of document.querySelectorAll<HTMLElement>('.legal-toc')) {
           const trigger = toc.querySelector<HTMLButtonElement>('.legal-toc-toggle');
           if (!trigger) continue;
-          const toggle = () => {
-            const open = toc.classList.toggle('is-open');
+          const setOpen = (open: boolean) => {
+            toc.classList.toggle('is-open', open);
             trigger.setAttribute('aria-expanded', String(open));
           };
-          trigger.addEventListener('click', toggle);
+          trigger.addEventListener('click', () => {
+            setOpen(!toc.classList.contains('is-open'));
+          });
+          toc.addEventListener('click', (event) => {
+            const target = event.target;
+            if (!(target instanceof Element) || !target.closest('a')) return;
+            setOpen(false);
+          });
         }
       </script>
     )

@@ -54,6 +54,7 @@ const pages = defineCollection({
   schema: baseSchema.extend({
     layout: z.enum(['home', 'team', 'support', 'legal', 'default']).default('default'),
     edition: z.string().optional(),
+    openingBlood: z.string().optional(),
     route: z
       .object({
         start: isoDay,

@@ -191,11 +191,11 @@ The page column is at most 82.5rem. The gutter is 1rem from the viewport until t
 
 On a wide window up to 900px tall, the homepage title caps at 4.85rem and the route map clips the empty sea under the runner. The three coral counters stay one row, and their labels sit in that first screen. Taller windows keep the 6rem title and the full map.
 
-A legal document is a row: a 16rem contents list, a 2rem gap, then the article at about 65ch. The list sticks under the header. Below 800px the row stacks, the list hides, and a "Spis treści" button opens it.
+A legal document is a row: a 16rem contents list, a 2rem gap, then the article at about 65ch. The list sticks under the header and scrolls inside that column when the paragraphs outrun the screen. Below 800px the row stacks, the list hides, and a "Spis treści" button stays under the header. The opened list scrolls inside its panel and closes when a link is chosen.
 
-Depth 2 of that list links each `h2`. Depth 3, used on the GoKrew page, prints each `h2` as a label and links the `h3` paragraphs under it. "Do góry" is the first link and points at the article.
+Depth 2 of that list links each `h2`. Depth 3, used on the statute and the GoKrew page, prints each `h2` as a label and links the `h3` paragraphs under it. "Do góry" is the first link and points at the article.
 
-A nested ordered list is lower-alpha. The regulation's numbered points are real lists.
+A nested ordered list is lower-alpha. A list inside that one is lower-roman, so the third level is not another a, b, c. The regulation's numbered points are real lists.
 
 ## Elevation & Depth
 
@@ -249,4 +249,4 @@ An editor writes `##` for a chapter, `###` for a section or a statute paragraph,
 - **Don't** put `wp-block` classes, inline flex, or a hand-built contents tree in the article.
 - **Don't** make a lead or a "§" line a skipped heading level. A statute paragraph is `###`. A quiet label is `####`.
 - **Don't** restyle the homepage story headings with the chapter size. Those stay the large campaign heading.
-- **Don't** invent a second map, a new accent, or a second payment control. “Kopiuj” stays until the later pass replaces it with wplacam.ngo.
+- **Don't** invent a donation button, a second map, or a new accent. “Kopiuj” stays.

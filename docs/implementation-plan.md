@@ -24,7 +24,7 @@ Done. `/admin/` loads Sveltia with Polish field labels that match the posts and 
 
 Prepare the bucket, `media.ultrakrew.pl`, CORS, a restricted token, and the Worker auth flow from the current Sveltia R2 documentation. Secrets stay out of the repository.
 
-**Gate.** Passed on 10 December 2026 for desktop: an editor signed in with a token on `ultrakrew.marcinch2004-cfc.workers.dev/admin/`, published a post, and saw its R2 photographs on that host. Phone publishing was not checked. `media.ultrakrew.pl` and sign-in without a personal access token are still open. Do not upload the full archive as a dump; Phase 6 uploads the referenced files.
+**Gate.** Passed on 10 December 2026 for desktop: an editor signed in with a token on `ultrakrew.marcinch2004-cfc.workers.dev/admin/`, published a post, and saw its R2 photographs on that host. Phone publishing was not checked. `media.ultrakrew.pl` stays on the old site (D017); tests keep the `r2.dev` host. Sign-in without a personal access token is `docs/cms-auth-plan.md`. Do not upload the full archive as a dump; Phase 6 uploads the referenced files.
 
 ## Phase 5 — Content migration
 

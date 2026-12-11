@@ -8,12 +8,13 @@ const { account } = Astro.props;
 
 <div class="account-box">
   <p class="account-org">Stowarzyszenie Ultrakrew</p>
+  <p class="account-purpose">Darowizny na działalność statutową</p>
   <p class="account-krs">KRS: 0000700359</p>
   <p class="account-number">
     mBank: <span>{account}</span>
   </p>
   <button type="button" data-copy-account={account}>Kopiuj</button>
-  <p class="sr-only" role="status" data-copy-status></p>
+  <p class="copy-status" role="status" data-copy-status></p>
 </div>
 
 <script>
@@ -52,7 +53,7 @@ const { account } = Astro.props;
       const value = button.dataset.copyAccount ?? '';
       try {
         await copyText(value);
-        announce('Skopiowane');
+        announce('Numer skopiowany. Wklej go w przelewie.');
       } catch {
         announce('Nie udało się skopiować');
       }

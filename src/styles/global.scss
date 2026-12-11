@@ -70,7 +70,10 @@ button,
   font-size: 1.05rem;
   cursor: pointer;
   text-decoration: none;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
   text-box: trim-both cap alphabetic;
 }
 
@@ -285,22 +288,47 @@ main { padding-bottom: 2rem; }
   text-transform: none;
 }
 
+.opening-blood {
+  display: block;
+  margin-top: 0.35rem;
+  font-weight: 400;
+}
+
 .account-box {
   flex: 1 1 16rem;
+  min-width: 0;
   max-width: 24rem;
   border: 1px solid var(--primary);
   border-radius: 1rem;
-  padding: 1rem 1.15rem 1.1rem;
+  padding: 0.85rem 0.9rem 0.9rem;
   font-family: Rubik, sans-serif;
   font-size: 1rem;
+  line-height: 1.25;
+  container: account / inline-size;
 }
 
-.account-box p { margin: 0 0 0.35rem; max-width: none; }
-.account-box .account-number { margin-bottom: 0.8rem; font-variant-numeric: tabular-nums; }
-.account-number span { white-space: nowrap; }
+.account-box p { margin: 0; max-width: none; }
+.account-box .account-org { margin-bottom: 0.15rem; font-weight: 700; }
+.account-box .account-purpose { margin-bottom: 0.85rem; }
+.account-box .account-krs,
+.account-box .account-number {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.account-box .account-krs { margin-bottom: 0.15rem; }
+.account-box .account-number { margin-bottom: 0.75rem; }
 
-@media (max-width: 389px) {
-  .account-number span { white-space: normal; }
+.account-box .copy-status {
+  margin: 0.55rem 0 0;
+  color: var(--primary-text);
+  font-weight: 700;
+}
+
+.account-box .copy-status:empty { display: none; }
+
+@container account (max-width: 21.5rem) {
+  .account-krs,
+  .account-number { font-size: 4.25cqi; }
 }
 
 .route { position: relative; }
@@ -500,8 +528,7 @@ main { padding-bottom: 2rem; }
 .logo-grid img {
   display: block;
   width: 100%;
-  min-height: 3.5rem;
-  max-height: 5.5rem;
+  height: 5.5rem;
   object-fit: contain;
 }
 
@@ -519,6 +546,10 @@ main { padding-bottom: 2rem; }
 .prose p:empty { display: none; }
 
 .prose ol ol { list-style-type: lower-alpha; }
+.prose ol ol ol {
+  list-style-type: lower-roman;
+  padding-inline-start: 2.75rem;
+}
 
 .coast-map {
   display: block;
@@ -612,13 +643,25 @@ main { padding-bottom: 2rem; }
 .page.legal .legal-toc {
   flex: 0 0 var(--toc);
   position: sticky;
-  top: 4.5rem;
+  top: calc(var(--header-height) + 0.75rem);
+  max-height: calc(100dvh - var(--header-height) - 1.5rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--line) transparent;
+  padding-inline: 0.15rem 0.35rem;
   font-family: Rubik, sans-serif;
   font-size: 0.85rem;
   line-height: 1.35;
 }
 
-.page.legal .legal-toc a { color: var(--gray); text-decoration: none; }
+.page.legal .legal-toc p { margin: 0; }
+.page.legal .legal-toc .toc-label { margin: 0.8rem 0 0.15rem; }
+.page.legal .legal-toc a {
+  display: block;
+  padding: 0.45rem 0.15rem;
+  color: var(--gray);
+  text-decoration: none;
+}
 .page.legal .legal-toc a:hover { color: var(--primary-text); }
 .page.legal .legal-toc-toggle { display: none; }
 
@@ -641,6 +684,22 @@ main { padding-bottom: 2rem; }
   max-width: calc(var(--measure) + 2.5rem);
 }
 
+.page.legal .legal-body h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.page.legal .legal-body h2:first-child { margin-top: 1.3rem; }
+
+.page.legal .legal-body h3 { margin: 1.5rem 0 0.35rem; }
+.page.legal .legal-body h2 + h3 { margin-top: 0.35rem; }
+.page.legal h2 + h3 { scroll-margin-top: calc(var(--header-height) + 3rem); }
+
+.page.legal .legal-body li { margin-block: 0.5rem; }
+.page.legal .legal-body > :is(ol, ul) > li { margin-block: 1rem; }
+.page.legal .legal-body ol ol ol > li { margin-block: 0.35rem; }
+.page.legal .legal-body li > :is(ol, ul) { margin-block: 0.35rem 0.15rem; }
+
 .filters {
   display: flex;
   flex-wrap: wrap;
@@ -650,6 +709,9 @@ main { padding-bottom: 2rem; }
 }
 
 .filters a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
   color: var(--black);
   text-decoration: none;
   text-transform: uppercase;
@@ -866,19 +928,40 @@ main { padding-bottom: 2rem; }
   }
   .site-nav.is-open { transform: none; }
   .site-nav a,
-  .site-nav summary { color: var(--black); display: block; padding: 0.45rem 0; font-size: 1rem; }
+  .site-nav summary {
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.45rem 0;
+    font-size: 1rem;
+  }
   .submenu:not([open]) > ul { display: block; }
   .submenu ul { padding-left: 0.8rem; }
 }
 
 @media (max-width: 799px) {
   .page.legal .legal-columns { display: block; }
-  .page.legal .legal-toc { position: static; }
+  .page.legal .legal-toc {
+    position: sticky;
+    top: var(--header-height);
+    z-index: 5;
+    max-height: none;
+    overflow: visible;
+    padding: 0.35rem 0 0.5rem;
+    background: var(--white);
+  }
+  .page.legal :is(h2, h3, h4) {
+    scroll-margin-top: calc(var(--header-height) + 3.25rem);
+  }
+  .page.legal h2 + h3 {
+    scroll-margin-top: calc(var(--header-height) + 7rem);
+  }
   .page.legal .legal-toc-toggle {
     display: inline-flex;
     align-items: center;
-    min-height: 2.4rem;
-    margin: 0 0 0.6rem;
+    min-height: 2.75rem;
+    margin: 0;
     padding: 0.35rem 0.8rem;
     border: 1px solid var(--primary);
     border-radius: 0;
@@ -892,9 +975,13 @@ main { padding-bottom: 2rem; }
   .page.legal .legal-toc-list { display: none; }
   .page.legal .legal-toc.is-open .legal-toc-list {
     display: block;
+    max-height: min(65dvh, 22rem);
+    overflow: auto;
+    overscroll-behavior: contain;
     background: var(--white);
     border: 1px solid var(--primary);
-    padding: 0.8rem 1rem 1rem;
+    padding: 0.35rem 0.8rem 0.6rem;
+    margin-top: 0.35rem;
   }
 }
 
@@ -949,6 +1036,10 @@ main { padding-bottom: 2rem; }
   .home-open .main-illustration {
     max-height: calc(100svh - 25.5rem);
     overflow: hidden;
+  }
+
+  .home-open:has(.opening-blood) .main-illustration {
+    max-height: calc(100svh - 28.5rem);
   }
 }
 

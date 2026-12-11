@@ -22,6 +22,7 @@ const urls = [...collectUrls(CONTENT)].filter((url) => {
   return new URL(url).host === mediaHost;
 });
 const manifest = {};
+const previous = fs.existsSync(MANIFEST) ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8')) : {};
 let uploaded = 0;
 let skipped = 0;
 let failed = 0;
@@ -68,6 +69,11 @@ for (const url of urls) {
     failed += 1;
     console.error(`failed ${url.split('/').slice(-1)[0]}: ${error.message}`);
   }
+}
+
+for (const [url, item] of Object.entries(previous)) {
+  if (manifest[url] || !item?.width || !item?.height || item.variants?.length) continue;
+  manifest[url] = { width: item.width, height: item.height, variants: [] };
 }
 
 fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });

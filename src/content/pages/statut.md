@@ -4,6 +4,7 @@ slug: statut
 date: 2017-12-10
 author: marcin
 layout: legal
+tocDepth: 3
 sourceId: 413
 sourceHash: 059a0e818ef802e2dd5461b8f75b87a8d7c5946dc9bb8e14331fe5882468f00c
 ---
@@ -145,7 +146,7 @@ Stowarzyszenie może prowadzić działalność gospodarczą wyłącznie jako dod
 1. Członkiem honorowym Stowarzyszenia może być osoba fizyczna, która wniosła wybitny wkład w działalność i rozwój Stowarzyszenia.
 2. Członkiem honorowym staje się po przyjęciu uchwały przez Walne Zebranie Członków na wniosek Zarządu albo co najmniej 4 członków Stowarzyszenia.
 
-### §13
+### § 13
 
 1. Przyjęcia nowych członków dokonuje Zarząd uchwałą podjętą nie później niż w ciągu dwóch miesięcy od daty złożenia deklaracji.
 2. Od uchwały Zarządu w sprawie odmowy przyjęcia w poczet członków Stowarzyszenia przysługuje odwołanie do Walnego Zebrania Członków w terminie 14 dni od daty doręczenia stosownej uchwały. Odwołanie jest rozpatrywane na najbliższym Walnym Zebraniu Członków. Uchwała Walnego Zebrania Członków jest ostateczna. Walnego Zebrania Członków jest ostateczna.

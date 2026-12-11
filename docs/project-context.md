@@ -40,7 +40,7 @@ migration-source/
 - The live HTML language is `en-GB`. The visible content is Polish.
 - Every checked public page uses the title `ultrakrew` and one shared meta description from the theme.
 - Google Analytics 4 measurement ID `G-983C021M3S` loads from the theme. No consent banner is present.
-- Support on the site is the public mBank account `61 1140 2004 0000 3102 7724 0348`. The copy button stays until it is replaced by wplacam.ngo (D016). There is no Buy Me a Coffee link in the content.
+- Support on the site is the public mBank account `61 1140 2004 0000 3102 7724 0348`, with a copy button. There is no Buy Me a Coffee link in the content. wplacam.ngo was declined (D016).
 - `https://razemwgore.ultrakrew.pl/` is a separate site. GoKrew is an external app; the page `/aplikacja/` holds its terms and privacy policy.
 
 ## Public identity to preserve

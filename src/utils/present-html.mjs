@@ -217,7 +217,7 @@ function illustration(part) {
 }
 
 function bannerFigure(part) {
-  const image = imageTag(part.html, imageSizes.hero);
+  const image = imageTag(part.html, imageSizes.hero, 'high');
   return `<figure class="section-banner">${image}</figure>`;
 }
 
@@ -225,7 +225,7 @@ function contentFigure(part, alt) {
   const { src } = imageAttrs(part.html);
   if (!src) return part.html;
   const image = renderImg({ src, alt, loading: 'lazy', sizes: imageSizes.figure });
-  return `<figure class="content-figure"><a href="${escapeAttr(src)}">${image}</a></figure>`;
+  return `<figure class="content-figure"><a${linkAttrs(src)}>${image}</a></figure>`;
 }
 
 function photoGallery(parts, alts) {
@@ -234,7 +234,7 @@ function photoGallery(parts, alts) {
       const { src } = imageAttrs(part.html);
       if (!src) return '';
       const image = renderImg({ src, alt: alts[index], loading: 'lazy', sizes: imageSizes.gallery });
-      return `<li><a href="${escapeAttr(src)}">${image}</a></li>`;
+      return `<li><a${linkAttrs(src)}>${image}</a></li>`;
     })
     .join('');
   return `<ul class="photo-gallery">${items}</ul>`;
@@ -266,22 +266,34 @@ function memberCard(member) {
   return `<li class="team-member"><figure>${image}${caption}</figure><div>${rest.join('\n')}</div></li>`;
 }
 
-function imageTag(html, sizes) {
+function imageTag(html, sizes, priority) {
   const { src, alt } = imageAttrs(html);
   if (!src) return html;
-  return renderImg({ src, alt: usableAlt(alt, src) || 'Zdjęcie', sizes });
+  return renderImg({ src, alt: usableAlt(alt, src) || 'Zdjęcie', sizes, priority });
 }
 
-function renderImg({ src, alt, loading, sizes }) {
+function linkAttrs(src) {
+  const picture = responsiveImage(src);
+  const href = picture.full || src;
+  const width = picture.full ? picture.fullWidth : picture.width;
+  const height = picture.full ? picture.fullHeight : picture.height;
+  const size = width && height ? ` data-pswp-width="${width}" data-pswp-height="${height}"` : '';
+  return ` href="${escapeAttr(href)}"${size}`;
+}
+
+function renderImg({ src, alt, loading, sizes, priority }) {
   const responsive = responsiveImage(src, sizes);
   const attrs = [
     `src="${escapeAttr(src)}"`,
     responsive.srcset ? `srcset="${escapeAttr(responsive.srcset)}"` : '',
-    responsive.srcset && sizes ? `sizes="${escapeAttr(sizes)}"` : '',
+    responsive.srcset && responsive.sizes ? `sizes="${escapeAttr(responsive.sizes)}"` : '',
     `alt="${escapeAttr(alt)}"`,
     responsive.width ? `width="${responsive.width}"` : '',
     responsive.height ? `height="${responsive.height}"` : '',
     loading ? `loading="${loading}"` : '',
+    priority ? `fetchpriority="${priority}"` : '',
+    !priority && loading === 'lazy' ? 'fetchpriority="low"' : '',
+    loading === 'lazy' ? 'decoding="async"' : '',
   ].filter(Boolean);
   return `<img ${attrs.join(' ')}>`;
 }

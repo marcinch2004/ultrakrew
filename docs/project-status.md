@@ -4,7 +4,7 @@ Updated: 11 December 2026. Referenced photographs are on R2 under descriptive ke
 
 ## Current phase
 
-Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl` at this host yet. `media.ultrakrew.pl` and CMS sign-in without a personal access token are still open.
+Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl` at this host yet. `media.ultrakrew.pl` still serves the old site (D017); tests keep the `r2.dev` host. CMS sign-in without a personal access token is planned in `docs/cms-auth-plan.md`.
 
 ## Completed
 
@@ -29,15 +29,15 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## In progress
 
-- Nothing in the written plan. `media.ultrakrew.pl` and CMS sign-in without a token are open, and `ultrakrew.pl` stays on WordPress.
+- CMS sign-in without a token. The order is `docs/cms-auth-plan.md`. `ultrakrew.pl` stays on WordPress. `media.ultrakrew.pl` is not part of this work (D017).
 
 ## Remaining
 
-- `media.ultrakrew.pl` and a CMS sign-in that does not need a personal access token.
+- A CMS sign-in that does not need a personal access token. Plan: `docs/cms-auth-plan.md`. The owner deploys the Worker and the GitHub App before the config changes.
 
 ## Known issues
 
-- Critique F1 still waits (D016): the opening blood sentence. The regulations title is „Regulamin 2019”. O nas keeps the 1 December 2022 litres in that sentence, and the national editions are separate from the association’s mBank account. On a wide window up to 900px tall, the counter row and its labels fit in the first screen. “Kopiuj” stays until that pass replaces it with wplacam.ngo. The support page keeps the piggy bank and “Daj siłę”.
+- The opening blood sentence is the homepage field `openingBlood` (D016). Clear it to restore the slogan and the dates alone. The regulations title is „Regulamin”. Point III uses the homepage run, 4–10 January 2027. The blood-collection window in point I is 1 December 2026–31 January 2027, from the edition poster. O nas keeps the 1 December 2022 litres in that sentence, and the national editions are separate from the association’s mBank account. On a wide window up to 900px tall, the counter row and its labels fit in the first screen. “Kopiuj” stays. wplacam.ngo was declined. The support page keeps the piggy bank and “Daj siłę”.
 - The CMS test posts `test-sveltie` and `test2-sveltia-online` are removed.
 - No Buy Me a Coffee URL was provided. That button is not the payment control.
 - GA4 stays unloaded.
@@ -49,7 +49,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Blockers
 
-- wplacam.ngo URL and placement, when the deferred P1 pass starts. Buy Me a Coffee stays out.
+- Buy Me a Coffee URL, if that button is required later. wplacam.ngo stays out.
 - A decision to load GA4, and how consent should work.
 
 ## Tests performed
@@ -69,4 +69,4 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Next recommended action
 
-Leave the opening blood sentence and the wplacam.ngo replacement until the owner starts that pass. The copy button stays. `media.ultrakrew.pl` can replace the `r2.dev` host later. CMS sign-in without a personal access token is still open. Keep `ultrakrew.pl` on WordPress.
+Follow `docs/cms-auth-plan.md` when the owner is ready to deploy the auth Worker. Until then, remote sign-in stays a personal access token. Keep tests on the `r2.dev` host (D017). Keep `ultrakrew.pl` on WordPress. “Kopiuj” stays.

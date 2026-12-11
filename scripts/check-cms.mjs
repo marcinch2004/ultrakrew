@@ -28,6 +28,7 @@ const schemaFields = [
   'author',
   'layout',
   'edition',
+  'openingBlood',
   'route',
   'start',
   'finish',

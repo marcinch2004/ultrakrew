@@ -772,5 +772,20 @@
         "url": "https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/zyciowka-to-nie-wszystko/glowne-w480.webp"
       }
     ]
+  },
+  "https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/mapa-ultrakrwi.svg": {
+    "width": 972,
+    "height": 300,
+    "variants": []
+  },
+  "https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/inphographics.svg": {
+    "width": 502,
+    "height": 502,
+    "variants": []
+  },
+  "https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/ludzie.svg": {
+    "width": 530,
+    "height": 400,
+    "variants": []
   }
 }

@@ -26,9 +26,9 @@ const { items } = Astro.props;
         return (
           <li>
             <a
-              href={src}
-              data-pswp-width={item.width || picture.width}
-              data-pswp-height={item.height || picture.height}
+              href={picture.full || src}
+              data-pswp-width={picture.full ? picture.fullWidth : item.width || picture.width}
+              data-pswp-height={picture.full ? picture.fullHeight : item.height || picture.height}
             >
               <img
                 src={src}

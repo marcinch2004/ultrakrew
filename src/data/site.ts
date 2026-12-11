@@ -13,7 +13,7 @@ export const site = {
     nip: '5833269214',
   },
   mission:
-    'Misją Ultrakrwi jest promocja honorowego oddawania krwi i aktywności na świeżym powietrzu. Co roku organizujemy ogólnopolskie kampanie społeczne, zimowa i letnią Ultrakrew.',
+    'Misją Ultrakrwi jest promocja honorowego oddawania krwi i aktywności na świeżym powietrzu. Co roku organizujemy ogólnopolskie kampanie społeczne, zimową i letnią Ultrakrew.',
 } as const;
 
 export type MenuLink = { href: string; label: string };

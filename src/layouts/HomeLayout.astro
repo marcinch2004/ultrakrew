@@ -19,6 +19,7 @@ const title = page.data.seoTitle || page.data.title;
 const presented = presentHome(page.rendered?.html ?? '');
 const route = page.data.route;
 const edition = editionLine(page.data.edition, route?.start, route?.finish);
+const openingBlood = page.data.openingBlood?.trim() ?? '';
 const partners = page.data.partners;
 const patrons = page.data.patrons;
 ---
@@ -33,7 +34,15 @@ const patrons = page.data.patrons;
               <div class="title-copy">
                 <p class="kicker">Każdy ma swój krwiobieg</p>
                 <h1>{page.data.title}</h1>
-                {edition && <p class="edition">{edition}</p>}
+                {edition && !openingBlood && <p class="edition">{edition}</p>}
+                {
+                  edition && openingBlood && (
+                    <p class="edition">
+                      {edition}
+                      <span class="opening-blood">{openingBlood}</span>
+                    </p>
+                  )
+                }
               </div>
               {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
             </header>
@@ -78,7 +87,15 @@ const patrons = page.data.patrons;
             <div class="title-copy">
               <p class="kicker">Każdy ma swój krwiobieg</p>
               <h1>{page.data.title}</h1>
-              {edition && <p class="edition">{edition}</p>}
+              {edition && !openingBlood && <p class="edition">{edition}</p>}
+              {
+                edition && openingBlood && (
+                  <p class="edition">
+                    {edition}
+                    <span class="opening-blood">{openingBlood}</span>
+                  </p>
+                )
+              }
             </div>
             {page.data.bankAccount && <CopyAccount account={page.data.bankAccount} />}
           </header>

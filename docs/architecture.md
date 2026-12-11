@@ -27,7 +27,7 @@ docs/
 migration-source/    read-only, gitignored, never copied into public/
 ```
 
-Local development reads `./media` at `/media` when `PUBLIC_MEDIA_BASE_URL` is `/media`. That folder is gitignored and is not copied into the production build. The same content fields hold either a local path or an `https://media.ultrakrew.pl/...` URL.
+Local development reads `./media` at `/media` when `PUBLIC_MEDIA_BASE_URL` is `/media`. That folder is gitignored and is not copied into the production build. Published fields hold the public R2 URL. That host is the `r2.dev` address in the CMS config. `media.ultrakrew.pl` still serves the old site (D017).
 
 ## Content model
 
@@ -69,7 +69,7 @@ Sveltia at `/admin/`, with Polish field labels. The chrome of the CMS follows th
 
 Media uploads go to R2 through Sveltia's Cloudflare R2 integration. Local-repository sign-in is Git only (Markdown). Images are a second connection: the Access Key ID lives in `public/admin/config.yml`; after login the Secret Access Key is typed inside the Select Image dialog on Fotografie (“Enter your Secret Access Key for Fotografie”), or later under Settings → Media. It stays in the browser. Sveltia does not show a separate popup when a file is chosen. Git media is disabled so files cannot land in `./media` by mistake. Do not upload the WordPress archive until one test image is readable from the public media host.
 
-The GitHub backend is `marcinch2004/ultrakrew`. On this machine, Chromium **Work with Local Repository** still works. Remote CMS sign-in is a fine-grained GitHub PAT (Contents: read and write) via **Sign In Using Access Token**. A Cloudflare Worker is the later path for editors who should not paste a token.
+The GitHub backend is `marcinch2004/ultrakrew`. On this machine, Chromium **Work with Local Repository** still works. Remote CMS sign-in is a fine-grained GitHub PAT (Contents: read and write) via **Sign In Using Access Token**. Sign-in without that token is `docs/cms-auth-plan.md`: a Cloudflare Worker and a GitHub App, then `backend.base_url`.
 
 Secrets stay in worker and project environment variables, with empty placeholders in `.env.example`. `SVELTIA_AUTH_URL` is a reminder only; the worker URL has to be copied into `backend.base_url` in the CMS config.
 

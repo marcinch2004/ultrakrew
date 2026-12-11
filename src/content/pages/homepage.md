@@ -6,6 +6,7 @@ excerpt: Strona stowarzyszenia Ultrakrew. Promujemy oddawanie krwi i aktywność
 author: marcin
 layout: home
 edition: "550 kilometrów dla ratowania życia"
+openingBlood: "Każda osoba w Polsce ma możliwość oddać krew – realizujemy ogólnopolską akcję na hasło ULTRAKREW."
 route:
   start: "2027-01-04"
   finish: "2027-01-10"

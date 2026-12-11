@@ -18,6 +18,30 @@ const home = `
 <p>Jest kilka powodów.</p>
 `;
 
+test('homepage photographs use the smaller web files', () => {
+  const banner =
+    'https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-transparent.webp';
+  const photo =
+    'https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/poznaj-nas-i-dolacz-do-akcji-2.jpeg';
+  const presented = presentHome(`
+    <p><img src="https://pub-fc546896f5ae47e4be2ad1335aa2eb1d.r2.dev/uploads/homepage/mapa-ultrakrwi.svg" alt="Mapa ultrakrwi"></p>
+    <p><img src="${banner}" alt="Grupa"></p>
+    <h2>Poznaj</h2>
+    <p><img src="${photo}" alt=""></p>
+    <p><img src="${photo}" alt=""></p>
+    <p><img src="${photo}" alt=""></p>
+  `);
+  assert.ok(presented);
+  assert.match(presented.route, /width="972"/);
+  assert.match(presented.route, /height="300"/);
+  assert.match(presented.story, /fetchpriority="high"/);
+  assert.match(presented.story, /poznaj-nas-transparent-w960\.webp 960w/);
+  assert.match(presented.story, /fetchpriority="low"/);
+  assert.match(presented.story, /href="[^"]*poznaj-nas-i-dolacz-do-akcji-2-w960\.webp"/);
+  assert.match(presented.story, /data-pswp-width="960"/);
+  assert.match(presented.story, /data-pswp-height="1280"/);
+});
+
 test('homepage splits the route map from the story gallery', () => {
   const presented = presentHome(home);
   assert.ok(presented);

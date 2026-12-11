@@ -235,6 +235,14 @@ collections:
           field: layout
           value: home
         hint: Tylko strona główna. Tekst pod tytułem, bez dat. Daty dopiszą się same.
+      - name: openingBlood
+        label: Krew w otwarciu
+        widget: string
+        required: false
+        condition:
+          field: layout
+          value: home
+        hint: Tylko strona główna. Drugie zdanie pod datami. Puste pole przywraca samo hasło i daty.
       - name: route
         label: Daty edycji
         widget: object
