@@ -1,10 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import type { Page } from '../utils/content';
 import { editionLine, formatRouteDay } from '../utils/edition.mjs';
 import { presentHome } from '../utils/present-html.mjs';
 import BaseLayout from './BaseLayout.astro';
 import CopyAccount from '../components/CopyAccount.astro';
 import Counters from '../components/Counters.astro';
+import EventTiles from '../components/EventTiles.astro';
 import Lightbox from '../components/Lightbox.astro';
 import LogoGrid from '../components/LogoGrid.astro';
 import { site } from '../data/site';
@@ -22,6 +24,22 @@ const edition = editionLine(page.data.edition, route?.start, route?.finish);
 const openingBlood = page.data.openingBlood?.trim() ?? '';
 const partners = page.data.partners;
 const patrons = page.data.patrons;
+const events = (await getCollection('events', ({ data }) => !data.draft)).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+function splitStoryIntro(story: string) {
+  const start = story.indexOf('<section class="story">');
+  if (start < 0) return null;
+  const opening = story
+    .slice(start)
+    .match(/^<section class="story">\s*<h2\b[^>]*>[\s\S]*?<\/h2>\s*<p\b[^>]*>[\s\S]*?<\/p>/);
+  if (!opening) return null;
+  const cut = start + opening[0].length;
+  return { before: story.slice(0, cut), after: story.slice(cut) };
+}
+
+const storyIntro = presented ? splitStoryIntro(presented.story) : null;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -72,7 +90,19 @@ const patrons = page.data.patrons;
                 kilometres={page.data.counters.kilometres}
               />
             )}
-            <div class="campaign-body" set:html={presented.story} />
+            <div class="campaign-body">
+              {
+                storyIntro ? (
+                  <>
+                    <Fragment set:html={storyIntro.before} />
+                    <EventTiles events={events} />
+                    <Fragment set:html={storyIntro.after} />
+                  </>
+                ) : (
+                  <Fragment set:html={presented.story} />
+                )
+              }
+            </div>
           </div>
           {(partners.length > 0 || patrons.length > 0) && (
             <div class="partners">

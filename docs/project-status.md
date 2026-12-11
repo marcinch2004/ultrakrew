@@ -8,6 +8,7 @@ Phase 6 is done for the files published entries use. Do not point `ultrakrew.pl`
 
 ## Completed
 
+- Homepage event tiles, 11 December 2026. D021. Three Sveltia entries in `events`, drawn together under „Poznaj nas”. Zima uses the site dates. Razem w górę uses the supplied tile text.
 - Visit counts stay in Cloudflare, 11 December 2026. D020. D018 is withdrawn. The site does not load Google Analytics and does not ask for a measurement choice.
 - Website privacy notice, 11 December 2026. D019. `/polityka-prywatnosci/` covers the visit counted in Cloudflare, mail, phone, a transfer, and published photographs. The footer and the Dokumenty menu link to it.
 - Accessibility pass, 10 December 2026. The skip link focuses the content below the sticky header. Legal pages keep one `id="tresc"`. The copy control announces its result and keeps the label "Kopiuj". The group photograph has a name. Homepage type sizes and the two extra radii are recorded in `DESIGN.md`.

@@ -1,0 +1,361 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  events: CollectionEntry<'events'>[];
+}
+
+const { events } = Astro.props;
+
+function rich(value: string) {
+  const safe = value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+  return safe.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => {
+    const external = href.startsWith('http');
+    return `<a href="${href}"${external ? ' rel="noopener"' : ''}>${label}</a>`;
+  });
+}
+
+function chips(value?: string) {
+  if (!value) return [];
+  return value
+    .split(/\s*•\s*/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+---
+
+<ul class="event-tiles">
+  {
+    events.map((event) => {
+      const item = event.data;
+      const external = item.link?.startsWith('http');
+      const detailChips = chips(item.detail);
+      const factChips = chips(item.facts);
+      const hasPills = Boolean(item.place || item.badge || detailChips.length || factChips.length);
+      return (
+        <li>
+          <article class:list={['event-tile', `event-tile--${item.look}`]} id={item.slug}>
+            <div class="event-tile-main">
+              <p class="event-kicker">{item.kicker}</p>
+              <div class="event-head">
+              <div class="event-art">
+                {item.look === 'zima' && (
+                  <svg class="event-scene event-scene--coast" viewBox="8 0 212 206" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                    <circle cx="168" cy="62" r="58" fill="#b7e4f6" />
+                    <path d="M18 168c48-18 78-62 202-78v150H18z" fill="#f7fbfe" />
+                    <path
+                      d="M36 214c42-28 62-62 96-78 28-14 52-18 74-16"
+                      fill="none"
+                      stroke="#1c2c4a"
+                      stroke-width="2.4"
+                      stroke-dasharray="2 7"
+                      stroke-linecap="round"
+                    />
+                    <g fill="#1c2c4a">
+                      <path d="M118 146v28" stroke="#1c2c4a" stroke-width="2" />
+                      <path d="M118 148h16l-4 6 4 6h-16z" />
+                      <circle cx="118" cy="176" r="3.2" />
+                      <path d="M188 128v26" stroke="#1c2c4a" stroke-width="2" />
+                      <path d="M188 130h14l-3.4 5.2 3.4 5.2H188z" />
+                      <circle cx="188" cy="156" r="3.2" />
+                    </g>
+                  </svg>
+                )}
+                {item.look === 'razem' && (
+                  <img class="event-scene event-scene--tower" src="/illustrations/razem-w-gore.png" alt="" />
+                )}
+                {item.look === 'lato' && (
+                  <svg class="event-scene event-scene--summer" viewBox="0 0 176 188" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+                    <circle cx="154" cy="44" r="62" fill="#f0b429" />
+                    <g fill="#d7e3e8">
+                      <ellipse cx="34" cy="36" rx="22" ry="10" />
+                      <ellipse cx="52" cy="32" rx="17" ry="9" />
+                      <ellipse cx="18" cy="42" rx="13" ry="7" />
+                    </g>
+                    <g fill="#e8f1f5">
+                      <ellipse cx="78" cy="88" rx="24" ry="11" />
+                      <ellipse cx="98" cy="84" rx="18" ry="9" />
+                      <ellipse cx="62" cy="92" rx="14" ry="8" />
+                    </g>
+                    <g fill="#eef4f7">
+                      <ellipse cx="118" cy="118" rx="16" ry="8" />
+                      <ellipse cx="132" cy="115" rx="12" ry="7" />
+                    </g>
+                  </svg>
+                )}
+              </div>
+              <div class="event-tile-copy">
+                <h3>
+                  {item.link ? (
+                    <a href={item.link} rel={external ? 'noopener' : undefined}>
+                      {item.title}
+                    </a>
+                  ) : (
+                    item.title
+                  )}
+                </h3>
+                <p class="event-summary">{item.summary}</p>
+              </div>
+              </div>
+              <div class="event-tile-meta">
+                {item.when && item.look === 'zima' && (
+                  <div class="event-when">
+                    <p class="event-range">{item.when}</p>
+                    <p class="event-marks">
+                      <span>Start</span>
+                      <span>Meta</span>
+                    </p>
+                  </div>
+                )}
+                {item.when && item.look === 'razem' && (
+                  <p class="event-when event-when--single">{item.when}</p>
+                )}
+                {hasPills && (
+                  <p class="event-pills">
+                    {detailChips.map((chip) => (
+                      <span class="event-pill">{chip}</span>
+                    ))}
+                    {item.place && (
+                      <span class="event-pill event-pill--place">
+                        <svg viewBox="0 0 16 16" aria-hidden="true">
+                          <path d="M8 1.2a4.2 4.2 0 0 0-4.2 4.2c0 3.2 4.2 8.2 4.2 8.2s4.2-5 4.2-8.2A4.2 4.2 0 0 0 8 1.2zm0 5.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z" />
+                        </svg>
+                        {item.place}
+                      </span>
+                    )}
+                    {factChips.map((chip) => (
+                      <span class="event-pill">{chip}</span>
+                    ))}
+                    {item.badge && <span class="event-pill event-pill--badge">{item.badge}</span>}
+                  </p>
+                )}
+              </div>
+            </div>
+            {item.note && <p class="event-note" set:html={rich(item.note)} />}
+          </article>
+        </li>
+      );
+    })
+  }
+</ul>
+
+<style>
+  .event-tiles {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    margin: 0.4rem 0 1.6rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .event-tiles :is(p, h3) {
+    max-width: none;
+  }
+
+  .event-tile {
+    --event-accent: var(--primary-text);
+    container-type: inline-size;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 1.15rem;
+    padding-bottom: 1.15rem;
+    background: var(--white);
+    color: var(--black);
+    font-family: Rubik, sans-serif;
+  }
+
+  .event-tile--razem {
+    --event-accent: #192b6d;
+  }
+
+  .event-tile--lato {
+    --event-accent: #c65c00;
+  }
+
+  .event-tile-main {
+    padding: 1.15rem 1.15rem 0;
+  }
+
+  .event-head {
+    position: relative;
+    min-height: 8.5rem;
+  }
+
+  .event-tile-copy {
+    position: relative;
+    z-index: 1;
+    min-height: 8.5rem;
+    padding-right: 46%;
+  }
+
+  .event-art {
+    position: absolute;
+    top: 0;
+    right: -1.15rem;
+    bottom: 0;
+    width: 44%;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .event-kicker {
+    width: fit-content;
+    margin: 0 0 0.7rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 3px solid var(--event-accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+
+  .event-tile h3 {
+    margin: 0;
+    color: var(--event-accent);
+    font-size: clamp(1.65rem, 10cqi, 2.45rem);
+    letter-spacing: -0.03em;
+    line-height: 0.92;
+  }
+
+  .event-tile h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .event-tile h3 a:hover,
+  .event-tile h3 a:focus-visible {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.12em;
+  }
+
+  .event-summary {
+    margin: 0.7rem 0 0;
+    font-size: 0.98rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .event-when {
+    margin-top: 0.95rem;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--event-accent);
+  }
+
+  .event-range,
+  .event-when--single {
+    margin: 0;
+    font-size: clamp(1.05rem, 7cqi, 1.7rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+
+  .event-marks {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0.2rem 0 0;
+    color: var(--event-accent);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .event-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.85rem 0 0;
+  }
+
+  .event-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    min-height: 2rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    background: var(--primary);
+    color: var(--black);
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .event-pill svg {
+    width: 0.9rem;
+    height: 0.9rem;
+    fill: currentColor;
+  }
+
+  .event-pill--badge {
+    background: #f0b429;
+  }
+
+  .event-note {
+    position: relative;
+    z-index: 1;
+    margin: 1.15rem 1.15rem 0;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--event-accent);
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .event-note :global(a) {
+    color: inherit;
+  }
+
+  .event-scene {
+    display: block;
+    width: 100%;
+    height: calc(100% - 1.7rem);
+  }
+
+  .event-scene--coast,
+  .event-scene--tower,
+  .event-scene--summer {
+    height: 100%;
+  }
+
+  .event-scene--tower {
+    object-fit: contain;
+    object-position: right bottom;
+  }
+
+  .event-tile--razem .event-art {
+    width: 48%;
+    right: -1.35rem;
+  }
+
+  .event-tile--razem .event-tile-copy {
+    padding-right: 48%;
+  }
+
+  .event-tile--razem .event-scene--tower {
+    width: 122%;
+    height: 118%;
+    margin-left: auto;
+  }
+
+  .event-tile--lato .event-note {
+    font-style: italic;
+  }
+
+  @media (min-width: 960px) {
+    .event-tiles {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+</style>

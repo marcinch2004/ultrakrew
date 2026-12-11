@@ -33,15 +33,19 @@ test('blog and a preserved category archive render', async ({ page }) => {
 
 test('homepage shows the route, the gallery, and the partners', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByText('04.01')).toBeVisible();
-  await expect(page.getByText('10.01')).toBeVisible();
+  await expect(page.getByText('04.01').first()).toBeVisible();
+  await expect(page.getByText('10.01').first()).toBeVisible();
   await expect(page.getByText('550 kilometrów dla ratowania życia, 04-10 stycznia 2027')).toBeVisible();
   await expect(page.locator('.opening-blood')).toHaveText(
     'Krew na hasło ULTRAKREW można oddać od 1 grudnia 2026 do 31 stycznia 2027.',
   );
   await expect(page.getByText('przebiegniętych w GoKrew')).toBeVisible();
-  await expect(page.getByText('Start biegu: 4 stycznia 2027, godzina 8:00, plaża w Świnoujściu na granicy.')).toBeVisible();
-  await expect(page.getByRole('link', { name: 'regulaminie' })).toHaveAttribute('href', '/regulamin/');
+  await expect(page.getByRole('heading', { name: 'Zima' })).toBeVisible();
+  await expect(page.getByText('04.01–10.01.2027')).toBeVisible();
+  await expect(page.getByText('Świnoujście, plaża na granicy')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Razem w górę' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Powitanie Lata' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'regulaminem' })).toHaveAttribute('href', '/regulamin/');
   await expect(
     page.getByText(
       'Bieg trwa od 4 do 10 stycznia 2027. Meta jest 10 stycznia. Zbiórka krwi na hasło ULTRAKREW trwa od 1 grudnia 2026 do 31 stycznia 2027.',

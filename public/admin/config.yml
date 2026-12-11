@@ -396,3 +396,103 @@ collections:
         label: Treść
         widget: markdown
         hint: Strona główna zaczyna się od mapy. Daty, liczniki i logotypy są polami powyżej, a śródtytuł edycji zostaje w tekście nad plakatem. Nagłówki, listy i linki. Spis dokumentów buduje się z nagłówków.
+
+  - name: events
+    label: Wydarzenia
+    label_singular: Wydarzenie
+    icon: event
+    folder: /src/content/events
+    extension: md
+    create: true
+    delete: true
+    identifier_field: slug
+    slug:
+      template: '{{fields.slug}}'
+      editable: false
+    summary: '{{title}}'
+    sortable_fields: [title, order]
+    fields:
+      - name: title
+        label: Tytuł
+        widget: string
+        hint: Duży napis na kafelku, np. Zima.
+      - name: slug
+        label: Adres (slug)
+        widget: string
+        unique: true
+        hint: Nazwa pliku. Kafelek nie ma własnej podstrony.
+        pattern:
+          - '^[a-z0-9]+(?:-[a-z0-9]+)*$'
+          - Tylko małe litery, cyfry i myślniki.
+      - name: date
+        label: Data w CMS
+        widget: datetime
+        type: date
+        hint: Nie jest rysowana na kafelku.
+      - name: order
+        label: Kolejność
+        widget: number
+        value_type: int
+        hint: Mniejsza liczba jest bardziej na lewo.
+      - name: look
+        label: Grafika
+        widget: select
+        options:
+          - { label: Zima, value: zima }
+          - { label: Razem w górę, value: razem }
+          - { label: Powitanie Lata, value: lato }
+      - name: kicker
+        label: Linia nad tytułem
+        widget: string
+      - name: summary
+        label: Opis
+        widget: text
+      - name: when
+        label: Data na kafelku
+        widget: string
+        required: false
+        hint: Zima i Razem w górę. Lato zostaw puste.
+      - name: detail
+        label: Linia pod datą
+        widget: string
+        required: false
+        hint: Tylko zima. Godzina startu. Miejsce wpisz osobno. Każdy człon oddzielony • staje się chipsem.
+        condition:
+          field: look
+          value: zima
+      - name: place
+        label: Miejsce
+        widget: string
+        required: false
+      - name: facts
+        label: Liczby
+        widget: string
+        required: false
+        hint: Tylko Razem w górę. Oddziel liczby znakiem • — każda będzie chipsem.
+        condition:
+          field: look
+          value: razem
+      - name: badge
+        label: Plakietka
+        widget: string
+        required: false
+        hint: Tylko Powitanie Lata.
+        condition:
+          field: look
+          value: lato
+      - name: note
+        label: Dopisek
+        widget: text
+        required: false
+        hint: 'Link w tekście: [słowo](/adres/).'
+      - name: link
+        label: Link tytułu
+        widget: string
+        required: false
+        hint: Razem w górę prowadzi na osobną stronę biegu.
+      - name: draft
+        label: Szkic
+        widget: boolean
+        required: false
+        default: false
+        hint: Włączone szkice nie pojawiają się na stronie głównej.

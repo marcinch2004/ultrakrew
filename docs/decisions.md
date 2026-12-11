@@ -94,6 +94,10 @@ Recorded from the owner on 11 December 2026. `/polityka-prywatnosci/` is the not
 
 Recorded from the owner on 11 December 2026. The site does not load Google Analytics and does not ask for a measurement choice. Visit counts are read in Cloudflare, which already delivers the pages and the photographs. This repository adds no measurement script and no measurement cookie.
 
+### D021 — Homepage events are their own entries
+
+Recorded 11 December 2026. The three homepage tiles (zima, Razem w górę, Powitanie Lata) are the `events` collection, edited in Sveltia and gathered on the homepage. They are not blog posts, so they do not get their own public URL. The drawing is chosen by the `look` field. The words on the tile are the other fields.
+
 ## Still open
 
 `ultrakrew.pl` stays on WordPress for now. `media.ultrakrew.pl` stays on the old site (D017). Buy Me a Coffee stays out, and wplacam.ngo stays declined. The account number and “Kopiuj” stay (D016). No text beyond the truncated build instruction was provided, so the written plan is the scope. `/polityka-prywatnosci/` is the website notice (D019). `/aplikacja/` is the GoKrew document. Visit counts stay in Cloudflare (D020). The new site does not load GA4.

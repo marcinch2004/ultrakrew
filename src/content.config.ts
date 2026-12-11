@@ -75,4 +75,25 @@ const pages = defineCollection({
   }),
 });
 
-export const collections = { posts, pages };
+const events = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/events' }),
+  schema: z.object({
+    title: z.string(),
+    slug: z.string(),
+    date: z.coerce.date(),
+    order: z.number().int(),
+    look: z.enum(['zima', 'razem', 'lato']),
+    kicker: z.string(),
+    summary: z.string(),
+    when: z.string().optional(),
+    detail: z.string().optional(),
+    place: z.string().optional(),
+    facts: z.string().optional(),
+    badge: z.string().optional(),
+    note: z.string().optional(),
+    link: z.string().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { posts, pages, events };
